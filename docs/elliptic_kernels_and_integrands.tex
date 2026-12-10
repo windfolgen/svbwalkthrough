@@ -110,7 +110,7 @@ Bootstrap}, section~1.4.2 (PDF pp.~12--13).
 \paragraph{Basis integrand definitions.}
 With \(s_{ij}=(x_i-x_j)^2\) and \(N=s_{13}s_{24}\), the four-loop
 basis integrals used for the elliptic scalars, the finite remainders and
-the Gram reduction have the normalization
+the auxiliary graphs have the normalization
 \[
  I_k=N\int\prod_{j=5}^{8}\frac{\dd^4x_j}{\pi^2}\,
        \frac{n_k}{\prod_{ij\in E_k}s_{ij}},\qquad
@@ -145,13 +145,9 @@ and propagator set
 The \href{https://github.com/windfolgen/svbwalkthrough/blob/main/anc/4Loop_int_basis.m}{ancillary integrand basis}
 gives the full list in the same ordering.
 
-\paragraph{The Gram equation for \(I_{260}\).}
-Equation 540 of the \href{https://github.com/windfolgen/svbwalkthrough/blob/main/anc/sysgram.m}{four-loop Gram system}
-uses the vanishing of a Gram determinant in the conformal embedding.
-Collecting external orderings by symmetry and using the integrated magic
-identities gives the coefficient \(-2u(1+u-2v)/v\) on \(I_{260}\).
-Dividing by this coefficient gives an exact
-\href{https://github.com/windfolgen/svbwalkthrough/blob/main/runs/fourloopR260/gram_row_540.m}{expansion in 214 other ordered integrals}.
-The four-prefactor bootstrap uses a shorter combination of graph subtractions.
-Its two unknown pure functions are constrained by the channel OPE and by
-cancellation of spurious poles.
+\paragraph{Independent OPE check for \(I_{260}\).}
+As \(U\to0\) at fixed \(V\), the bootstrap reproduces all eight
+harmonic-polylogarithm coefficients of \([U\log^4 U]I_{260}(V,U)\) obtained
+independently from equation 540 of the
+\href{https://github.com/windfolgen/svbwalkthrough/blob/main/anc/sysgram.m}{four-loop Gram system}.
+Of the \href{https://github.com/windfolgen/svbwalkthrough/blob/main/runs/fourloopR260/gram_row_540.m}{214 ordered integrals in this expansion}, 102 contribute to this coefficient.

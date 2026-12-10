@@ -6,23 +6,17 @@ $$
 R_{260}(u,v)=uI_{260}(u,v)-I_{168}(u/v,1/v)-vI_{168}(v,u).
 $$
 
-### Where the Gram determinant enters
+## Leading singularities and the function ansatz
 
-The explicit determinant calculation uses equation 540 (one-based) of the four-dimensional [Gram system](../../anc/sysgram.m). In conformal embedding space seven position vectors have a singular Gram matrix. The published system expresses the expanded distance identities in ordered integrals. Take `Get["anc/sysgram.m"][[540]]` as a zero relation, identify equivalent external orderings using the graph symmetries and magic identities, and multiply each ordered integral by $N_p=s_{p(1)p(3)}s_{p(2)p(4)}$, where $s_{ij}=(x_i-x_j)^2$. The coefficient of native $I_{260}$ is then $-2u(1+u-2v)/v$. Multiplying the equation by $-v/[2u(1+u-2v)]$ and moving the other terms across gives $I_{260}$ as a sum of 214 ordered integrals at generic kinematics. The raw relation has 279 distinct ordered terms. The source determinant vanishes pointwise on the symmetrized densities. The 214-term formula also uses identities between **integrated** graphs. The Wolfram expression `bI260FromGram[f,u,v]` takes `f[k,p,u,v]` to be the normalized graph of index `k` in ordering `p`. [Complete normalized right-hand side](gram_row_540.m)
+Write $s_{ij}=(x_i-x_j)^2$, $a=s_{58}s_{67}$, $b=s_{57}s_{68}$ and $c=s_{56}s_{78}$. After removing the common external factor, subtracting the two ladder squares from $uI_{260}$ gives $a/(bc)-1/b-1/c=(a-b-c)/(bc)$. Combining this difference with the known scalar, square-fishnet and $I_{214}$ terms gives the reduced graph $M$.
 
-The Gram expansion also checks a physical boundary. Of the 214 ordered terms, 102 contribute to the leading quartic logarithm in the crossed channel. Their sum reproduces all eight harmonic-polylogarithm coefficients of $[U\log^4 U]I_{260}(V,U)$, where $U\to0$ and $Y=1-V$ is the angular variable.
-
-A separate integral identity uses a specific mixed minor. Set $G_{ij}=X_i\cdot X_j=s_{ij}$ in embedding coordinates. On the 18-propagator graph $I_{284}^{2314}$, insert $\det G_{(2,3,4,5,8,6),(1,2,3,5,8,7)}$ in the numerator, with the same external normalization on every term. Reflecting $X_6$ through the span of $X_2,X_3,X_4,X_5,X_8$ preserves its propagators and reverses the determinant. Its integral thus vanishes. This is a six-by-six minor whose vanishing requires integration. Expanding it gives a separate 87-term relation involving $I_{260}$ and the finite auxiliary graphs.
-
-The published four-prefactor fit uses a shorter graph subtraction. Write $a=s_{58}s_{67}$, $b=s_{57}s_{68}$, $c=s_{56}s_{78}$. After taking out the common external factor, subtracting the two ladder squares from $uI_{260}$ gives $a/(bc)-1/b-1/c=(a-b-c)/(bc)$ by ordinary algebra. Adding the known scalar, square-fishnet and $I_{214}$ terms defines $M$. This construction can be performed independently of row 540. The leading singularities motivate the ansatz for $M$, and channel OPE data and regularity test it. In particular, $G=2P_v$ is a function-level bootstrap result.
-
-The reduced graph is $M$. Write $d=z-\bar z$, $C$ for simultaneous inversion of the two endpoints, and $P_v$ for the function multiplying $v/[d(v-1)]$ in $I_{214}$. The tested ansatz is
+The measured leading singularities of $M$ span four rational prefactors. Inversion $C$ of both endpoints exchanges them in pairs, leaving two pure svMPL functions $F$ and $G$ to determine from the graph OPE and regularity. Writing $d=z-\bar z$, the ansatz is
 
 $$
-M=\mathfrak{l}_3 F+\mathfrak{l}_4 C(F)+\mathfrak{l}_5 G+\mathfrak{l}_6 C(G),\qquad G=2P_v,
+M=\mathfrak{l}_3 F+\mathfrak{l}_4 C(F)+\mathfrak{l}_5 G+\mathfrak{l}_6 C(G),
 $$
 
-with $(\mathfrak{l}_3,\mathfrak{l}_4,\mathfrak{l}_5,\mathfrak{l}_6)=(v/[d(u-1)],uv/[d(u-1)],v/[d(v-1)],uv/[d(u-v)])$. The original reconstruction inserts the known $I_{214}$ function in the last two sectors and fits $F$. An independent reconstruction allows both $F$ and $G$ to vary. In the native chart $F$ is the exchange-odd projection of a seed containing 1,162 weight-eight words, 166 weight-five words multiplied by $\zeta_3$, and the term $-848\zeta_3^2 I[z,0,1,0]$. [Maple formula for the remainder](../../anc/fourloopR260.mpl) · [Original integral](../../anc/fourloopI260.mpl)
+with $(\mathfrak{l}_3,\mathfrak{l}_4,\mathfrak{l}_5,\mathfrak{l}_6)=(v/[d(u-1)],uv/[d(u-1)],v/[d(v-1)],uv/[d(u-v)])$. Let $P_v$ be the pure function multiplying $v/[d(v-1)]$ in $I_{214}$. The original reconstruction uses $G=2P_v$ and fits $F$. An independent fit allows both functions to vary and recovers the same pair within the specified svMPL space. In the native chart $F$ is the exchange-odd projection of a seed containing 1,162 weight-eight words, 166 weight-five words multiplied by $\zeta_3$, and the term $-848\zeta_3^2 I[z,0,1,0]$. [Maple formula for the remainder](../../anc/fourloopR260.mpl) · [Original integral](../../anc/fourloopI260.mpl)
 
 The four prefactors exhaust every clean start containing eight exterior propagators. This includes all clean starts on twelve or more distinct original propagators. A clean start means that the selected divisors meet transversely at a generic point of the component and that no further polar divisor contains it. The remaining contour classes include starts with only seven exterior propagators and nontransverse intersections. [Cut proof and its scope](../../docs/svMPL-four-loop-bootstrap.pdf)
 
@@ -64,3 +58,13 @@ To recompute the analytic $R_{260}$ values, use SymPy, mpmath and a C++17 compil
 ~~~sh
 OPENBLAS_NUM_THREADS=1 python runs/fourloopR260/euclidean/verify.py
 ~~~
+
+<a id="where-the-gram-determinant-enters"></a>
+
+## Independent check of the crossed-channel OPE of $I_{260}$
+
+The Gram identity gives an exact alternative expansion of $I_{260}$ in 214 ordered integrals. Of these, 102 contribute to the leading quartic logarithm in the crossed channel. Their sum reproduces all eight harmonic-polylogarithm coefficients of $[U\log^4 U]I_{260}(V,U)$, where $U\to0$ and $Y=1-V$ is the angular variable. This checks the coefficient of the bootstrapped integral independently of the fit.
+
+The explicit determinant calculation uses equation 540 (one-based) of the four-dimensional [Gram system](../../anc/sysgram.m). In conformal embedding space seven position vectors have a singular Gram matrix. The published system expresses the expanded distance identities in ordered integrals. Take `Get["anc/sysgram.m"][[540]]` as a zero relation, identify equivalent external orderings using the graph symmetries and magic identities, and multiply each ordered integral by $N_p=s_{p(1)p(3)}s_{p(2)p(4)}$, where $s_{ij}=(x_i-x_j)^2$. The coefficient of native $I_{260}$ is then $-2u(1+u-2v)/v$. Multiplying the equation by $-v/[2u(1+u-2v)]$ and moving the other terms across gives $I_{260}$ as a sum of 214 ordered integrals at generic kinematics. The raw relation has 279 distinct ordered terms. The source determinant vanishes pointwise on the symmetrized densities. The 214-term formula also uses identities between **integrated** graphs. The Wolfram expression `bI260FromGram[f,u,v]` takes `f[k,p,u,v]` to be the normalized graph of index `k` in ordering `p`. [Complete normalized right-hand side](gram_row_540.m)
+
+A separate integral identity uses a specific mixed minor. Set $G_{ij}=X_i\cdot X_j=s_{ij}$ in embedding coordinates. On the 18-propagator graph $I_{284}^{2314}$, insert $\det G_{(2,3,4,5,8,6),(1,2,3,5,8,7)}$ in the numerator, with the same external normalization on every term. Reflecting $X_6$ through the span of $X_2,X_3,X_4,X_5,X_8$ preserves its propagators and reverses the determinant. Its integral thus vanishes. This is a six-by-six minor whose vanishing requires integration. Expanding it gives a separate 87-term relation involving $I_{260}$ and the finite auxiliary graphs.
