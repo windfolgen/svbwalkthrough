@@ -15,15 +15,17 @@ solver bodies are retained. The extension is loaded only when selected.
 
 | Example | Method | Additional information |
 |---|---|---|
-| I163 | `"Constrained"` | Weighted S3 orbit, exact zero generators, diagonal regularity, circle logarithms, N2/N4/N6 boundary data |
-| I167 | `"Weighted"` | Crossing, maximal logarithms, weighted N4/N6 boundaries; ancillary I167 = I246 identity |
-| I169 | `"Weighted"` | Crossing, diagonal/circle constraints, weighted N4/N6 boundaries, deeper logarithm checks |
-| I246 | `"Weighted"` | Crossing, maximal logarithms and weighted N4/N6 boundaries matched directly to the I246 graph |
+| I163 | `"Constrained"` | Projection onto the crossing-symmetric space, cancellation of spurious diagonal poles and unit-circle logarithms, and channel OPE coefficients through weighted orders 2, 4 and 6 |
+| I167 | `"Weighted"` | Crossing, maximal logarithms, channel OPE coefficients through weighted orders 4 and 6; ancillary I167 = I246 identity |
+| I169 | `"Weighted"` | Crossing, cancellation of spurious poles and logarithms on the diagonal and unit circle, channel OPE coefficients through weighted orders 4 and 6, deeper logarithm checks |
+| I246 | `"Weighted"` | Crossing, maximal logarithms and channel OPE coefficients through weighted orders 4 and 6 matched directly to the I246 graph |
 
 Both input modes feed the same exact constraint solver. `Weighted` projects
 registered operators onto the supplied numerator basis; `Constrained` also
 accepts a parameter map tying coefficients across symmetry images. These
 choices describe input representations and are independent of run labels.
+
+Here $U,V$ are the cross ratios of the chosen external ordering. After extracting $U^m$, weighted order $N$ keeps $U^r(1-V)^b$ with $2r+b\le N$ at each logarithmic power. The original channel and each crossed channel use their own external normalization. [Boundary conditions and linear constraints](../README.md#boundary-conditions-and-linear-constraints)
 
 ## Output convention
 
@@ -100,7 +102,7 @@ right-hand sides; the latter describe basis functions and analytic constraints.
 Their hashes are verified before use. No normal run reads files from `test/`
 or any research directory.
 
-The new end-to-end reruns reuse certified N4/N6 graph reductions and function
+The new end-to-end reruns reuse graph OPE coefficients through weighted orders 4 and 6 and function
 series. They reconstruct and solve the equations; they do not rerun all large
 IBP reductions or fresh numerical integrations. I167 uses the established
 I167 = I246 identity instead of an independent I167 reduction. Archived
@@ -125,7 +127,7 @@ the catalog; no agent code needs a branch for a new example.
 `HigherJetSetup[prefactor, channel, pole, minimum, order]` is the common
 root-series engine. It keeps `u^(minimum+r) Y^b` with `2 r+b <= order`.
 It computes root powers using `Series`, allowing deeper orders once sufficiently
-deep input data are supplied. The ordered raw jets must cover every retained
+deep input data are supplied. The ordered function series must cover every retained
 term; the chosen lower power and finite input depth are mathematical inputs,
 not facts inferred from the graph. The existing period converters and key
 shift `u^2 Y^16` cover the packaged weight-eight families; extending to other

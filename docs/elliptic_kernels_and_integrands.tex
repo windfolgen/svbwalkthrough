@@ -94,6 +94,18 @@ provides the native boundary data. The coefficient of \(\xi^8\) in their
 reduced correlator is \(uI_{29}\), where \(\xi\) is the fishnet coupling.
 The 3,141 rational equations have rank 476. The kernel reproduces 315 further nonzero Taylor coefficients, including periods, beyond the fitted orders. In the crossed limit \(w=1-z\to0\), the soft subgraph is the four-spoke wheel, giving \(I_{29}/u=-20\zeta(5)\log v+O(1)\). The crossed expansion of \(K_{29}\) gives the corresponding \(20\zeta(5)(w+\bar w)\) at linear order in the coefficient of \(\log v\). At \(z=0.35+0.25i\), the onefold and the fishnet expansion give \(I_{29}/u=142.993952659006\). Direct integration of the graph gives \(143.0050\pm0.0094\) (one standard error).
 
+
+\paragraph{Boundary checks for the elliptic primitive.}
+The OPE test compares the series of the fitted kernel with graph coefficients.
+For \(I_{29}\) the independent coefficients quoted above come from the
+two-magnon spectrum. The geometric test uses both real-diagonal endpoints.
+At fixed \(v\), the primitive \(P_{49}=dI_{29}/\sqrt u\) vanishes at each
+regular endpoint. Their difference is the integral of
+\(K_{29}\,\dd x/(\sqrt x\,y_v(x))\) between them, so regularity requires
+this integral to vanish. This is the vanishing elliptic contour condition
+of the companion \emph{Technical Notes on the Four-Loop Conformal Integral
+Bootstrap}, section~1.4.2 (PDF pp.~12--13).
+
 \clearpage
 \paragraph{Basis integrand definitions.}
 With \(s_{ij}=(x_i-x_j)^2\) and \(N=s_{13}s_{24}\), the four-loop
@@ -132,3 +144,14 @@ and propagator set
 \(15,16,25,27,36,37,45,46,48,57,58,67,68,78\).
 The \href{https://github.com/windfolgen/svbwalkthrough/blob/main/anc/4Loop_int_basis.m}{ancillary integrand basis}
 gives the full list in the same ordering.
+
+\paragraph{The Gram equation for \(I_{260}\).}
+Equation 540 of the \href{https://github.com/windfolgen/svbwalkthrough/blob/main/anc/sysgram.m}{four-loop Gram system}
+uses the vanishing of a Gram determinant in the conformal embedding.
+Collecting external orderings by symmetry and using the integrated magic
+identities gives the coefficient \(-2u(1+u-2v)/v\) on \(I_{260}\).
+Dividing by this coefficient gives an exact
+\href{https://github.com/windfolgen/svbwalkthrough/blob/main/runs/fourloopR260/gram_row_540.m}{expansion in 214 other ordered integrals}.
+The four-prefactor bootstrap uses a shorter combination of graph subtractions.
+Its two unknown pure functions are constrained by the channel OPE and by
+cancellation of spurious poles.

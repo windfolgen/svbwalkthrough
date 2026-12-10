@@ -4,6 +4,8 @@ These are the additional Maple procedures promoted into the package:
 `OrderedHyperlogJet`, `DiagonalJet`, `ForbiddenDiagonalJet`, `CircleJet`, and
 `ForbiddenCircleJet`. They use the installed HyperlogProcedures library.
 
+Here “jet” means a local series through a specified order. The diagonal expansion tests cancellation of spurious poles at $z=\bar z$, and the circle expansion tests cancellation of spurious poles or logarithms at $z\bar z=1$.
+
 The configurable `build_jets.mpl` produces ordered function expansions or
 local/crossing transformations. It has no hard-coded installation paths.
 Create the output directory first, then set:

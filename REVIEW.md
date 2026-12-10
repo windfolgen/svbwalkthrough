@@ -55,8 +55,9 @@ optimization or change to legacy solving behavior is included in this review.
 
 All four examples have freshly reconstructed equations and verified every
 original matrix row. I163's free-parameter counts are
-`608 → 259 → 133 → 131 → 79 → 41 → 0`, corresponding to zero-direction
-removal, diagonal regularity, circle logarithms, then N2/N4/N6 boundary data.
+`608 → 259 → 133 → 131 → 79 → 41 → 0`, after projection onto the crossing-symmetric space,
+cancellation of spurious poles at $z=\bar z$ and logarithms at $z\bar z=1$,
+and matching the original-channel OPE through weighted orders 2, 4 and 6 in succession.
 Its assembled formula comparison checks 3,181 formal MPL/period monomials
 exactly. The orbit basis is independently regenerated from its seed data.
 
@@ -74,7 +75,7 @@ invalid for that attempt. See the linked machine-readable reports.
 
 ## Limits of the validation
 
-The N4/N6 graph reductions and function-series/local-constraint packets are
+The graph reductions through weighted OPE orders 4 and 6 and function-series/local-constraint packets are
 packaged certified data. The fresh checks rerun equation construction,
 elimination and output assembly; they do not repeat all large IBP reductions
 or the archived numerical integrations. I167 uses I167 = I246, rather than a
@@ -84,8 +85,8 @@ were not rerun from scratch in this review.
 The shared expansion producer now accepts prefactors and channel depths as
 profile data, with no integral-number branches. Exact root series support
 higher orders without additional Taylor formulas. The regression covers 336
-monomial expansions across the existing profiles, channels and N4/N6 orders,
-plus an independent N8 example with a new prefactor. This checks the producer;
+monomial expansions across the existing profiles, channels and weighted orders 4 and 6,
+plus an independent example at weighted order 8 with a new prefactor. This checks the producer;
 the complete runs continue to reuse the certified function-series packets.
 
 The mechanism accepts data-driven constraint profiles, finite symmetry

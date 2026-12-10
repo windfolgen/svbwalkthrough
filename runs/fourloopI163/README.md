@@ -20,8 +20,7 @@ The seven leading singularities are
 six-image S3 orbit ties their coefficients through a rational parameter map.
 There are 608 generator coordinates before eliminating 349 certified zero
 directions. The fresh solve leaves 259, 133, 131, 79, 41 and 0 parameters after
-zero-direction removal, diagonal regularity, circle logarithms and N2/N4/N6
-channel-one data, respectively.
+projection onto the crossing-symmetric function space, cancellation of spurious poles at $z=\bar z$, cancellation of logarithms at $z\bar z=1$, and matching the channel-one OPE through weighted orders 2, 4 and 6, respectively.
 
 `result.m` contains seven pure numerator pieces. `coeff_sol.m` contains their
 coefficient lists. `fourloopI163.txt` is the complete assembled integral.
@@ -29,7 +28,7 @@ coefficient lists. `fourloopI163.txt` is the complete assembled integral.
 The seven pieces reproduce the earlier full six-image result exactly.
 
 Uniqueness is within the specified reciprocal-last-two orbit ansatz. The
-circle tests are finite order; completeness of the alphabet remains an
+unit-circle expansions test cancellation through finite order; completeness of the alphabet remains an
 assumption. The older three-image simplification and independent numerical
 agreement are recorded in `validation/I163_validation.json`. Those numerical
 jobs are not rerun by this script.

@@ -7,8 +7,7 @@ suite regenerates that file and compares it exactly.
 
 `boundary_jets.m` contains keys and a 608-column function-series operator.
 `boundary_N2.m`, `boundary_N4.m` and `boundary_N6.m` are separately calculated
-physical boundary expressions. `diagonal.m` and `circle.m` contain homogeneous
-operators. None of these files contains a fitted coefficient solution.
+channel-one OPE expansions through weighted orders 2, 4 and 6. `diagonal.m` tests cancellation of spurious poles at $z=\bar z$. `circle.m` tests cancellation of spurious logarithms at $z\bar z=1$. None of these files contains a fitted coefficient solution.
 
 The data were promoted from the completed `correlator32_extension` research:
 
@@ -27,7 +26,7 @@ relations, their average is a projector, and the nullspace of that average is
 lifted into the 608 generator coordinates. The archived checks are in
 `validation/whole_function_nullity.json`. The current workflow checks that
 every boundary and regularity operator annihilates these directions before
-fixing their coordinate gauge. This does not replace the whole-function proof
+removing redundant seed coefficients. This does not replace the whole-function proof
 with a finite-jet test.
 
 `profile.wl` records hashes, orders, normalization, monomial conventions and

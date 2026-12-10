@@ -1,6 +1,6 @@
 # Independent weighted graph boundaries
 
-These Wolfram expressions are physical N4/N6 graph-boundary data, independent
+These Wolfram expressions are channel OPE coefficients from the graph through weighted orders 4 and 6 (file labels `N4` and `N6`), independent
 of the svMPL ansatz and its coefficient solution. Their hashes and graph
 normalizations are registered in `data/series/fourloop_hard/catalog.m`.
 

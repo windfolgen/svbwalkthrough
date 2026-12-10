@@ -1,6 +1,6 @@
-# Independent tests of the two numerators of the reduced four-loop graph
+# Independent tests of the two pure functions of the reduced four-loop graph
 
-The four-prefactor ansatz for the signed graph is $M=p_3F+p_4CF+p_5G+p_6CG$, where $C$ inverts both endpoints. The test allows independent coefficients in the same svMPL space for $F$ and $G$. The reference pair is the released $F$ and $2P_v$, where $P_v$ is the fifth-prefactor numerator of $I_{214}$. [Definitions, derivations and graph integrands](../../../docs/svMPL-four-loop-bootstrap.pdf)
+The four-prefactor ansatz for the signed graph is $M=p_3F+p_4CF+p_5G+p_6CG$, where $C$ inverts both endpoints. The test allows independent coefficients in the same svMPL space for $F$ and $G$. The reference pair is the released $F$ and $2P_v$, where $P_v$ is the pure function multiplying $v/[(z-\bar z)(v-1)]$ in $I_{214}$. [Definitions, derivations and graph integrands](../../../docs/svMPL-four-loop-bootstrap.pdf)
 
 ## Function-space rank
 
@@ -12,12 +12,12 @@ OPENBLAS_NUM_THREADS=1 python runs/fourloopR260/independent/verify.py
 
 | Cumulative constraints | Rank on the 3,296 coefficients | Free in $G$ |
 |---|---:|---:|
-| Two-channel radial data and angular regularity | 2,340 | 699 |
-| Native and crossed leading light cones and native first-power high logarithms | 2,996 | 300 |
-| Longest iterated-integral component of $G$ on $v=1$ | 3,133 | 163 |
-| Extended double, cubic and quartic radial harmonics | 3,268 | 28 |
+| Radial OPE coefficients in two external orderings and regularity in the angle | 2,340 | 699 |
+| Leading-power light-cone OPE in both orderings and higher logarithms at the first subleading power in the original ordering | 2,996 | 300 |
+| Cancellation of the spurious pole at $v=1$ (longest-word part of $G$) | 3,133 | 163 |
+| Angular coefficients of the squared, cubic and quartic OPE logarithms at higher radial orders | 3,268 | 28 |
 | Native first-twist double-logarithmic moments | 3,285 | 11 |
-| Eleven cubic harmonics with spin $s=n-4$ | 3,296 | 0 |
+| Eleven angular coefficients of the cubic OPE logarithm at spin $s=n-4$ | 3,296 | 0 |
 
 The native cubic moments use radial degrees 22 through 28. The crossed moments use even degrees 22 through 28. Each uses a direct projection of the original $uI_{260}$ graph together with nine signed subtraction terms. For example, at the first prime the native degree-22 spin-18 coefficient is 323,147 and the crossed degree-28 spin-24 coefficient is 382,299. Two degree-18 controls check the signed assembly. [Signed spin contributions, coefficients and observations](independent_graph_rows.json)
 

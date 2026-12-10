@@ -6,7 +6,17 @@ $$
 R_{260}(u,v)=uI_{260}(u,v)-I_{168}(u/v,1/v)-vI_{168}(v,u).
 $$
 
-The Gram reduction isolates a graph $M$. Write $d=z-\bar z$, $C$ for simultaneous inversion of the two endpoints, and $P_v$ for the function multiplying $v/[d(v-1)]$ in $I_{214}$. The tested ansatz is
+### Where the Gram determinant enters
+
+The explicit determinant calculation uses equation 540 (one-based) of the four-dimensional [Gram system](../../anc/sysgram.m). In conformal embedding space seven position vectors have a singular Gram matrix. The published system expresses the expanded distance identities in ordered integrals. Take `Get["anc/sysgram.m"][[540]]` as a zero relation, identify equivalent external orderings using the graph symmetries and magic identities, and multiply each ordered integral by $N_p=s_{p(1)p(3)}s_{p(2)p(4)}$, where $s_{ij}=(x_i-x_j)^2$. The coefficient of native $I_{260}$ is then $-2u(1+u-2v)/v$. Multiplying the equation by $-v/[2u(1+u-2v)]$ and moving the other terms across gives $I_{260}$ as a sum of 214 ordered integrals at generic kinematics. The raw relation has 279 distinct ordered terms. The source determinant vanishes pointwise on the symmetrized densities. The 214-term formula also uses identities between **integrated** graphs. The Wolfram expression `bI260FromGram[f,u,v]` takes `f[k,p,u,v]` to be the normalized graph of index `k` in ordering `p`. [Complete normalized right-hand side](gram_row_540.m)
+
+The Gram expansion also checks a physical boundary. Of the 214 ordered terms, 102 contribute to the leading quartic logarithm in the crossed channel. Their sum reproduces all eight harmonic-polylogarithm coefficients of $[U\log^4 U]I_{260}(V,U)$, where $U\to0$ and $Y=1-V$ is the angular variable.
+
+A separate integral identity uses a specific mixed minor. Set $G_{ij}=X_i\cdot X_j=s_{ij}$ in embedding coordinates. On the 18-propagator graph $I_{284}^{2314}$, insert $\det G_{(2,3,4,5,8,6),(1,2,3,5,8,7)}$ in the numerator, with the same external normalization on every term. Reflecting $X_6$ through the span of $X_2,X_3,X_4,X_5,X_8$ preserves its propagators and reverses the determinant. Its integral thus vanishes. This is a six-by-six minor whose vanishing requires integration. Expanding it gives a separate 87-term relation involving $I_{260}$ and the finite auxiliary graphs.
+
+The published four-prefactor fit uses a shorter graph subtraction. Write $a=s_{58}s_{67}$, $b=s_{57}s_{68}$, $c=s_{56}s_{78}$. After taking out the common external factor, subtracting the two ladder squares from $uI_{260}$ gives $a/(bc)-1/b-1/c=(a-b-c)/(bc)$ by ordinary algebra. Adding the known scalar, square-fishnet and $I_{214}$ terms defines $M$. This construction can be performed independently of row 540. The leading singularities motivate the ansatz for $M$, and channel OPE data and regularity test it. In particular, $G=2P_v$ is a function-level bootstrap result.
+
+The reduced graph is $M$. Write $d=z-\bar z$, $C$ for simultaneous inversion of the two endpoints, and $P_v$ for the function multiplying $v/[d(v-1)]$ in $I_{214}$. The tested ansatz is
 
 $$
 M=\mathfrak{l}_3 F+\mathfrak{l}_4 C(F)+\mathfrak{l}_5 G+\mathfrak{l}_6 C(G),\qquad G=2P_v,
@@ -20,7 +30,7 @@ Within two independent copies of the 1,648-dimensional period-free svMPL space, 
 
 On a common rational cut, the reduced graph $M$ has residue $\mathfrak{l}_5/24$ and $I_{214}$ has residue $\mathfrak{l}_5/48$. [Shared-contour calculation](independent/README.md#shared-rational-cut)
 
-With the released $F$ and the $P_v$ shapes held fixed, the degree-two cubic and quartic OPE logarithms fix the native and crossed normalizations independently to two. The two residuals have spin zero. Four held-out Euclidean boundary evaluations test the resulting signed graph. A fixed-$u$ differential equation for the uncut reduced graph eliminates the thirteen-propagator sector. The svMPL expression obeys the required diagonal boundary condition. Equality of the integrated source with the derivative of the bootstrapped expression remains open. [Differential identity and independent boundary tests](differential/README.md)
+With the released $F$ and the $P_v$ shapes held fixed, the coefficients of the cubic and quartic OPE logarithms at radial order two fix the native and crossed normalizations independently to two. The two residuals have spin zero. Four held-out Euclidean boundary evaluations test the resulting signed graph. A fixed-$u$ differential equation for the uncut reduced graph eliminates the thirteen-propagator sector. The svMPL expression obeys the required diagonal boundary condition. Equality of the integrated source with the derivative of the bootstrapped expression remains open. [Differential identity and independent boundary tests](differential/README.md)
 
 ## Reproduce the coefficient and boundary checks
 
@@ -37,7 +47,7 @@ OPENBLAS_NUM_THREADS=1 python runs/fourloopR260/independent/verify.py
 
 - The **weight-eight fit** starts with 1,356 pivots from the light-cone and angular constraints. Eliminating them leaves 292 directions for the radial conditions. Solving at both primes and lifting to rational numbers reproduces the published function in all 92,885 ordinary product-word coordinates. The solve and the archived fit use different independent subsets of the 4,609 generators. The `ope_*.npz` files contain the kinematic equations in pivot form and the remaining radial equations. Their row labels give the log power, pole or graph constraint, radial degree, and row within that block. Exact substitution in the sparse rational light-cone table checks all 3,772 coordinates of the full generator list.
 - The **function-space check** verifies 2,961 rational dependencies among the 4,609 generators and a nonzero rank-1,648 minor. The nonzero holomorphic length-eight coordinates recover all 1,162 coefficients of the native ancillary seed. The **period check** combines the fitted lower-weight seeds with the periods induced by weight eight in four external charts. [Period coefficients and fit record](fit.json)
-- The **withheld OPE test** compares frozen predictions for the reduced graph $M$ with independent graph coefficients. In both channels it tests the cubic logarithm at radial degree 21 and the quartic logarithm at degrees 25–28. It also tests native $\zeta_3\log^2 U$ at degrees 21–24. All 182 distinct angular coefficients agree modulo 1,000,003. The 102 repeated at 1,000,033 also agree. The formula digest identifies the PDF attachment named `R260HighLogs.mpl`. [Predictions and graph coefficients by degree and spin](boundary.json)
+- The **independent OPE check** compares frozen predictions for the reduced graph $M$ with graph coefficients reserved for this comparison. It tests the cubic logarithm at radial degree 21 and the quartic logarithm at degrees 25–28 in both channels. It also tests original-channel $\zeta_3\log^2 U$ at degrees 21–24. All 182 distinct angular coefficients agree modulo 1,000,003. The 102 repeated at 1,000,033 also agree. The formula digest identifies the PDF attachment named `R260HighLogs.mpl`. [Predictions and graph coefficients by degree and spin](boundary.json)
 
 ## Euclidean benchmarks
 

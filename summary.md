@@ -8,6 +8,8 @@ This project implements a **bootstrap method for computing multi-loop Feynman in
 2. Constructs an ansatz from a basis of transcendental functions (SVHPL/MPL)
 3. Fixes ansatz coefficients by matching to boundary conditions at 6 limits
 
+For the meaning of crossing projection, spurious-pole cancellation, weighted channel OPE data and the two kinds of period constraints, see the [boundary-condition definitions and examples](README.md#boundary-conditions-and-linear-constraints).
+
 ## Directory Structure
 
 ```

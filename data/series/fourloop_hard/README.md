@@ -13,7 +13,7 @@ conditions. They apply only where those analytic assumptions are established.
 The series agent projects these matrices onto the supplied ansatz and obtains
 right-hand sides from the separate [boundary expressions](../../boundaries/fourloop_hard/README.md).
 The initial export rebuilt the packets from research series and verified them
-exactly against every archived equation block. Earlier research integration checks regenerated N6 expansions for five
+exactly against every archived equation block. Earlier research integration checks regenerated expansions through weighted order six for five
 directions, including the two mixed odd functions used by I167/I246. The current
 review reruns the equation construction and exact solves against the packaged data.
 

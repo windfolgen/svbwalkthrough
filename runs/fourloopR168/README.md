@@ -13,7 +13,7 @@ python runs/fourloopR168/quartic.py
 
 The first command uses the word and period names in [the trial support](support.json). The two `graph_*.npz` files contain the OPE matrix and right-hand side after projection onto the exchange and inversion parities, and each sector's map back to its original word basis. The script solves both systems before comparing with the Maple formula.
 
-The second command fits the native $\log^4 u$ boundary independently. For $Y=1-v$, the eight binary HPL columns are $G_w(Y)/(24Y)$ with $|w|=4$ and last letter one. The graph supplies the coefficient of $Y^{n-1}$ from $-(T_n-T_{n-1})/12$, where $T_n=\sum_{j=1}^n[(H_n-H_{n-j})/j]^2$ and $H_n$ is the harmonic number. The first eight moments fix coefficients $2,-4,4$ on $0001,0011,0101$. The next 56 moments all agree over the rationals.
+The second command fits the native $\log^4 u$ boundary independently. For $Y=1-v$, the eight binary HPL columns are $G_w(Y)/(24Y)$ with $|w|=4$ and last letter one. The graph supplies the coefficient of $Y^{n-1}$ from $-(T_n-T_{n-1})/12$, where $T_n=\sum_{j=1}^n[(H_n-H_{n-j})/j]^2$ and $H_n$ is the harmonic number. The first eight OPE coefficients in the expansion in $Y$ fix coefficients $2,-4,4$ on $0001,0011,0101$. The next 56 OPE coefficients all agree over the rationals.
 
 | $(u,v)$ | $R_{168}$ | Direct signed graph (one standard error) |
 |---|---:|---:|

@@ -25,11 +25,11 @@ The files in `validation/` are archived scientific checks from the research,
 not numerical jobs rerun by `run.wl`.
 
 `run.wl` calls the original `ParseInput` and `SolveIntegrandSystem` entry
-points at order six. The boundary, series and solving agents include the new
+points at weighted OPE order six. The boundary, series and solving agents include the new
 procedures. The actual ansatz determines the matrix columns, so rational basis
 changes and leading-singularity rescalings are supported. The run uses
 certified boundary and series caches, just as the original workflow uses
-precomputed data; it does not repeat the large N6 IBP derivation each time.
+precomputed data. The graph OPE coefficients through weighted order six come from the archived integration-by-parts reduction.
 
 See [the integrated workflow](../../series_agent/WEIGHTED_BOOTSTRAP.md) and
 [the basis](../../data/ansatz/fourloop_hard/README.md).

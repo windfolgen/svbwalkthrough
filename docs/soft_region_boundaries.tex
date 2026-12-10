@@ -1,4 +1,4 @@
-\subsection{From soft regions to OPE boundary equations}\label{app:boundarymoments}
+\subsection{Channel OPE coefficients from soft and hard regions}\label{app:boundarymoments}
 For a fixed external ordering put \(U=u,\ Y=1-v,\ L=\log U\). A boundary value
 \(B_{mNk}=[U^mY^NL^k]I\) is a coefficient of the graph in this chart.
 A crossed boundary uses the same definition after relabeling the external
@@ -13,7 +13,23 @@ has \(U=t^2,\ Y=t(h+h^{-1})-t^2\). Thus a coefficient of \(t^nL^k\) at
 fixed angle is a specified linear combination of the \(B_{mNk}\). This is how
 the graph moments and the svMPL functions enter the same linear system.
 
-\paragraph{Calculating the graph side.}
+\paragraph{Which boundary condition is being used?}
+In the terminology of the companion \emph{Technical Notes on the Four-Loop
+Conformal Integral Bootstrap}, sections 1.1--1.4 (PDF pp.~2--13), crossing
+projection removes seed functions that vanish under the external symmetry.
+Cancellation of spurious poles tests the complete function at separated
+Euclidean points, for example at \(z=\bar z\) or \(z\bar z=1\), where
+individual terms can also have spurious logarithms. Channel OPE matching
+compares the graph and trial function coefficient by coefficient. After
+factoring out the leading \(U^{m_0}\), weighted order \(N\) retains
+\(U^rY^bL^k\) with \(2r+b\leq N\). One can also resolve these coefficients
+into angular harmonics of definite spin. A bound on zeta values multiplying
+a given power of \(L\), or cancellation of a forbidden period constant in
+several OPE charts, constrains the svMPL expansion. A vanishing elliptic
+contour integral instead expresses the return of a onefold primitive to its
+boundary value along the specified contour.
+
+\paragraph{Expansion of the graph by regions.}
 Fix \(x_1=0,\ x_3=e,\ e^2=1,\ x_4=\infty\), and take \(x_2=q\) near zero,
 with \(q^2=U\) and \(2e\cdot q=U+Y\). In \(D=4-2\epsilon\) dimensions, assign
 each integration point to the soft region (distance of order \(|q|\) from
@@ -35,7 +51,7 @@ Consequently \((a_0,\ldots,a_4)=A(1,-4,6,-4,1)\) and
 subleading Laurent coefficients.
 
 \needspace{9\baselineskip}
-\paragraph{Two held-out moments of \(I_{212}\).}
+\paragraph{The \(Y^{22}\log^2 U\) and \(Y^{23}\log^2 U\) coefficients of \(I_{212}\).}
 Here \(C_N=[U^0Y^NL^2]I_{212}\) in its primary OPE ordering.
 The fitted primary moments end at \(N=19\). In the two-soft calculation
 relabel the external vertices of basis graph 212 by \((2,4,1,3)\).

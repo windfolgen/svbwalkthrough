@@ -58,8 +58,8 @@ distinct from these fresh integration checks. Tests require Wolfram Language;
 legacy runs additionally use the normal package dependencies such as LiteRed.
 
 The shared expansion producer is checked against 336 frozen coefficients
-from its earlier N4/N6 formulas, covering both supplied prefactor families,
-all six channels and both pole orders. A new prefactor at N8 is independently
+from its earlier formulas at weighted orders 4 and 6, covering both supplied prefactor families,
+all six channels and both pole orders. A new prefactor at weighted order 8 is independently
 checked against its exact generating expression. No integral-number branch
 is used by the producer. Empty optional constraints and a basis with no
 redundancy directions also pass through the shared exact solver.
