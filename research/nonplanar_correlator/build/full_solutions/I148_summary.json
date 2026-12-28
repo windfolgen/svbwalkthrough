@@ -1,0 +1,472 @@
+{
+  "index": 148,
+  "kind": "algebraic_subtraction_split",
+  "decomposition": "I148(u,v) = v/d^2*F148(u,v) -2*((1-u+v)*I34(u,v) + v*(1+u-v)/u*I34(v,u) + (u+v-1)/u*I34(1/u,v/u))/d^2",
+  "algebraic_primitive": "I34",
+  "algebraic_term": "-2*((1-u+v)*I34(u,v) + v*(1+u-v)/u*I34(v,u) + (u+v-1)/u*I34(1/u,v/u))/d^2",
+  "algebraic_primitive_file": "I34_onefold.mpl",
+  "remainder_name": "F148",
+  "integral_symmetries": {
+    "C": "u**2",
+    "S": "v",
+    "W": "u/v"
+  },
+  "space": "2g",
+  "mixed_weight": false,
+  "weights": [
+    8
+  ],
+  "symmetries": {
+    "S": "v",
+    "C": "u",
+    "W": "1"
+  },
+  "sectors": [
+    [
+      8,
+      "1/d"
+    ]
+  ],
+  "prefactors": [
+    "1/d"
+  ],
+  "status": "SOLVED",
+  "qualification": "Unique in the indicated bootstrap space with the recorded constraints. The function space and subtraction are ansatz assumptions.",
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "third_prime": 1000037,
+    "mism": 0,
+    "n_nz": 74,
+    "max_den": 256,
+    "max_abs_num": 135
+  },
+  "period_report": {
+    "smw_raw": {
+      "zeta3": {
+        "1": 14,
+        "2": 0
+      },
+      "zeta5": {
+        "1": 0
+      },
+      "zeta3_squared": {
+        "1": 0
+      },
+      "zeta7": {
+        "1": 0
+      }
+    },
+    "grades": {
+      "bare": {
+        "active": 1,
+        "total_words": 8570,
+        "max_den": 256,
+        "non_pow2": 0
+      },
+      "zeta3": {
+        "active": 1,
+        "total_words": 742,
+        "max_den": 16,
+        "non_pow2": 0
+      },
+      "zeta5": {
+        "active": 0,
+        "total_words": 0,
+        "max_den": 1,
+        "non_pow2": 0
+      },
+      "zeta3_squared": {
+        "active": 1,
+        "total_words": 6,
+        "max_den": 1,
+        "non_pow2": 0
+      },
+      "zeta7": {
+        "active": 0,
+        "total_words": 0,
+        "max_den": 1,
+        "non_pow2": 0
+      }
+    }
+  },
+  "word_counts": {
+    "bare": [
+      516
+    ],
+    "zeta3": [
+      44
+    ],
+    "zeta5": [
+      0
+    ],
+    "zeta3_squared": [
+      2
+    ],
+    "zeta7": [
+      0
+    ]
+  },
+  "p2_5grade_verify": {
+    "prime": 1000037,
+    "n_ray": 8,
+    "slopes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "grades": {
+      "bare": {
+        "poly_lc_all3": true,
+        "ope_checks": 450,
+        "ope_bad": 0,
+        "passed": true
+      },
+      "zeta3": {
+        "pole_bad": 0,
+        "ope_checks": 540,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta5": {
+        "pole_bad": 0,
+        "ope_checks": 360,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta3_squared": {
+        "pole_bad": 0,
+        "ope_checks": 270,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta7": {
+        "pole_bad": 0,
+        "ope_checks": 180,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      }
+    }
+  },
+  "third_prime_5grade_verify": true,
+  "maple_3frame_exact": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "target_r_ords": [
+      3,
+      3,
+      5
+    ],
+    "series_orders": {
+      "1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "diffs": {
+      "2": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "5"
+      },
+      "3": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "5"
+      },
+      "5": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "5"
+      }
+    },
+    "elapsed_s": 72.9
+  },
+  "holdout": {
+    "third_prime": 1000037,
+    "checks": [
+      [
+        "1234",
+        14,
+        4,
+        8
+      ],
+      [
+        "1234",
+        14,
+        3,
+        8
+      ],
+      [
+        "1234",
+        16,
+        4,
+        9
+      ],
+      [
+        "1234",
+        16,
+        3,
+        9
+      ],
+      [
+        "1234",
+        18,
+        4,
+        10
+      ],
+      [
+        "1234",
+        18,
+        3,
+        10
+      ],
+      [
+        "1234",
+        20,
+        4,
+        11
+      ],
+      [
+        "1234",
+        20,
+        3,
+        11
+      ],
+      [
+        "1234",
+        22,
+        4,
+        12
+      ],
+      [
+        "1234",
+        22,
+        3,
+        12
+      ],
+      [
+        "1432",
+        14,
+        4,
+        8
+      ],
+      [
+        "1432",
+        14,
+        3,
+        8
+      ],
+      [
+        "1432",
+        16,
+        4,
+        9
+      ],
+      [
+        "1432",
+        16,
+        3,
+        9
+      ],
+      [
+        "1432",
+        18,
+        4,
+        10
+      ],
+      [
+        "1432",
+        18,
+        3,
+        10
+      ],
+      [
+        "1432",
+        20,
+        4,
+        11
+      ],
+      [
+        "1432",
+        20,
+        3,
+        11
+      ],
+      [
+        "1432",
+        22,
+        4,
+        12
+      ],
+      [
+        "1432",
+        22,
+        3,
+        12
+      ],
+      [
+        "1324",
+        14,
+        4,
+        8
+      ],
+      [
+        "1324",
+        14,
+        3,
+        8
+      ],
+      [
+        "1324",
+        16,
+        4,
+        9
+      ],
+      [
+        "1324",
+        16,
+        3,
+        9
+      ],
+      [
+        "1324",
+        18,
+        4,
+        10
+      ],
+      [
+        "1324",
+        18,
+        3,
+        10
+      ],
+      [
+        "1324",
+        20,
+        4,
+        11
+      ],
+      [
+        "1324",
+        20,
+        3,
+        11
+      ],
+      [
+        "1324",
+        22,
+        4,
+        12
+      ],
+      [
+        "1324",
+        22,
+        3,
+        12
+      ]
+    ],
+    "rotation_degree": 22,
+    "radial": [
+      {
+        "frame": "1234",
+        "ok": true,
+        "rank": 0,
+        "rem": 0
+      },
+      {
+        "frame": "1432",
+        "ok": true,
+        "rank": 0,
+        "rem": 0
+      },
+      {
+        "frame": "1324",
+        "ok": true,
+        "rank": 0,
+        "rem": 0
+      }
+    ],
+    "resolve_omit": [
+      12,
+      13
+    ]
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": 149.79894305932717,
+      "imag": 2.987617368431216e-11,
+      "maple_real": 149.79894305926405,
+      "maple_imag": 1.6012815380508713e-18,
+      "maple_rel_diff": 4.2139560771102163e-13,
+      "I34_values": [
+        32.39438020131037,
+        28.343326572019883,
+        18.77337391506257
+      ],
+      "I148_total": 107.24434656897375,
+      "trillo": 106.90930030181491,
+      "trillo_err": 0.22834595721099846,
+      "z_score": 1.4672747932614014
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": 118.00971746086299,
+      "imag": 3.680002682110049e-11,
+      "maple_real": 118.00971746088419,
+      "maple_imag": 1.5068795767495806e-18,
+      "maple_rel_diff": 1.7966821454435953e-13,
+      "I34_values": [
+        25.28289699662228,
+        34.835801116225795,
+        20.114954668252082
+      ],
+      "I148_total": 54.330559322087474,
+      "trillo": 54.29687375473201,
+      "trillo_err": 0.13863978119925746,
+      "z_score": 0.24297187332579814
+    }
+  ],
+  "maple_max_rel_diff": 4.2139560771102163e-13,
+  "maple_max_imag": 1.6012815380508713e-18,
+  "verified_4way": true,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/F148_svmpl.mpl",
+  "audit_directory": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/standalone27"
+}

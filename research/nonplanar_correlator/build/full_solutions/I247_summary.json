@@ -1,0 +1,216 @@
+{
+  "index": 247,
+  "status": "SOLVED",
+  "kind": "algebraic_subtraction_split",
+  "decomposition": "I247(u, v) = R247_clean(u, v) + I136(u, v) + I13(u, v) - (1/u^2)*I33(v/u, 1/u) - (v/u^2)*I33(1/u, v/u)",
+  "algebraic_primitive": "I33",
+  "algebraic_primitive_file": "I33_onefold.mpl",
+  "remainder_name": "R247_clean",
+  "space": "2g",
+  "mixed_weight": false,
+  "weights": [
+    8
+  ],
+  "symmetries": {
+    "S": "v"
+  },
+  "sectors": [
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "1/(d*v - d)"
+    ],
+    [
+      8,
+      "1/(d*u - d)"
+    ],
+    [
+      8,
+      "-v/(d*u - d*v)"
+    ],
+    [
+      8,
+      "d**(-2)"
+    ],
+    [
+      8,
+      "v/d**2"
+    ],
+    [
+      8,
+      "u/d**2"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "1/(d*v - d)",
+    "1/(d*u - d)",
+    "-v/(d*u - d*v)",
+    "d**(-2)",
+    "v/d**2",
+    "u/d**2"
+  ],
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "rem1": 162,
+    "mism": 0,
+    "max_den": 8192
+  },
+  "period_report": {
+    "zeta3": {
+      "1": 238,
+      "2": 24,
+      "joint_box2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "maple_3frame_n2_exact": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "diffs": {
+      "2": {
+        "1234_N2": "0",
+        "1432_N2": "0",
+        "1324_N2": "0"
+      },
+      "3": {
+        "1234_N2": "0",
+        "1432_N2": "0",
+        "1324_N2": "0"
+      },
+      "5": {
+        "1234_N2": "0",
+        "1432_N2": "0",
+        "1324_N2": "0"
+      }
+    },
+    "elapsed_s": 741.2
+  },
+  "word_counts": {
+    "bare": [
+      537,
+      421,
+      72,
+      64,
+      368,
+      581,
+      103
+    ],
+    "zeta3": [
+      44,
+      34,
+      14,
+      12,
+      31,
+      49,
+      0
+    ],
+    "zeta5": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      0
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 9.971329814930264e-13,
+    "max_imag": 6.451747228867745e-13,
+    "S_sym_abs_diff": 1.1137127850583757e-18,
+    "S_sym_rel_diff": 1.9650442613258108e-20,
+    "I13_S_sym_rel_diff": 4.321401725482091e-22,
+    "elapsed_s": 2052.2
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "R247_clean_real": 141.6905469989065,
+      "R247_clean_imag": 1.3249634956225216e-11,
+      "trillo": 154.69050294555495,
+      "trillo_err": 0.3287692838929441,
+      "R247_clean_maple_real": 141.6905469990478,
+      "R247_clean_maple_imag": -2.865308354161032e-18,
+      "R247_clean_maple_rel_diff": 9.971329814930264e-13,
+      "I136_maple_real": 119.85039429614065,
+      "I136_maple_imag": -1.134e-20,
+      "I13_maple_real": 78.2675760377794,
+      "I13_maple_imag": 1e-20,
+      "R247_maple_real": 339.8085173329678,
+      "I33_vu_1u_GL22": 10.280037498111795,
+      "I33_1u_vu_GL22": 15.987290515652719,
+      "alg_part_GL12": -185.27691715096768,
+      "alg_part_GL22": -185.27726338192093,
+      "alg_part_imag": -6.451747228867745e-13,
+      "alg_conv_rel": 1.8687179793963272e-06,
+      "I247_total": 154.5312539510469,
+      "z_score": -0.48437917503241323
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "R247_clean_real": 64.005671770284,
+      "R247_clean_imag": 8.055773685090498e-12,
+      "trillo": 114.34723184269274,
+      "trillo_err": 0.43829087033221736,
+      "R247_clean_maple_real": 64.0056717702734,
+      "R247_clean_maple_imag": 1.3550106338629148e-18,
+      "R247_clean_maple_rel_diff": 1.6563059685695433e-13,
+      "I136_maple_real": 93.1203082626765,
+      "I136_maple_imag": 1.6508227612638377e-20,
+      "I13_maple_real": 57.68279388422445,
+      "I13_maple_imag": 1e-20,
+      "R247_maple_real": 214.80877391717434,
+      "I33_vu_1u_GL22": 23.73930026514688,
+      "I33_1u_vu_GL22": 42.07946718677184,
+      "alg_part_GL12": -101.00938426091055,
+      "alg_part_GL22": -101.00872339216232,
+      "alg_part_imag": -4.3995007991279015e-14,
+      "alg_conv_rel": 6.54268983938368e-06,
+      "I247_total": 113.80005052501201,
+      "z_score": -1.2484433391596088
+    }
+  ],
+  "maple_max_rel_diff": 9.971329814930264e-13,
+  "maple_max_imag": 6.451747228867745e-13,
+  "maple_S_sym_rel": 1.9650442613258108e-20,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/R247_clean_svmpl.mpl"
+}

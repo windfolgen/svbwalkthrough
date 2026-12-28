@@ -1,0 +1,107 @@
+{
+ "index": 108,
+ "status": "SOLVED",
+ "kind": "elliptic_subtraction",
+ "decomposition": "I108(u, v) = (v / 2) * I26(u, v) + R108(u, v)",
+ "elliptic_primitive": "I26",
+ "elliptic_prefactor": "v / 2",
+ "remainder_name": "R108",
+ "remainder_space": "2",
+ "remainder_mpl": "R108_svmpl.mpl",
+ "prefactors": [
+  "1/d"
+ ],
+ "weight7": {},
+ "symbol_ranks": {
+  "divisors": [
+   0,
+   0
+  ],
+  "1234": [
+   94,
+   94
+  ],
+  "1432": [
+   116,
+   116
+  ],
+  "1324": [
+   116,
+   116
+  ]
+ },
+ "z3_coupled_box": 2,
+ "period_report": {
+  "zeta3": {
+   "w8_b1": 37,
+   "w8_b2": 0
+  },
+  "zeta5": {
+   "w8_b1": 0
+  },
+  "zeta3_squared": {
+   "w8_b1": 0
+  },
+  "zeta7": {
+   "w8_b1": 0
+  }
+ },
+ "svmpl_word_counts": {
+  "bare": [
+   610
+  ],
+  "zeta3": [
+   51
+  ],
+  "zeta5": [
+   3
+  ],
+  "zeta3_squared": [
+   1
+  ],
+  "zeta7": [
+   1
+  ]
+ },
+ "maple_verify": {
+  "max_rel_diff": 7.200424197014877e-14,
+  "max_imag": 1.258110612432609e-18,
+  "passed": true
+ },
+ "evals": [
+  {
+   "u": 0.3,
+   "v": 0.4,
+   "I26_deg16": 102.19373668758672,
+   "I26_deg24": 102.19373668758675,
+   "I26_conv_rel": 2.781159624027754e-16,
+   "elliptic_part": 20.438747337517352,
+   "R108_real": 89.79941623574162,
+   "R108_imag": -1.365184557424998e-12,
+   "R108_maple_real": 89.79941623574808,
+   "R108_maple_imag": -1.838902974339213e-19,
+   "R108_maple_rel_diff": 7.200424197014877e-14,
+   "I108_total": 110.23816357325897,
+   "trillo": 110.43985781577743,
+   "trillo_err": 0.18189854658994506,
+   "z_score": -1.1088282248518302
+  },
+  {
+   "u": 0.6,
+   "v": 0.3,
+   "I26_deg16": 69.7061512451703,
+   "I26_deg24": 69.70615124517029,
+   "I26_conv_rel": 2.038680153953648e-16,
+   "elliptic_part": 10.455922686775542,
+   "R108_real": 76.52069058923375,
+   "R108_imag": 3.6217309479685435e-13,
+   "R108_maple_real": 76.52069058923162,
+   "R108_maple_imag": 1.258110612432609e-18,
+   "R108_maple_rel_diff": 2.7856886691248367e-14,
+   "I108_total": 86.97661327600929,
+   "trillo": 87.05051403101865,
+   "trillo_err": 0.05466744163860099,
+   "z_score": -1.3518239155567147
+  }
+ ]
+}

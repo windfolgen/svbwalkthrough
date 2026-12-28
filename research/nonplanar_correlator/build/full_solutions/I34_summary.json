@@ -1,0 +1,67 @@
+{
+ "index": 34,
+ "tier": "1-LS clean algebraic one-fold (pure binary {0,1} svHPL radial kernel)",
+ "status": "SOLVED",
+ "symmetries": {
+  "S": "1"
+ },
+ "prefactors": [
+  "sqrt(v)/d"
+ ],
+ "exact_identity": "I34(u, v) = -(sqrt(v)/(z - zz)) * int_0^1 (2*sqrt(v)/(1 - s^2*v)) * I34C1(1 - s*(1-z), 1 - s*(1-zz)) ds  (v < 1; for v > 1 use S: I34(u,v) = I34(u/v, 1/v))",
+ "euler_differential_identity": "(1 - v)*(z - zz)*(-(1-z)*d_z - (1-zz)*d_zz)[I34(u, v)] = -2*v * I34C1(z, zz)",
+ "c1_structure": {
+  "total_terms": 59,
+  "weight7_words": 56,
+  "zeta3_weight4_words": 3,
+  "alphabet": [
+   "0",
+   "1"
+  ],
+  "zz_letters": 0,
+  "coefficients": "pure integers in {-4, -2, +2, +4}, max_den = 1",
+  "exact_exchange_odd": true,
+  "exact_S_odd_rel": [
+   1.252e-22,
+   1.513e-21
+  ]
+ },
+ "ope_exact_zero_checks": {
+  "channel_1432_N6": "EXACT ZERO Euler-differential match across all 112 terms (t^0..t^9: [True, True, True, True, True, True, True, True, True, True])",
+  "channel_1234_N2": "EXACT ZERO Euler-differential match across all 10 terms (t^0..t^4: [True, True, True, True, False])"
+ },
+ "quadrature_verification": {
+  "pt_0304": {
+   "n12": 32.39439250252696,
+   "n22": 32.3943868011182,
+   "rel_conv": 1.7599989761251354e-07,
+   "imag_n22": -1.435234420848995e-13
+  },
+  "pt_0603": {
+   "n12": 25.28290611971503,
+   "n22": 25.282902322465,
+   "rel_conv": 1.5019043234933238e-07,
+   "imag_n22": 2.193940732024325e-15
+  }
+ },
+ "evals": [
+  {
+   "u": 0.3,
+   "v": 0.4,
+   "real": 32.3943868011182,
+   "imag": -1.435234420848995e-13,
+   "trillo": 32.364821434922746,
+   "trillo_err": 0.025957893650725053,
+   "z_score": 1.138974008957395
+  },
+  {
+   "u": 0.6,
+   "v": 0.3,
+   "real": 25.282902322465,
+   "imag": 2.193940732024325e-15,
+   "trillo": 25.255834420383493,
+   "trillo_err": 0.020508462537115187,
+   "z_score": 1.319840628351301
+  }
+ ]
+}

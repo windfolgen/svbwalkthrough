@@ -1,0 +1,124 @@
+{
+  "index": 219,
+  "status": "SOLVED",
+  "kind": "mixed_weight_elliptic_subtraction",
+  "mixed_weight": true,
+  "decomposition": "I219(u, v) = u * I26(u, v) + R219(u, v)",
+  "elliptic_primitive": "I26",
+  "elliptic_prefactor": "u",
+  "remainder_name": "R219",
+  "remainder_space": "0",
+  "remainder_mpl": "R219_svmpl.mpl",
+  "weights": [
+    8,
+    7,
+    6,
+    5
+  ],
+  "sectors": [
+    [
+      6,
+      "1/d"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      8,
+      "1/d"
+    ],
+    [
+      5,
+      "1/d"
+    ]
+  ],
+  "prefactors": [
+    "1/d"
+  ],
+  "period_report": {
+    "zeta3": {
+      "1": 91,
+      "2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      8,
+      12,
+      22,
+      0
+    ],
+    "zeta3": [
+      2,
+      5,
+      5,
+      2
+    ],
+    "zeta5": [
+      1,
+      2,
+      1,
+      0
+    ],
+    "zeta3_squared": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_max_rel_diff": 5.752650427800234e-14,
+  "maple_max_imag": 1.40076852091012e-20,
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "I26_deg16": 102.19373668758672,
+      "I26_deg20": 102.19373668758672,
+      "I26_conv_rel": 0.0,
+      "elliptic_part": 30.658121006276016,
+      "R_real": 75.43258523442043,
+      "R_imag": -2.099093076397881e-13,
+      "R_maple_real": 75.43258523442259,
+      "R_maple_imag": 1.601281538050871e-21,
+      "R_maple_rel_diff": 2.8635501620392516e-14,
+      "I_total": 106.09070624069645,
+      "trillo": 106.05439859355836,
+      "trillo_err": 0.05390174888694689,
+      "z_score": 0.6735894082813388
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "I26_deg16": 69.7061512451703,
+      "I26_deg20": 69.70615124517029,
+      "I26_conv_rel": 2.038680153953648e-16,
+      "elliptic_part": 41.82369074710217,
+      "R_real": 55.95261929072049,
+      "R_imag": -2.0041250283528277e-13,
+      "R_maple_real": 55.95261929072371,
+      "R_maple_imag": 1.40076852091012e-20,
+      "R_maple_rel_diff": 5.752650427800234e-14,
+      "I_total": 97.77631003782267,
+      "trillo": 97.6913525657798,
+      "trillo_err": 0.062173571643955476,
+      "z_score": 1.3664563543074653
+    }
+  ]
+}

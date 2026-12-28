@@ -1,0 +1,101 @@
+{
+ "index": 146,
+ "tier": 3,
+ "status": "SOLVED",
+ "space": "2",
+ "mixed_weight": false,
+ "symmetries": {
+  "S": "v"
+ },
+ "exact_decomposition": "I146(u, v) = -(2*v/u^3)*[I33(v/u, 1/u) + I33(1/u, v/u)] + (1/u)*R146(u, v)  [equiv. u*I146 = 2*I240 + D146]",
+ "prefactors": [
+  "v/(d*sqrt((1-v)^2 - 4*u))",
+  "v/(d*sqrt((1-v)^2 - 4*u*v))",
+  "v/(d*(v - 1))",
+  "v/d**2"
+ ],
+ "r146_prefactors": [
+  "v/(d*(v - 1))",
+  "v/d**2"
+ ],
+ "weight7": "EXACTLY ZERO (D146^(7) = -3*v*zeta_3*(Phi^(1))^2 cancels 2*R240^(7) identically!)",
+ "letter_D": "EXACTLY ZERO across all grades (R146 collapses from 2g to minimal space 2; sec 0 is pure svHPL!)",
+ "svmpl_word_counts": {
+  "bare": [
+   72,
+   799
+  ],
+  "zeta3": [
+   14,
+   63
+  ],
+  "zeta5": [
+   2,
+   4
+  ],
+  "zeta3_squared": [
+   0,
+   1
+  ],
+  "zeta7": [
+   0,
+   0
+  ]
+ },
+ "crt_verification": {
+  "primes": [
+   1000003,
+   1000033
+  ],
+  "d146_bare_nnz": 374,
+  "bad": 0,
+  "max_den": 2048,
+  "falsifiability_z5_pert1_fails": true
+ },
+ "maple_verify": {
+  "max_rel_diff": 4.613e-13,
+  "max_imag": 5.993e-18,
+  "file": "I146_svmpl.mpl"
+ },
+ "evals": [
+  {
+   "u": 0.3,
+   "v": 0.4,
+   "real": 163.61561466541093,
+   "r146_real": 282.5720345658303,
+   "r146_over_u": 941.9067818861009,
+   "ab_146_real": 778.29116722069,
+   "maple_r146_real": 282.5720345658303,
+   "maple_r146_imag": -1.38e-18,
+   "trillo": 162.29707785817163,
+   "trillo_err": 0.3746790196776195,
+   "z_score": 3.519110326416969
+  },
+  {
+   "u": 0.6,
+   "v": 0.3,
+   "real": 67.12590281524484,
+   "r146_real": 149.9734678504847,
+   "r146_over_u": 249.95577975080784,
+   "ab_146_real": 182.829876935563,
+   "maple_r146_real": 149.9734678504847,
+   "maple_r146_imag": -5.993e-18,
+   "trillo": 66.97240192198097,
+   "trillo_err": 0.15758325882821123,
+   "z_score": 0.9740939133084302
+  },
+  {
+   "u": 0.7,
+   "v": 0.8,
+   "real": 67.40113656102062,
+   "r146_real": 199.8414442870169,
+   "r146_over_u": 285.4877775528813,
+   "ab_146_real": 218.0866409918607,
+   "maple_r146_real": 199.8414442870169,
+   "maple_r146_imag": -2.5e-14,
+   "trillo": 67.38717083033917,
+   "trillo_err": 0.04726591922833987,
+   "z_score": 0.2954714709763825
+  }
+ ]
+}

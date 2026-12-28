@@ -1,0 +1,72 @@
+{
+ "index": 111,
+ "tier": "3-LS clean algebraic (I33 + 2-LS window-2)",
+ "status": "SOLVED",
+ "space": "2",
+ "exact_decomposition": "I111(u, v) = I33(u, v) + R111(u, v) = P_y(u/v, 1/v)/(d*sqrt((u-v)^2 - 4*v)) + R111(u, v)",
+ "prefactors": [
+  "1/(d*sqrt((u - v)^2 - 4*v))",
+  "-1/(d*(u - v))",
+  "1/(u*d)"
+ ],
+ "r111_prefactors": [
+  "-1/(d*(u - v))",
+  "1/(d*u)"
+ ],
+ "weight7": {},
+ "svmpl_word_counts": {
+  "bare": [
+   581,
+   337
+  ],
+  "zeta3": [
+   44,
+   25
+  ],
+  "zeta5": [
+   2,
+   0
+  ],
+  "zeta3_squared": [
+   0,
+   0
+  ],
+  "zeta7": [
+   0,
+   0
+  ]
+ },
+ "maple_verify": {
+  "max_rel_diff": 8.912287566724444e-12,
+  "max_imag": 7.073992008844887e-16,
+  "passed": true
+ },
+ "evals": [
+  {
+   "u": 0.3,
+   "v": 0.4,
+   "real": 157.56683385709655,
+   "r111_real": 76.57493516070973,
+   "i33_real": 80.99189869638683,
+   "imag": 2.854978414239671e-10,
+   "maple_r111_real": 76.57493516040348,
+   "trillo": 157.71503465250836,
+   "trillo_err": 0.1061093904172901,
+   "z_score": -1.3966793591876254,
+   "trillo_samples": 1000000
+  },
+  {
+   "u": 0.6,
+   "v": 0.3,
+   "real": 109.02155845349306,
+   "r111_real": 25.81813087943145,
+   "i33_real": 83.2034275740616,
+   "imag": 1.1440414729293177e-10,
+   "maple_r111_real": 25.81813087966155,
+   "trillo": 108.95562490113335,
+   "trillo_err": 0.10835302680746102,
+   "z_score": 0.6085067884339825,
+   "trillo_samples": 1000000
+  }
+ ]
+}

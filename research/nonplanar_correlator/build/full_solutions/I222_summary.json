@@ -1,0 +1,234 @@
+{
+  "index": 222,
+  "status": "SOLVED",
+  "kind": "algebraic_subtraction",
+  "decomposition": "I222(u, v) = R222(u, v) + ((1 + v)/v) * I34(u, v)",
+  "algebraic_primitive": "I34",
+  "algebraic_primitive_file": "I34_onefold.mpl",
+  "remainder_name": "R222",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7,
+    6,
+    5
+  ],
+  "symmetries": {},
+  "sectors": [
+    [
+      5,
+      "1/d"
+    ],
+    [
+      5,
+      "1/(d*v)"
+    ],
+    [
+      5,
+      "u/(d*v)"
+    ],
+    [
+      5,
+      "1/v"
+    ],
+    [
+      6,
+      "1/d"
+    ],
+    [
+      6,
+      "1/(d*v)"
+    ],
+    [
+      6,
+      "u/(d*v)"
+    ],
+    [
+      6,
+      "1/v"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      7,
+      "1/(d*v)"
+    ],
+    [
+      7,
+      "u/(d*v)"
+    ],
+    [
+      7,
+      "1/v"
+    ],
+    [
+      8,
+      "1/d"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "1/(d*v)",
+    "u/(d*v)",
+    "1/v"
+  ],
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "rem1": 0,
+    "mism": 0,
+    "max_den": 1024
+  },
+  "period_report": {
+    "zeta3": {
+      "1": 248,
+      "2": 22,
+      "joint_box2_b2_2": "crt_rejected",
+      "3": "inconsistent",
+      "4": "inconsistent",
+      "5": "inconsistent",
+      "w3_box3": "inconsistent",
+      "adapt_box3": 12,
+      "joint_adapt_box3": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      10,
+      8,
+      8,
+      12,
+      36,
+      32,
+      32,
+      50,
+      80,
+      74,
+      74,
+      75,
+      206
+    ],
+    "zeta3": [
+      2,
+      1,
+      1,
+      1,
+      4,
+      4,
+      4,
+      5,
+      9,
+      7,
+      7,
+      6,
+      13
+    ],
+    "zeta5": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      2
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 8.211527899327713e-13,
+    "max_imag": 2.8776960506584177e-19,
+    "elapsed_s": 701.1
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "R222_real": -29.674281134631997,
+      "R222_imag": -1.4687181687374776e-11,
+      "trillo": 83.69032830909485,
+      "trillo_err": 0.16904059494106116,
+      "R222_maple_real": -29.674281134613395,
+      "R222_maple_imag": -1.3138954949356152e-19,
+      "R222_maple_rel_diff": 6.268731073151834e-13,
+      "I34_uv_GL12": 32.39439250252696,
+      "I34_uv_GL22": 32.39438680111818,
+      "alg_part_GL12": 113.38037375884436,
+      "alg_part_GL22": 113.38035380391362,
+      "alg_part_imag": 5.856484011484587e-14,
+      "alg_conv_rel": 1.7599989827053763e-07,
+      "I222_total": 83.70607266930023,
+      "z_score": 0.0931395219643196
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "R222_real": -10.738361312164585,
+      "R222_imag": 5.068065157520656e-12,
+      "trillo": 98.67240436369931,
+      "trillo_err": 0.0924219833878078,
+      "R222_maple_real": -10.738361312155767,
+      "R222_maple_imag": -2.8776960506584177e-19,
+      "R222_maple_rel_diff": 8.211527899327713e-13,
+      "I34_uv_GL12": 25.282906119715015,
+      "I34_uv_GL22": 25.282902322465024,
+      "alg_part_GL12": 109.5592598520984,
+      "alg_part_GL22": 109.55924339734842,
+      "alg_part_imag": -1.1617883774467275e-13,
+      "alg_conv_rel": 1.5019043096576618e-07,
+      "I222_total": 98.82088208519266,
+      "z_score": 1.6065195319421932
+    }
+  ],
+  "maple_max_rel_diff": 8.211527899327713e-13,
+  "maple_max_imag": 2.8776960506584177e-19,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/R222_svmpl.mpl"
+}

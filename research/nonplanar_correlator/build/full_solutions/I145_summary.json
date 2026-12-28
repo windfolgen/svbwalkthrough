@@ -1,0 +1,782 @@
+{
+  "index": 145,
+  "kind": "characteristic_quadrature",
+  "remainder_name": "K145",
+  "integral_symmetries": {
+    "C": "u**2"
+  },
+  "decomposition": "For U=z*zz, V=(1-z)*(1-zz), write T_i(U,V)=V*I_i(V,U). The following quadrature gives I145(V,U)=T_145(U,V)/V. Interchange the input ratios for I145(u,v).",
+  "kernel_definition": "L=-z^2*partial_z-zz^2*partial_zz. K145(U,V)=2*L(T_145-4*T_26)-4*(V-1)*(1+V-U)*I26(V,U). The Maple file supplies K145.",
+  "quadrature_variables": "Take 1/z=a-i*b, 1/zz=a+i*b in the Euclidean region. Put U(t)=1/(t^2+b^2), V(t)=1+(1-2*t)*U(t). Use z(t)=1/(t-i*b), zz(t)=1/(t+i*b). Removable singularities are taken by limits.",
+  "quadrature": "T_145(U,V)=70*zeta(7)+4*(T_26(U,V)-C(U))-integral_{a}^{infinity} [K145(U(t),V(t))/2+2*(V(t)-1)*(1+V(t)-U(t))*I26(V(t),U(t))+160*t*U(t)*zeta(5)] dt",
+  "counterterm": "C(U)=-20*log(U)*zeta(5)-18*zeta(3)^2+40*zeta(5). The integration constant uses T_145 -> 70*zeta(7) and T_26-C(U) -> 0 as t -> infinity.",
+  "elliptic_primitive": "I26",
+  "elliptic_primitive_file": "/home/ana/Documents/svbwalkthrough-elliptic-release/anc/fourloopI26.mpl",
+  "dependencies": [
+    "I26"
+  ],
+  "ansatz": "The characteristic differential equation is an empirical bootstrap ansatz. The reduced fit is unique on four weight-seven sectors in each of three fields after imposing the second logarithm. The second log of I26 is derived independently from the ancillary radial GPL kernel. See Characteristic.md.",
+  "exact_q": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "target_r_ords": [
+      3,
+      3,
+      3
+    ],
+    "checks": {
+      "1234_c2_bare": 36,
+      "1234_c2_zeta3": 36,
+      "1234_c2_zeta5": 36,
+      "1234_c2_zeta3_squared": 36,
+      "1234_c2_zeta7": 36,
+      "1234_c3_bare": 36,
+      "1234_c3_zeta3": 36,
+      "1234_c3_zeta5": 36,
+      "1234_c3_zeta3_squared": 36,
+      "1234_c3_zeta7": 36,
+      "1234_c5_bare": 36,
+      "1234_c5_zeta3": 36,
+      "1234_c5_zeta5": 36,
+      "1234_c5_zeta3_squared": 36,
+      "1234_c5_zeta7": 36,
+      "1432_c2_bare": 36,
+      "1432_c2_zeta3": 36,
+      "1432_c2_zeta5": 36,
+      "1432_c2_zeta3_squared": 36,
+      "1432_c2_zeta7": 36,
+      "1432_c3_bare": 36,
+      "1432_c3_zeta3": 36,
+      "1432_c3_zeta5": 36,
+      "1432_c3_zeta3_squared": 36,
+      "1432_c3_zeta7": 36,
+      "1432_c5_bare": 36,
+      "1432_c5_zeta3": 36,
+      "1432_c5_zeta5": 36,
+      "1432_c5_zeta3_squared": 36,
+      "1432_c5_zeta7": 36,
+      "1324_c2_bare": 36,
+      "1324_c2_zeta3": 36,
+      "1324_c2_zeta5": 36,
+      "1324_c2_zeta3_squared": 36,
+      "1324_c2_zeta7": 36,
+      "1324_c3_bare": 36,
+      "1324_c3_zeta3": 36,
+      "1324_c3_zeta5": 36,
+      "1324_c3_zeta3_squared": 36,
+      "1324_c3_zeta7": 36,
+      "1324_c5_bare": 36,
+      "1324_c5_zeta3": 36,
+      "1324_c5_zeta5": 36,
+      "1324_c5_zeta3_squared": 36,
+      "1324_c5_zeta7": 36
+    },
+    "method": "Rational power-log series on full transported words (all 8 letters)"
+  },
+  "reduced_refits": [
+    {
+      "prime": 1000003,
+      "angular_n": 16,
+      "second_n": 10,
+      "checks": 36,
+      "initial": 3,
+      "remaining": 0,
+      "passed": true
+    },
+    {
+      "prime": 1000033,
+      "angular_n": 16,
+      "second_n": 10,
+      "checks": 36,
+      "initial": 3,
+      "remaining": 0,
+      "passed": true
+    },
+    {
+      "prime": 1000037,
+      "angular_n": 16,
+      "second_n": 10,
+      "checks": 36,
+      "initial": 3,
+      "remaining": 0,
+      "passed": true
+    }
+  ],
+  "quadrature_checks": [
+    [
+      {
+        "u": 0.4,
+        "v": 0.3,
+        "b": 0.7806247497998002,
+        "a": 1.3749999999999998,
+        "Lambda": 400,
+        "outer": 9,
+        "panels": 5,
+        "inner": 22,
+        "degree": 135,
+        "tolerance": 1e-11,
+        "F_start": -985.1268502178121,
+        "integral": -901.9616834387074,
+        "max_imag": 4.0345033461138803e-11,
+        "I26_vu": 102.19373668758375,
+        "T145": 39.46731724599573,
+        "I145_vu": 131.5577241533191,
+        "imag": 1.3325078933607508e-11
+      },
+      {
+        "u": 0.3,
+        "v": 0.6,
+        "b": 1.404358295529393,
+        "a": 1.1666666666666667,
+        "Lambda": 400,
+        "outer": 9,
+        "panels": 5,
+        "inner": 22,
+        "degree": 135,
+        "tolerance": 1e-11,
+        "F_start": -985.1275585048473,
+        "integral": -866.281406500513,
+        "max_imag": 1.921562677882741e-11,
+        "I26_vu": 69.70615124516725,
+        "T145": 48.44861098406702,
+        "I145_vu": 80.74768497344503,
+        "imag": 3.5069035042748096e-12
+      },
+      {
+        "u": 0.3,
+        "v": 0.4,
+        "b": 1.0408329997330665,
+        "a": 1.5,
+        "Lambda": 400,
+        "outer": 9,
+        "panels": 5,
+        "inner": 22,
+        "degree": 135,
+        "tolerance": 1e-11,
+        "F_start": -985.1270965399767,
+        "integral": -879.5891318369687,
+        "max_imag": 1.7068329234260177e-11,
+        "I26_vu": 94.1082858784754,
+        "T145": 45.035292702552624,
+        "I145_vu": 112.58823175638156,
+        "imag": 3.749543235085861e-12
+      },
+      {
+        "u": 0.6,
+        "v": 0.3,
+        "b": 0.7021791477646964,
+        "a": 1.0833333333333335,
+        "Lambda": 400,
+        "outer": 9,
+        "panels": 5,
+        "inner": 22,
+        "degree": 135,
+        "tolerance": 1e-11,
+        "F_start": -985.1267897650085,
+        "integral": -918.307193924177,
+        "max_imag": 3.355113542614483e-11,
+        "I26_vu": 85.12743350798672,
+        "T145": 35.33332436875253,
+        "I145_vu": 117.77774789584177,
+        "imag": 1.20907069409134e-11
+      }
+    ],
+    [
+      {
+        "u": 0.4,
+        "v": 0.3,
+        "b": 0.7806247497998002,
+        "a": 1.3749999999999998,
+        "Lambda": 1250,
+        "outer": 13,
+        "panels": 6,
+        "inner": 30,
+        "degree": 180,
+        "tolerance": 1e-12,
+        "F_start": -1174.2998770197253,
+        "integral": -1091.1346909281544,
+        "max_imag": 7.908590703267631e-11,
+        "I26_vu": 102.19373668758371,
+        "T145": 39.46729793352961,
+        "I145_vu": 131.55765977843203,
+        "imag": 1.0761323184436629e-11
+      },
+      {
+        "u": 0.3,
+        "v": 0.6,
+        "b": 1.404358295529393,
+        "a": 1.1666666666666667,
+        "Lambda": 1250,
+        "outer": 13,
+        "panels": 6,
+        "inner": 30,
+        "degree": 180,
+        "tolerance": 1e-12,
+        "F_start": -1174.2999494310584,
+        "integral": -1055.4537781008542,
+        "max_imag": 4.123947967162197e-11,
+        "I26_vu": 69.70615124516722,
+        "T145": 48.448591658197074,
+        "I145_vu": 80.74765276366179,
+        "imag": -6.109290367983058e-12
+      },
+      {
+        "u": 0.3,
+        "v": 0.4,
+        "b": 1.0408329997330665,
+        "a": 1.5,
+        "Lambda": 1250,
+        "outer": 13,
+        "panels": 6,
+        "inner": 30,
+        "degree": 180,
+        "tolerance": 1e-12,
+        "F_start": -1174.299902202272,
+        "integral": -1068.7619181798475,
+        "max_imag": 3.270724522207212e-11,
+        "I26_vu": 94.10828587847533,
+        "T145": 45.03527338313597,
+        "I145_vu": 112.58818345783993,
+        "imag": 6.43487536169265e-12
+      },
+      {
+        "u": 0.6,
+        "v": 0.3,
+        "b": 0.7021791477646964,
+        "a": 1.0833333333333335,
+        "Lambda": 1250,
+        "outer": 13,
+        "panels": 6,
+        "inner": 30,
+        "degree": 180,
+        "tolerance": 1e-12,
+        "F_start": -1174.2998708393923,
+        "integral": -1107.4802556644033,
+        "max_imag": 3.267918782441752e-11,
+        "I26_vu": 85.12743350798665,
+        "T145": 35.33330503459504,
+        "I145_vu": 117.77768344865015,
+        "imag": 1.096630319304573e-11
+      }
+    ],
+    [
+      {
+        "u": 0.4,
+        "v": 0.3,
+        "b": 0.7806247497998002,
+        "a": 1.3749999999999998,
+        "Lambda": 2500,
+        "outer": 16,
+        "panels": 7,
+        "inner": 34,
+        "degree": 196,
+        "tolerance": 2e-13,
+        "F_start": -1289.33085994084,
+        "integral": -1206.1656730116645,
+        "max_imag": 3.798331924327062e-11,
+        "I26_vu": 102.19373668758368,
+        "T145": 39.46729709592498,
+        "I145_vu": 131.5576569864166,
+        "imag": 7.947537509016232e-12
+      },
+      {
+        "u": 0.3,
+        "v": 0.6,
+        "b": 1.404358295529393,
+        "a": 1.1666666666666667,
+        "Lambda": 2500,
+        "outer": 16,
+        "panels": 7,
+        "inner": 34,
+        "degree": 196,
+        "tolerance": 2e-13,
+        "F_start": -1289.3308780366208,
+        "integral": -1170.4847058688415,
+        "max_imag": 3.323473402656043e-11,
+        "I26_vu": 69.70615124516723,
+        "T145": 48.44859082062206,
+        "I145_vu": 80.74765136770344,
+        "imag": 4.7453031511972625e-12
+      },
+      {
+        "u": 0.3,
+        "v": 0.4,
+        "b": 1.0408329997330665,
+        "a": 1.5,
+        "Lambda": 2500,
+        "outer": 16,
+        "panels": 7,
+        "inner": 34,
+        "degree": 196,
+        "tolerance": 2e-13,
+        "F_start": -1289.3308662340226,
+        "integral": -1183.7928813739077,
+        "max_imag": 5.849548025076917e-11,
+        "I26_vu": 94.10828587847533,
+        "T145": 45.03527254544565,
+        "I145_vu": 112.58818136361413,
+        "imag": 6.316620773219468e-12
+      },
+      {
+        "u": 0.6,
+        "v": 0.3,
+        "b": 0.7021791477646964,
+        "a": 1.0833333333333335,
+        "Lambda": 2500,
+        "outer": 16,
+        "panels": 7,
+        "inner": 34,
+        "degree": 196,
+        "tolerance": 2e-13,
+        "F_start": -1289.3308583963599,
+        "integral": -1222.5112423838075,
+        "max_imag": 6.486303623503117e-11,
+        "I26_vu": 85.12743350798668,
+        "T145": 35.33330419703162,
+        "I145_vu": 117.77768065677208,
+        "imag": 1.0674736717128285e-11
+      }
+    ],
+    [
+      {
+        "u": 0.4,
+        "v": 0.3,
+        "b": 0.7806247497998002,
+        "a": 1.3749999999999998,
+        "Lambda": 12000,
+        "outer": 15,
+        "panels": 8,
+        "inner": 30,
+        "degree": 190,
+        "tolerance": 2e-13,
+        "F_start": -1549.6032704096958,
+        "integral": -1466.4380833283965,
+        "max_imag": 4.65630779489697e-11,
+        "I26_vu": 102.19373668758371,
+        "T145": 39.4672969438011,
+        "I145_vu": 131.55765647933703,
+        "imag": 1.5040353451565545e-11
+      },
+      {
+        "u": 0.3,
+        "v": 0.6,
+        "b": 1.404358295529393,
+        "a": 1.1666666666666667,
+        "Lambda": 12000,
+        "outer": 15,
+        "panels": 8,
+        "inner": 30,
+        "degree": 190,
+        "tolerance": 2e-13,
+        "F_start": -1549.6032711948574,
+        "integral": -1430.7570988745417,
+        "max_imag": 3.883684863291821e-11,
+        "I26_vu": 69.70615124516722,
+        "T145": 48.44859066808567,
+        "I145_vu": 80.74765111347612,
+        "imag": 2.3423187627189784e-12
+      },
+      {
+        "u": 0.3,
+        "v": 0.4,
+        "b": 1.0408329997330665,
+        "a": 1.5,
+        "Lambda": 12000,
+        "outer": 15,
+        "panels": 8,
+        "inner": 30,
+        "degree": 190,
+        "tolerance": 2e-13,
+        "F_start": -1549.603270682752,
+        "integral": -1444.0652856701613,
+        "max_imag": 2.1436804488544563e-11,
+        "I26_vu": 94.10828587847533,
+        "T145": 45.03527239296977,
+        "I145_vu": 112.58818098242443,
+        "imag": 3.63084055427022e-12
+      },
+      {
+        "u": 0.6,
+        "v": 0.3,
+        "b": 0.7021791477646964,
+        "a": 1.0833333333333335,
+        "Lambda": 12000,
+        "outer": 15,
+        "panels": 8,
+        "inner": 30,
+        "degree": 190,
+        "tolerance": 2e-13,
+        "F_start": -1549.6032703426815,
+        "integral": -1482.7836541776426,
+        "max_imag": 8.64361422076473e-11,
+        "I26_vu": 85.12743350798665,
+        "T145": 35.33330404454503,
+        "I145_vu": 117.77768014848344,
+        "imag": 6.387907560388017e-12
+      }
+    ]
+  ],
+  "evaluation_notes": "The pure kernel and the integrated total are different quantities. The kernel is evaluated at (u,v) as printed in the table. The integral total at (u,v) uses the kernel along a characteristic through (v,u). The numerical quadrature uses a finite endpoint and its degree-two OPE. The largest change between the last two settings is below 1e-6, an empirical convergence check.",
+  "direct_integrations": [
+    {
+      "index": 145,
+      "u": 0.3,
+      "v": 0.4,
+      "samples": 400000,
+      "seed": 1450910,
+      "mean": 131.7525874038927,
+      "error": 0.14399753168154406,
+      "z_score": -1.3537101801631897
+    },
+    {
+      "index": 145,
+      "u": 0.6,
+      "v": 0.3,
+      "samples": 400000,
+      "seed": 1450911,
+      "mean": 80.71728931957716,
+      "error": 0.08801982749689866,
+      "z_score": 0.34494266533334833
+    }
+  ],
+  "space": "2g",
+  "mixed_weight": false,
+  "weights": [
+    7
+  ],
+  "symmetries": {
+    "S": "-1"
+  },
+  "sectors": [
+    [
+      7,
+      "1"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      7,
+      "u/d"
+    ],
+    [
+      7,
+      "v/d"
+    ]
+  ],
+  "prefactors": [
+    "1",
+    "1/d",
+    "u/d",
+    "v/d"
+  ],
+  "status": "SOLVED",
+  "qualification": "Unique in the indicated bootstrap space with the recorded constraints. The function space and subtraction are ansatz assumptions.",
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "third_prime": 1000037,
+    "mism": 0,
+    "n_nz": 300,
+    "max_den": 1024,
+    "max_abs_num": 525
+  },
+  "period_report": {
+    "smw_raw": {
+      "zeta3": {
+        "1": 56,
+        "2": 6,
+        "joint_box2": 0
+      },
+      "zeta5": {
+        "1": 0
+      },
+      "zeta3_squared": {
+        "1": 0
+      },
+      "zeta7": {
+        "1": 0
+      }
+    },
+    "grades": {
+      "bare": {
+        "active": 4,
+        "total_words": 13032,
+        "max_den": 1024,
+        "non_pow2": 0
+      },
+      "zeta3": {
+        "active": 4,
+        "total_words": 600,
+        "max_den": 32,
+        "non_pow2": 0
+      },
+      "zeta5": {
+        "active": 3,
+        "total_words": 24,
+        "max_den": 1,
+        "non_pow2": 0
+      },
+      "zeta3_squared": {
+        "active": 3,
+        "total_words": 6,
+        "max_den": 1,
+        "non_pow2": 0
+      },
+      "zeta7": {
+        "active": 0,
+        "total_words": 0,
+        "max_den": 1,
+        "non_pow2": 0
+      }
+    }
+  },
+  "word_counts": {
+    "bare": [
+      48,
+      82,
+      159,
+      82
+    ],
+    "zeta3": [
+      4,
+      6,
+      10,
+      6
+    ],
+    "zeta5": [
+      2,
+      3,
+      0,
+      3
+    ],
+    "zeta3_squared": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "p2_5grade_verify": {
+    "prime": 1000037,
+    "n_ray": 8,
+    "slopes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "grades": {
+      "bare": {
+        "poly_lc_all3": true,
+        "ope_checks": 450,
+        "ope_bad": 0,
+        "passed": true
+      },
+      "zeta3": {
+        "pole_bad": 0,
+        "ope_checks": 450,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta5": {
+        "pole_bad": 0,
+        "ope_checks": 270,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta3_squared": {
+        "pole_bad": 0,
+        "ope_checks": 180,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta7": {
+        "pole_bad": 0,
+        "ope_checks": 90,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      }
+    }
+  },
+  "third_prime_5grade_verify": true,
+  "maple_3frame_exact": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "target_r_ords": [
+      3,
+      3,
+      3
+    ],
+    "series_orders": {
+      "1": {
+        "r_orders": [
+          0,
+          0,
+          0
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "u/d": {
+        "r_orders": [
+          1,
+          -1,
+          -1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "v/d": {
+        "r_orders": [
+          -1,
+          1,
+          -1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "inverse_comparison_power_of_x": 0,
+    "inverse_comparison_r_order": 3,
+    "diffs": {
+      "2": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "3"
+      },
+      "3": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "3"
+      },
+      "5": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "3"
+      }
+    },
+    "elapsed_s": 67.4
+  },
+  "holdout": {
+    "checks": [
+      [
+        "1234",
+        3,
+        4,
+        17,
+        23,
+        150
+      ],
+      [
+        "1432",
+        3,
+        4,
+        17,
+        39,
+        678
+      ],
+      [
+        "1432",
+        2,
+        2,
+        11,
+        25,
+        146
+      ]
+    ],
+    "passed": true,
+    "prime": 1000003,
+    "note": "The third and fourth logs also entered the initial direction screen. The second-log rows above degree ten were excluded from fitting."
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": 168.70650875115487,
+      "imag": -2.0654995450562506e-12,
+      "maple_real": 168.70650875115285,
+      "maple_imag": 2.4430663438091063e-19,
+      "maple_rel_diff": 1.1961253803996433e-14,
+      "I145_total": 131.55765647933703,
+      "trillo": 131.32182014804533,
+      "trillo_err": 0.12688276474069066,
+      "z_score": 1.8586947705125316
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": 117.0504775302096,
+      "imag": 1.837064942612377e-12,
+      "maple_real": 117.05047753020202,
+      "maple_imag": -1.3703306383511228e-19,
+      "maple_rel_diff": 6.483182792620234e-14,
+      "I145_total": 80.74765111347612,
+      "trillo": 80.78496080973233,
+      "trillo_err": 0.13363186234049765,
+      "z_score": -0.2791976075371567
+    }
+  ],
+  "maple_max_rel_diff": 6.483182792620234e-14,
+  "maple_max_imag": 2.4430663438091063e-19,
+  "verified_4way": true,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/K145_svmpl.mpl",
+  "audit_directory": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/standalone27"
+}

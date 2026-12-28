@@ -1,0 +1,98 @@
+{
+  "index": 177,
+  "space": "2",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7
+  ],
+  "sectors": [
+    [
+      7,
+      "1/d"
+    ],
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "u/(d*(v - 1))"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "u/(d*(v - 1))"
+  ],
+  "period_report": {
+    "zeta3": {
+      "1": 89,
+      "2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      20,
+      180,
+      490
+    ],
+    "zeta3": [
+      0,
+      14,
+      47
+    ],
+    "zeta5": [
+      0,
+      0,
+      2
+    ],
+    "zeta3_squared": [
+      1,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0
+    ]
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": 89.7497434718111,
+      "imag": -1.0824913440078246e-12,
+      "trillo": 89.7919664952571,
+      "trillo_err": 0.05092071084453806,
+      "z_score": -0.8291915557680754,
+      "maple_real": 89.74974347181231,
+      "maple_imag": 1.790364506783075e-18,
+      "maple_rel_diff": 1.3458786666855961e-14
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": 106.61616995519434,
+      "imag": -1.5469305001051723e-12,
+      "trillo": 106.57457675216895,
+      "trillo_err": 0.06831659672993239,
+      "z_score": 0.608830138155314,
+      "maple_real": 106.6161699551958,
+      "maple_imag": 8.438580773804366e-19,
+      "maple_rel_diff": 1.3728855916329734e-14
+    }
+  ],
+  "maple_max_rel_diff": 1.3728855916329734e-14,
+  "maple_max_imag": 1.790364506783075e-18,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/I177_svmpl.mpl"
+}

@@ -1,0 +1,432 @@
+{
+  "index": 308,
+  "kind": "algebraic_elliptic_numerator_split",
+  "remainder_name": "B308",
+  "decomposition": "I308(u,v) = B308(u,v) + I156(u,v) + u*I145(u,v) + 2*I58(1/u,v/u)/u - 2*I33(v/u,1/u)/u",
+  "dependencies": [
+    "I156_summary.json",
+    "I145_summary.json",
+    "I58_summary.json",
+    "I33_onefold.mpl"
+  ],
+  "algebraic_primitive": "I33",
+  "algebraic_primitive_file": "I33_onefold.mpl",
+  "elliptic_primitive": "I26",
+  "boundary_source": "Degree-two graph data in the three charts with the standard lower-graph transformations.",
+  "ansatz": "The 37.14,56.14 numerator split and the observed R308 coefficients motivate removing I156. Independent 2g fits in 1/d at weights seven and eight fix all 407 bare coordinates without a support mask. The zeta(3) lift uses the exact and box-one prefix conditions. Use full eight-letter transport at zeta(3)^2.",
+  "evaluation_notes": "B308SV is the remainder. Assemble using the stated formula and continuous limits at removable poles. The numerical checks use the I33 quadrature from I267 and I58 crossing from I292. Their precision is lower than that of the Maple remainder.",
+  "angular_note": "For I33_1324 the local graph rows at relative degrees 27 through 30 replace repeated lower rows in the original cache during replay. The direct solve ends at degree 16.",
+  "suffix_checks": 32112,
+  "direct_integrations": [
+    {
+      "index": 308,
+      "u": 0.3,
+      "v": 0.4,
+      "samples": 150000,
+      "seed": 9033080,
+      "mean": 101.03855433055904,
+      "error": 0.09740658697564131,
+      "distances_squared": [
+        [
+          0,
+          0.5477225575051661,
+          1,
+          0.6324555320336759
+        ],
+        [
+          0.5477225575051661,
+          0,
+          0.6324555320336759,
+          1
+        ],
+        [
+          1,
+          0.6324555320336759,
+          0,
+          0.5477225575051661
+        ],
+        [
+          0.6324555320336759,
+          1,
+          0.5477225575051661,
+          0
+        ]
+      ],
+      "coefficient": 0.21908902300206645
+    },
+    {
+      "index": 308,
+      "u": 0.6,
+      "v": 0.3,
+      "samples": 150000,
+      "seed": 9033081,
+      "mean": 81.49765346762034,
+      "error": 0.1733406546734227,
+      "distances_squared": [
+        [
+          0,
+          0.7745966692414834,
+          1,
+          0.5477225575051661
+        ],
+        [
+          0.7745966692414834,
+          0,
+          0.5477225575051661,
+          1
+        ],
+        [
+          1,
+          0.5477225575051661,
+          0,
+          0.7745966692414834
+        ],
+        [
+          0.5477225575051661,
+          1,
+          0.7745966692414834,
+          0
+        ]
+      ],
+      "coefficient": 0.23237900077244497
+    }
+  ],
+  "exact_q": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "target_r_ords": [
+      3,
+      3,
+      5
+    ],
+    "checks": {
+      "1234_c2_bare": 36,
+      "1234_c2_zeta3": 36,
+      "1234_c2_zeta5": 36,
+      "1234_c2_zeta3_squared": 36,
+      "1234_c2_zeta7": 36,
+      "1234_c3_bare": 36,
+      "1234_c3_zeta3": 36,
+      "1234_c3_zeta5": 36,
+      "1234_c3_zeta3_squared": 36,
+      "1234_c3_zeta7": 36,
+      "1234_c5_bare": 36,
+      "1234_c5_zeta3": 36,
+      "1234_c5_zeta5": 36,
+      "1234_c5_zeta3_squared": 36,
+      "1234_c5_zeta7": 36,
+      "1432_c2_bare": 36,
+      "1432_c2_zeta3": 36,
+      "1432_c2_zeta5": 36,
+      "1432_c2_zeta3_squared": 36,
+      "1432_c2_zeta7": 36,
+      "1432_c3_bare": 36,
+      "1432_c3_zeta3": 36,
+      "1432_c3_zeta5": 36,
+      "1432_c3_zeta3_squared": 36,
+      "1432_c3_zeta7": 36,
+      "1432_c5_bare": 36,
+      "1432_c5_zeta3": 36,
+      "1432_c5_zeta5": 36,
+      "1432_c5_zeta3_squared": 36,
+      "1432_c5_zeta7": 36,
+      "1324_c2_bare": 36,
+      "1324_c2_zeta3": 36,
+      "1324_c2_zeta5": 36,
+      "1324_c2_zeta3_squared": 36,
+      "1324_c2_zeta7": 36,
+      "1324_c3_bare": 36,
+      "1324_c3_zeta3": 36,
+      "1324_c3_zeta5": 36,
+      "1324_c3_zeta3_squared": 36,
+      "1324_c3_zeta7": 36,
+      "1324_c5_bare": 36,
+      "1324_c5_zeta3": 36,
+      "1324_c5_zeta5": 36,
+      "1324_c5_zeta3_squared": 36,
+      "1324_c5_zeta7": 36
+    },
+    "method": "Rational power-log series on full transported words (all 8 letters)"
+  },
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7
+  ],
+  "symmetries": {},
+  "sectors": [
+    [
+      7,
+      "1/d"
+    ],
+    [
+      8,
+      "1/d"
+    ]
+  ],
+  "prefactors": [
+    "1/d"
+  ],
+  "status": "SOLVED",
+  "qualification": "Unique in the indicated bootstrap space with the recorded constraints. The function space and subtraction are ansatz assumptions.",
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "third_prime": 1000037,
+    "mism": 0,
+    "n_nz": 107,
+    "max_den": 256,
+    "max_abs_num": 107
+  },
+  "period_report": {
+    "smw_raw": {
+      "zeta3": {
+        "1": 0
+      },
+      "zeta5": {
+        "1": 0
+      },
+      "zeta3_squared": {
+        "full_tail": 0
+      },
+      "zeta7": {
+        "1": 0
+      }
+    },
+    "grades": {
+      "bare": {
+        "active": 2,
+        "total_words": 12699,
+        "max_den": 256,
+        "non_pow2": 0
+      },
+      "zeta3": {
+        "active": 2,
+        "total_words": 686,
+        "max_den": 16,
+        "non_pow2": 0
+      },
+      "zeta5": {
+        "active": 2,
+        "total_words": 18,
+        "max_den": 1,
+        "non_pow2": 0
+      },
+      "zeta3_squared": {
+        "active": 1,
+        "total_words": 2,
+        "max_den": 1,
+        "non_pow2": 0
+      },
+      "zeta7": {
+        "active": 0,
+        "total_words": 0,
+        "max_den": 1,
+        "non_pow2": 0
+      }
+    }
+  },
+  "word_counts": {
+    "bare": [
+      20,
+      412
+    ],
+    "zeta3": [
+      6,
+      31
+    ],
+    "zeta5": [
+      2,
+      1
+    ],
+    "zeta3_squared": [
+      1,
+      0
+    ],
+    "zeta7": [
+      0,
+      0
+    ]
+  },
+  "p2_5grade_verify": {
+    "prime": 1000037,
+    "n_ray": 8,
+    "slopes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "grades": {
+      "bare": {
+        "poly_lc_all3": true,
+        "ope_checks": 450,
+        "ope_bad": 0,
+        "passed": true
+      },
+      "zeta3": {
+        "pole_bad": 0,
+        "ope_checks": 540,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta5": {
+        "pole_bad": 0,
+        "ope_checks": 360,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta3_squared": {
+        "pole_bad": 0,
+        "ope_checks": 270,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta7": {
+        "pole_bad": 0,
+        "ope_checks": 180,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      }
+    }
+  },
+  "third_prime_5grade_verify": true,
+  "maple_3frame_exact": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "target_r_ords": [
+      3,
+      3,
+      5
+    ],
+    "series_orders": {
+      "1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "inverse_comparison_power_of_x": 0,
+    "inverse_comparison_r_order": 5,
+    "diffs": {
+      "2": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "5"
+      },
+      "3": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "5"
+      },
+      "5": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "5"
+      }
+    },
+    "elapsed_s": 87.9
+  },
+  "holdout": {
+    "checks": [
+      [
+        "1234",
+        346,
+        4
+      ],
+      [
+        "1432",
+        346,
+        4
+      ],
+      [
+        "1324",
+        346,
+        4
+      ]
+    ],
+    "fresh": 12,
+    "additional": 1038,
+    "passed": true,
+    "prime": 1000003,
+    "note": "Direct two-sector fit uses through degree 16. Rows through 27 and four highest spins through 38. Fresh counts k=3 above 36. Reindexed I33 locally in 1324 for 27 to 30."
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": -112.03184772401565,
+      "imag": -4.635876555126634e-12,
+      "maple_real": -112.03184772400134,
+      "maple_imag": -1.1401453919027707e-18,
+      "maple_rel_diff": 1.2773448790617973e-13,
+      "I33_vu_1u_over_u": 34.26679232544302,
+      "I58_C_over_u": 66.86608572772299,
+      "I145_uv": 131.55765647933703,
+      "I156_uv": 108.47581098407677,
+      "I308_total": 101.10984700843647,
+      "trillo": 101.03855433055904,
+      "trillo_err": 0.09740658697564131,
+      "z_score": 0.731908180863228
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": -83.78550166367842,
+      "imag": 2.9356159671705873e-12,
+      "maple_real": -83.78550166368777,
+      "maple_imag": 0.0,
+      "maple_rel_diff": 1.1160334684318641e-13,
+      "I33_vu_1u_over_u": 39.56549939596043,
+      "I58_C_over_u": 56.413131776741494,
+      "I145_uv": 80.74765111347612,
+      "I156_uv": 83.06818488483242,
+      "I308_total": 81.42653865079245,
+      "trillo": 81.49765346762034,
+      "trillo_err": 0.1733406546734227,
+      "z_score": -0.4102604606049778
+    }
+  ],
+  "maple_max_rel_diff": 1.2773448790617973e-13,
+  "maple_max_imag": 1.1401453919027707e-18,
+  "verified_4way": true,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/B308_svmpl.mpl",
+  "audit_directory": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/standalone27"
+}

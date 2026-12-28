@@ -1,0 +1,49 @@
+{
+ "index": 33,
+ "tier": "1-LS clean algebraic one-fold",
+ "status": "SOLVED",
+ "prefactors": [
+  "1/(d*sqrt((u - v)^2 - 4*v))"
+ ],
+ "exact_identity": "I33(u, v) = P_y(u/v, 1/v) / ((z - zz) * sqrt((u - v)^2 - 4*v))",
+ "relation_to_planar_I214": "Exact S-crossing of the algebraic one-fold primitive P_y from planar I214, with zero rational weight-8 sector.",
+ "ope_exact_zero_checks": {
+  "channel_1234_N2": "EXACT ZERO across all 15 terms (bare, L, L^2, L^3, zeta3, zeta5, zeta7)",
+  "channel_1432_N2": "EXACT ZERO differential match across all 27 terms (denominators up to 839808)",
+  "channel_1324_N2": "EXACT ZERO differential match across all 28 terms (denominators up to 93312)"
+ },
+ "quadrature_verification": {
+  "pt_0304": {
+   "n12": 80.99189677883956,
+   "n22": 80.99189869638683,
+   "rel_conv": 2.3675790995466937e-08,
+   "imag_n22": -1.526e-16
+  },
+  "pt_0603": {
+   "n12": 83.20360165460919,
+   "n22": 83.2034275740616,
+   "rel_conv": 2.0922280806947295e-06,
+   "imag_n22": 8.703e-15
+  }
+ },
+ "evals": [
+  {
+   "u": 0.3,
+   "v": 0.4,
+   "real": 80.99189869638683,
+   "imag": -1.526e-16,
+   "trillo": 81.00931137336204,
+   "trillo_err": 0.07639648904641266,
+   "z_score": -0.22792509436701316
+  },
+  {
+   "u": 0.6,
+   "v": 0.3,
+   "real": 83.2034275740616,
+   "imag": 8.703e-15,
+   "trillo": 83.20081398930793,
+   "trillo_err": 0.07244562833136518,
+   "z_score": 0.03607650059601274
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+  "index": 331,
+  "status": "SOLVED",
+  "kind": "algebraic_subtraction",
+  "decomposition": "I331(u, v) = R331(u, v) - (1/v) * I33(u/v, 1/v)",
+  "algebraic_primitive": "I33",
+  "algebraic_primitive_file": "I33_onefold.mpl",
+  "remainder_name": "R331",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7
+  ],
+  "symmetries": {},
+  "sectors": [
+    [
+      7,
+      "1/d"
+    ],
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "v/(d*u - d)"
+    ],
+    [
+      8,
+      "1/(d*v - d)"
+    ],
+    [
+      8,
+      "(-u + v + 1)/d**2"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "v/(d*u - d)",
+    "1/(d*v - d)",
+    "(-u + v + 1)/d**2"
+  ],
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "rem1": 0,
+    "mism": 0,
+    "max_den": 8192
+  },
+  "period_report": {
+    "zeta3": {
+      "1": 332,
+      "2": 31,
+      "3": "inconsistent",
+      "4": "inconsistent",
+      "5": "inconsistent",
+      "adapt_box3": 12,
+      "joint_adapt_box3": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    },
+    "maple_3frame_ope_exact": {
+      "passed": true,
+      "slopes": [
+        2,
+        3,
+        5
+      ],
+      "diffs": {
+        "2": {
+          "1234_N2": "0",
+          "1432_N2": "0",
+          "1324_N1": "0"
+        },
+        "3": {
+          "1234_N2": "0",
+          "1432_N2": "0",
+          "1324_N1": "0"
+        },
+        "5": {
+          "1234_N2": "0",
+          "1432_N2": "0",
+          "1324_N1": "0"
+        }
+      },
+      "elapsed_s": 463.3
+    }
+  },
+  "word_counts": {
+    "bare": [
+      20,
+      728,
+      324,
+      505,
+      8
+    ],
+    "zeta3": [
+      8,
+      66,
+      39,
+      47,
+      4
+    ],
+    "zeta5": [
+      2,
+      5,
+      4,
+      2,
+      2
+    ],
+    "zeta3_squared": [
+      1,
+      2,
+      0,
+      0,
+      1
+    ],
+    "zeta7": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 1.0197539236772988e-13,
+    "max_imag": 4.800171755559642e-15,
+    "elapsed_s": 738.8
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "R331_real": 154.67610478029655,
+      "R331_imag": 2.4915207562984756e-11,
+      "trillo": 116.31764562215812,
+      "trillo_err": 0.13558650141161652,
+      "R331_maple_real": 154.6761047802846,
+      "R331_maple_imag": 1.1004458965014608e-18,
+      "R331_maple_rel_diff": 7.735868243641759e-14,
+      "I33_S_u": 0.7499999999999999,
+      "I33_S_v": 2.5,
+      "I33_S_GL12": 15.263914059710563,
+      "I33_S_GL22": 15.263907419821585,
+      "I33_S_imag": -1.9200687022238568e-15,
+      "alg_part_GL12": -38.15978514927641,
+      "alg_part_GL22": -38.15976854955396,
+      "alg_part_imag": 4.800171755559642e-15,
+      "alg_conv_rel": 4.350058472808338e-07,
+      "I331_total": 116.51633623073063,
+      "z_score": 1.4654158526394596
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "R331_real": 115.10782868505247,
+      "R331_imag": -7.254226962716615e-12,
+      "trillo": 84.36188326447265,
+      "trillo_err": 0.14179855093859983,
+      "R331_maple_real": 115.1078286850642,
+      "R331_maple_imag": -1.877052458665651e-19,
+      "R331_maple_rel_diff": 1.0197539236772988e-13,
+      "I33_S_u": 2.0,
+      "I33_S_v": 3.3333333333333335,
+      "I33_S_GL12": 9.185241270668863,
+      "I33_S_GL22": 9.185234428607089,
+      "I33_S_imag": -8.180488824043094e-17,
+      "alg_part_GL12": -30.61747090222954,
+      "alg_part_GL22": -30.617448095356963,
+      "alg_part_imag": 2.726829608014364e-16,
+      "alg_conv_rel": 7.448978931199188e-07,
+      "I331_total": 84.49038058970724,
+      "z_score": 0.9061963213589629
+    }
+  ],
+  "maple_max_rel_diff": 1.0197539236772988e-13,
+  "maple_max_imag": 4.800171755559642e-15,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/R331_svmpl.mpl"
+}

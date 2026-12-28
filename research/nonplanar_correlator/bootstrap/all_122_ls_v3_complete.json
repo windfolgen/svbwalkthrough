@@ -1,0 +1,4682 @@
+{
+  "meta": {
+    "version": "v3.1_hardened_complete",
+    "generated_at": "2026-12-11 06:28:04",
+    "wall_seconds": 415.1,
+    "count_total": 122,
+    "count_solved": 50,
+    "count_remaining": 72
+  },
+  "integrals": [
+    {
+      "index": 33,
+      "v3_status": "Success",
+      "v3_timing": 1.02,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "1/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "1/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [
+        "Sqrt[u^2 - 4*v - 2*u*v + v^2]"
+      ],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 34,
+      "v3_status": "Success",
+      "v3_timing": 0.25,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "Sqrt[v]/d"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "Sqrt[v]/d"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_sqrt_uv_star_family"
+    },
+    {
+      "index": 57,
+      "v3_status": "Success",
+      "v3_timing": 2.08,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 58,
+      "v3_status": "Empty",
+      "v3_timing": 4.29,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 0,
+      "v3_w0_prefs": [],
+      "v3_wd_counts": {
+        "1": 2
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(1 + u - v)/(d*u)",
+          "u^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 59,
+      "v3_status": "Success",
+      "v3_timing": 3.19,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "1/(d*(-1 + v))",
+        "v/(d*(-1 + v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 63,
+      "v3_status": "Empty",
+      "v3_timing": 4.0,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 0,
+      "v3_w0_prefs": [],
+      "v3_wd_counts": {
+        "2": 1
+      },
+      "v3_wd_prefs": {
+        "2": [
+          "v/(d*u^2)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I29"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I29",
+          "channel": "I29(v)",
+          "type": "MatchingBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I29"
+    },
+    {
+      "index": 66,
+      "v3_status": "Success",
+      "v3_timing": 2.8000000000000003,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "(-1 + u - v)/d^2",
+        "(-1 + d + u - v)/d^2"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 67,
+      "v3_status": "Success",
+      "v3_timing": 4.9,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "1/(d*u)",
+        "v/(d*u)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 90,
+      "v3_status": "Success",
+      "v3_timing": 4.95,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "(u*v)/(d*(-1 + v)^2)"
+      ],
+      "v3_wd_counts": {
+        "1": 6
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(u*v)/(d*(-1 + v)^2)",
+          "(-1 + u + v)/(d*(-1 + v))",
+          "(-1 + v)^(-1)",
+          "(1 + u - v)/(d*(-1 + v))",
+          "(1 - d - 2*u + d*u + u^2 - 2*v + d*v + v^2)/(u*(-1 + v)*v)",
+          "(1 + d - 2*u - d*u + u^2 - 2*v - d*v + v^2)/(u*(-1 + v)*v)"
+        ]
+      },
+      "v3_alg_count": 7,
+      "v3_alg_prefs": [
+        "(u*(-1 + d + u + 2*Sqrt[v] - v)^2*(1 + d - u + v)^(3/2))/(d*(1 + Sqrt[v])^2*Sqrt[1 - d - u + v]*(1 + d - u - 2*Sqrt[v] + v)^2)",
+        "(u*(-1 + d + u - 2*Sqrt[v] - v)^2*(1 + d - u + v)^(3/2))/(d*(-1 + Sqrt[v])^2*Sqrt[1 - d - u + v]*(1 + d - u + 2*Sqrt[v] + v)^2)",
+        "(u*(-1 + u + 2*Sqrt[v] - v)*v)/(d*(-1 + d^4 + 4*u - 6*u^2 + 4*u^3 - u^4 - 8*Sqrt[v] + 8*u*Sqrt[v] + 4*v + 12*u*v - 4*u^2*v + 4*u^3*v + 16*v^(3/2) + 8*u*v^(3/2) - 6*v^2 - 4*u*v^2 - 6*u^2*v^2 - 8*v^(5/2) + 4*v^3 + 4*u*v^3 - v^4))",
+        "(u*(1 - d - u + v)^(3/2)*(1 + d - u - 2*Sqrt[v] + v)^2)/(d*(1 + Sqrt[v])^2*(-1 + d + u + 2*Sqrt[v] - v)^2*Sqrt[1 + d - u + v])",
+        "(u*(1 - d - u + v)^(3/2)*(1 + d - u + 2*Sqrt[v] + v)^2)/(d*(-1 + Sqrt[v])^2*(-1 + d + u - 2*Sqrt[v] - v)^2*Sqrt[1 + d - u + v])",
+        "(u*Sqrt[v])/(d*(1 + Sqrt[v])^2)",
+        "(u*Sqrt[v])/(d*(-1 + Sqrt[v])^2)"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 98,
+      "v3_status": "Success",
+      "v3_timing": 2.41,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 105,
+      "v3_status": "Success",
+      "v3_timing": 1.1,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "1/(d*(-1 + v))",
+        "v/(d*(-1 + v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 108,
+      "v3_status": "Success",
+      "v3_timing": 4.41,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 111,
+      "v3_status": "Success",
+      "v3_timing": 5.34,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 4,
+      "v3_w0_prefs": [
+        "1/(d*(u - v))",
+        "1/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])",
+        "1/(d*u)",
+        "v/(d*u*(u - v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "1/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 116,
+      "v3_status": "Success",
+      "v3_timing": 5.42,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "d^(-2)",
+        "1/(d*(-1 + u))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 118,
+      "v3_status": "Success",
+      "v3_timing": 5.11,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 5,
+      "v3_w0_prefs": [
+        "1/(d*(-1 + u - v))",
+        "v/(d*(-1 + u)*(-1 + u - v))",
+        "1/(d*(-1 + u + v))",
+        "v/(d*(-1 + u)*(-1 + u + v))",
+        "1/(d*(-1 + u))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 123,
+      "v3_status": "Success",
+      "v3_timing": 8.51,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/(d*(u - v))",
+        "v/d^2"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 129,
+      "v3_status": "Success",
+      "v3_timing": 11.07,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "(u*(-1 + u - v)*v)/d^4",
+        "(v*(-1 + u + v))/d^4"
+      ],
+      "v3_wd_counts": {
+        "1": 5
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(v*(-1 + u + v))/d^4",
+          "(u*(-1 + u - v)*v)/d^4",
+          "(-1 + d + u + v)/d^2",
+          "(1 + d - u - v)/d^2",
+          "(-1 + d + u - v)/d^2"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 130,
+      "v3_status": "Success",
+      "v3_timing": 10.06,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + v))",
+        "v/d^2"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 131,
+      "v3_status": "Success",
+      "v3_timing": 12.68,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "(u*v)/(d*(-1 + u)^2)",
+        "(u*v)/(d*(u - v)^2)"
+      ],
+      "v3_wd_counts": {
+        "1": 16
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(1 - 2*u + u^2 - 2*v + v^2)/(d*(-1 + u)*u)",
+          "(-1 + u + v)/((-1 + u)*u)",
+          "((1 + u - v)*v)/(d*(-1 + u))",
+          "v/(-1 + u)",
+          "(u*v)/(d*(u - v)^2)",
+          "v^2/(d*(u - v)^2)",
+          "v/(d*(u - v))",
+          "((1 + u - v)*v)/(d*(u - v))",
+          "v/(-u + v)",
+          "v/(u - v)",
+          "(v*(1 + u^2 - 2*v - 2*u*v + v^2))/(d*u*(u - v))",
+          "((1 + u - v)*v)/(u*(u - v))",
+          "(u*v)/(d*(-1 + u)^2)",
+          "v/(d*(-1 + u)^2)",
+          "(-1 + u + v)/(d*(-1 + u))",
+          "(-1 + u)^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 132,
+      "v3_status": "Success",
+      "v3_timing": 10.32,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 6,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "v/d^2",
+        "v/(d*(-1 + v))",
+        "v/(d*Sqrt[1 - 2*v - 4*u*v + v^2])",
+        "1/(d*(-1 + v))",
+        "v/(d*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "v/(d*Sqrt[1 - 2*v - 4*u*v + v^2])",
+        "v/(d*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 134,
+      "v3_status": "Success",
+      "v3_timing": 4.2,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "1/(d*(-1 + v))",
+        "v/(d*(-1 + v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 135,
+      "v3_status": "Success",
+      "v3_timing": 4.4,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 5,
+      "v3_w0_prefs": [
+        "v/d^2",
+        "d^(-2)",
+        "v/(d*(-1 + v))",
+        "1/(d*(-1 + v))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 145,
+      "v3_status": "Empty",
+      "v3_timing": 8.49,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 0,
+      "v3_w0_prefs": [],
+      "v3_wd_counts": {
+        "1": 2
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(1 + u - v)/(d*u)",
+          "u^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 146,
+      "v3_status": "Success",
+      "v3_timing": 24.04,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 4,
+      "v3_w0_prefs": [
+        "v/(d*u*(-1 + v))",
+        "v/(d^2*u)",
+        "(-1 + d + u + v)/(d*u^2)",
+        "(v*(-1 + d - u + v))/(d*u^2)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "v/(d*u*Sqrt[1 - 2*v - 4*u*v + v^2])",
+        "v/(d*u*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [
+        "Sqrt[1 - 2*v - 4*u*v + v^2]",
+        "Sqrt[1 - 4*u - 2*v + v^2]"
+      ],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 147,
+      "v3_status": "Success",
+      "v3_timing": 10.66,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 6,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + u)*v)",
+        "u/(d*(-1 + u - v)*v)",
+        "u/(d*v*(-1 + u + v))",
+        "u/(d^2*v)",
+        "u/(d*(-1 + u)*(-1 + u - v))",
+        "u/(d*(-1 + u)*(-1 + u + v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 148,
+      "v3_status": "Success",
+      "v3_timing": 20.150000000000002,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "v/d^3"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 82,
+      "v3_alg_prefs": [
+        "v/(d*Sqrt[u]*(1 + 2*Sqrt[u] + u - v))",
+        "v/(d*Sqrt[u]*(1 - 2*Sqrt[u] + u - v))",
+        "((-1 + Sqrt[u] - Sqrt[v])*(1 + Sqrt[u] - Sqrt[v])*Sqrt[v])/(d^3*Sqrt[u])",
+        "((-1 + Sqrt[u] + Sqrt[v])*(1 + Sqrt[u] + Sqrt[v])*Sqrt[v])/(d^3*Sqrt[u])",
+        "(Sqrt[v]*(1 - u - 2*Sqrt[v] + v))/d^3",
+        "(Sqrt[v]*(1 - u + 2*Sqrt[v] + v))/d^3",
+        "(v*(1 - u - v + 2*Sqrt[u*v]))/(d^3*Sqrt[u*v])",
+        "(v*(-1 + u + v + 2*Sqrt[u*v]))/(d^3*Sqrt[u*v])",
+        "((1 + 2*Sqrt[u] + u - v)*v)/(d^3*Sqrt[u])",
+        "((1 - 2*Sqrt[u] + u - v)*v)/(d^3*Sqrt[u])",
+        "((u + d*u - u^2 + u*v + Sqrt[u*v] - d*Sqrt[u*v] + u*Sqrt[u*v] - v*Sqrt[u*v])*(-u + d*u + u^2 - u*v - Sqrt[u*v] - d*Sqrt[u*v] - u*Sqrt[u*v] + v*Sqrt[u*v]))/(d^3*u^2)",
+        "((-u + d*u + u^2 - u*v + Sqrt[u*v] + d*Sqrt[u*v] + u*Sqrt[u*v] - v*Sqrt[u*v])*(u + d*u - u^2 + u*v - Sqrt[u*v] + d*Sqrt[u*v] - u*Sqrt[u*v] + v*Sqrt[u*v]))/(d^3*u^2)",
+        "((2*v - Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))])*(2*v + Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))])*(2*v - Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))])*(2*v + Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))]))/(Sqrt[u*v]*(Sqrt[-(v*(-1 - d + u + v))] - Sqrt[-(v*(-1 + d + u + v))])*(Sqrt[-(v*(-1 - d + u + v))] + Sqrt[-(v*(-1 + d + u + v))])^3)",
+        "((2*v - Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))])*(2*v + Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))])*(2*v - Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))])*(2*v + Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))]))/(Sqrt[u*v]*(Sqrt[-(v*(-1 - d + u + v))] - Sqrt[-(v*(-1 + d + u + v))])^3*(Sqrt[-(v*(-1 - d + u + v))] + Sqrt[-(v*(-1 + d + u + v))]))",
+        "(v*(2*u - Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))])*(2*u + Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))])*(2*u - Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))])*(2*u + Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))]))/(u*Sqrt[u*v]*(Sqrt[-(u*(-1 - d + u + v))] - Sqrt[-(u*(-1 + d + u + v))])*(Sqrt[-(u*(-1 - d + u + v))] + Sqrt[-(u*(-1 + d + u + v))])^3)",
+        "(v*(2*u - Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))])*(2*u + Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))])*(2*u - Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))])*(2*u + Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))]))/(u*Sqrt[u*v]*(Sqrt[-(u*(-1 - d + u + v))] - Sqrt[-(u*(-1 + d + u + v))])^3*(Sqrt[-(u*(-1 - d + u + v))] + Sqrt[-(u*(-1 + d + u + v))]))",
+        "(v*(-Sqrt[1 + d - u - v] + d*Sqrt[1 + d - u - v] - u*Sqrt[1 + d - u - v] + Sqrt[1 + d - u - v]*v - 2*Sqrt[-(u*(-1 + d + u + v))])*(-4*u^2*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[u*(1 - d + u - v)]*Sqrt[u*(1 + d + u - v)]*Sqrt[-(u*(-1 + d + u + v))] - d*Sqrt[u*(1 - d + u - v)]*Sqrt[u*(1 + d + u - v)]*Sqrt[-(u*(-1 + d + u + v))] - u*Sqrt[u*(1 - d + u - v)]*Sqrt[u*(1 + d + u - v)]*Sqrt[-(u*(-1 + d + u + v))] + Sqrt[u*(1 - d + u - v)]*Sqrt[u*(1 + d + u - v)]*v*Sqrt[-(u*(-1 + d + u + v))]))/(Sqrt[u*v]*(Sqrt[-(u*(-1 - d + u + v))] - Sqrt[-(u*(-1 + d + u + v))])^3*(Sqrt[-(u*(-1 - d + u + v))] + Sqrt[-(u*(-1 + d + u + v))])^3)",
+        "(v*(-Sqrt[1 + d - u - v] + d*Sqrt[1 + d - u - v] - u*Sqrt[1 + d - u - v] + Sqrt[1 + d - u - v]*v + 2*Sqrt[-(u*(-1 + d + u + v))])*(4*u^2*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[u*(1 - d + u - v)]*Sqrt[u*(1 + d + u - v)]*Sqrt[-(u*(-1 + d + u + v))] - d*Sqrt[u*(1 - d + u - v)]*Sqrt[u*(1 + d + u - v)]*Sqrt[-(u*(-1 + d + u + v))] - u*Sqrt[u*(1 - d + u - v)]*Sqrt[u*(1 + d + u - v)]*Sqrt[-(u*(-1 + d + u + v))] + Sqrt[u*(1 - d + u - v)]*Sqrt[u*(1 + d + u - v)]*v*Sqrt[-(u*(-1 + d + u + v))]))/(Sqrt[u*v]*(Sqrt[-(u*(-1 - d + u + v))] - Sqrt[-(u*(-1 + d + u + v))])^3*(Sqrt[-(u*(-1 - d + u + v))] + Sqrt[-(u*(-1 + d + u + v))])^3)",
+        "((1 + d - 2*Sqrt[u] + u - v)*v*(-1 + d + 2*Sqrt[u] - u + v))/(d^3*u)",
+        "((1 + d + 2*Sqrt[u] + u - v)*v*(-1 + d - 2*Sqrt[u] - u + v))/(d^3*u)",
+        "((-2*v + Sqrt[2]*Sqrt[v*(1 - d - u + v)])*(2*v + Sqrt[2]*Sqrt[v*(1 - d - u + v)])*(2*v - Sqrt[2]*Sqrt[v*(1 + d - u + v)])*(2*v + Sqrt[2]*Sqrt[v*(1 + d - u + v)]))/(u*Sqrt[v]*(Sqrt[v*(1 - d - u + v)] - Sqrt[v*(1 + d - u + v)])*(Sqrt[v*(1 - d - u + v)] + Sqrt[v*(1 + d - u + v)])^3)",
+        "((-2*v + Sqrt[2]*Sqrt[v*(1 - d - u + v)])*(2*v + Sqrt[2]*Sqrt[v*(1 - d - u + v)])*(2*v - Sqrt[2]*Sqrt[v*(1 + d - u + v)])*(2*v + Sqrt[2]*Sqrt[v*(1 + d - u + v)]))/(u*Sqrt[v]*(Sqrt[v*(1 - d - u + v)] - Sqrt[v*(1 + d - u + v)])^3*(Sqrt[v*(1 - d - u + v)] + Sqrt[v*(1 + d - u + v)]))",
+        "(v^(5/2)*(Sqrt[u*(-1 - d + u - v)] - d*Sqrt[u*(-1 - d + u - v)] - u*Sqrt[u*(-1 - d + u - v)] + Sqrt[u*(-1 - d + u - v)]*v - Sqrt[v*(1 - d - u + v)] - d*Sqrt[v*(1 - d - u + v)] - u*Sqrt[v*(1 - d - u + v)] + v*Sqrt[v*(1 - d - u + v)])*(Sqrt[u*(-1 + d + u - v)] + d*Sqrt[u*(-1 + d + u - v)] - u*Sqrt[u*(-1 + d + u - v)] + Sqrt[u*(-1 + d + u - v)]*v - Sqrt[v*(1 + d - u + v)] + d*Sqrt[v*(1 + d - u + v)] - u*Sqrt[v*(1 + d - u + v)] + v*Sqrt[v*(1 + d - u + v)]))/(u*(Sqrt[v*(1 - d - u + v)] - Sqrt[v*(1 + d - u + v)])^3*(Sqrt[v*(1 - d - u + v)] + Sqrt[v*(1 + d - u + v)])^3)",
+        "(v^(5/2)*(-Sqrt[u*(-1 - d + u - v)] + d*Sqrt[u*(-1 - d + u - v)] + u*Sqrt[u*(-1 - d + u - v)] - Sqrt[u*(-1 - d + u - v)]*v - Sqrt[v*(1 - d - u + v)] - d*Sqrt[v*(1 - d - u + v)] - u*Sqrt[v*(1 - d - u + v)] + v*Sqrt[v*(1 - d - u + v)])*(-Sqrt[u*(-1 + d + u - v)] - d*Sqrt[u*(-1 + d + u - v)] + u*Sqrt[u*(-1 + d + u - v)] - Sqrt[u*(-1 + d + u - v)]*v - Sqrt[v*(1 + d - u + v)] + d*Sqrt[v*(1 + d - u + v)] - u*Sqrt[v*(1 + d - u + v)] + v*Sqrt[v*(1 + d - u + v)]))/(u*(Sqrt[v*(1 - d - u + v)] - Sqrt[v*(1 + d - u + v)])^3*(Sqrt[v*(1 - d - u + v)] + Sqrt[v*(1 + d - u + v)])^3)",
+        "((-v + d*v - u*v + v^2 - Sqrt[u*v] - d*Sqrt[u*v] + u*Sqrt[u*v] - v*Sqrt[u*v])*(v + d*v + u*v - v^2 + Sqrt[u*v] - d*Sqrt[u*v] - u*Sqrt[u*v] + v*Sqrt[u*v]))/(d^3*u*v)",
+        "((v + d*v + u*v - v^2 - Sqrt[u*v] + d*Sqrt[u*v] + u*Sqrt[u*v] - v*Sqrt[u*v])*(-v + d*v - u*v + v^2 + Sqrt[u*v] + d*Sqrt[u*v] - u*Sqrt[u*v] + v*Sqrt[u*v]))/(d^3*u*v)",
+        "Sqrt[v]/(d*(1 - u - 2*Sqrt[v] + v))",
+        "Sqrt[v]/(d*(1 - u + 2*Sqrt[v] + v))",
+        "((-1 + d + u + v - 2*Sqrt[u*v])*(1 + d - u - v + 2*Sqrt[u*v]))/(d^3*u)",
+        "((1 + d - u - v - 2*Sqrt[u*v])*(-1 + d + u + v + 2*Sqrt[u*v]))/(d^3*u)",
+        "(v^2*(1 + d - u + v - Sqrt[2]*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2])*(1 + d - u + v + Sqrt[2]*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2])*(1 - d - u + v - Sqrt[2]*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2])*(1 - d - u + v + Sqrt[2]*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2]))/(Sqrt[u*v]*(-Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + d*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + u*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - v*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - d*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + u*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - v*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2])^3*(-Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + d*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + u*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - v*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + d*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - u*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + v*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2]))",
+        "(v^2*(1 + d - u + v - Sqrt[2]*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2])*(1 + d - u + v + Sqrt[2]*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2])*(1 - d - u + v - Sqrt[2]*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2])*(1 - d - u + v + Sqrt[2]*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2]))/(Sqrt[u*v]*(-Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + d*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + u*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - v*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - d*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + u*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - v*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2])*(-Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + d*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + u*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - v*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + d*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - u*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + v*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2])^3)",
+        "(u*v*(1 - d + u - v - Sqrt[2]*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2])*(1 - d + u - v + Sqrt[2]*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2])*(1 + d + u - v - Sqrt[2]*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2])*(1 + d + u - v + Sqrt[2]*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2]))/(Sqrt[u*v]*(Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + d*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + u*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - v*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - d*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + u*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - v*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2])^3*(Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + d*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + u*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - v*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + d*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - u*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + v*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2]))",
+        "(u*v*(1 - d + u - v - Sqrt[2]*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2])*(1 - d + u - v + Sqrt[2]*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2])*(1 + d + u - v - Sqrt[2]*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2])*(1 + d + u - v + Sqrt[2]*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2]))/(Sqrt[u*v]*(Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + d*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + u*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - v*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - d*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + u*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - v*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2])*(Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + d*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] + u*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - v*Sqrt[u + d*u - u^2 + v - d*v + 2*u*v - v^2] - Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + d*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] - u*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2] + v*Sqrt[u - d*u - u^2 + v + d*v + 2*u*v - v^2])^3)",
+        "((1 - d + u - v)*v*(2*u^(3/2) - 2*d*u^(3/2) - 2*u^(5/2) + 2*Sqrt[u]*v + 2*d*Sqrt[u]*v + 4*u^(3/2)*v - 2*Sqrt[u]*v^2 + 2*Sqrt[u*v] + 2*d*Sqrt[u*v] + 2*u*Sqrt[u*v] - 2*v*Sqrt[u*v] + 2*Sqrt[2]*Sqrt[u*v*(1 + d + d*u + u^2 - 2*v - d*v - 2*u*v + v^2)] + Sqrt[2]*Sqrt[u*(1 + d - 2*u - d*u + u^2 + d*v - 2*u*v + v^2)] + Sqrt[2]*d*Sqrt[u*(1 + d - 2*u - d*u + u^2 + d*v - 2*u*v + v^2)] + Sqrt[2]*u*Sqrt[u*(1 + d - 2*u - d*u + u^2 + d*v - 2*u*v + v^2)] - Sqrt[2]*v*Sqrt[u*(1 + d - 2*u - d*u + u^2 + d*v - 2*u*v + v^2)]))/(d^3*u*Sqrt[u*v])",
+        "((1 - d + u - v)*v*(-2*u^(3/2) + 2*d*u^(3/2) + 2*u^(5/2) - 2*Sqrt[u]*v - 2*d*Sqrt[u]*v - 4*u^(3/2)*v + 2*Sqrt[u]*v^2 + 2*Sqrt[u*v] + 2*d*Sqrt[u*v] + 2*u*Sqrt[u*v] - 2*v*Sqrt[u*v] + 2*Sqrt[2]*Sqrt[u*v*(1 + d + d*u + u^2 - 2*v - d*v - 2*u*v + v^2)] - Sqrt[2]*Sqrt[u*(1 + d - 2*u - d*u + u^2 + d*v - 2*u*v + v^2)] - Sqrt[2]*d*Sqrt[u*(1 + d - 2*u - d*u + u^2 + d*v - 2*u*v + v^2)] - Sqrt[2]*u*Sqrt[u*(1 + d - 2*u - d*u + u^2 + d*v - 2*u*v + v^2)] + Sqrt[2]*v*Sqrt[u*(1 + d - 2*u - d*u + u^2 + d*v - 2*u*v + v^2)]))/(d^3*u*Sqrt[u*v])",
+        "(v^(7/2)*(8*Sqrt[-(u*(-1 + d + u - v))] + 4*Sqrt[1 - d - u + v] - 4*d*Sqrt[1 - d - u + v] + 4*u*Sqrt[1 - d - u + v] - (1 - d - u + v)^(3/2) - d*(1 - d - u + v)^(3/2) + u*(1 - d - u + v)^(3/2) - v*(1 - d - u + v)^(3/2))*(8*Sqrt[-(u*(-1 - d + u - v))] + 4*Sqrt[1 + d - u + v] + 4*d*Sqrt[1 + d - u + v] + 4*u*Sqrt[1 + d - u + v] - (1 + d - u + v)^(3/2) + d*(1 + d - u + v)^(3/2) + u*(1 + d - u + v)^(3/2) - v*(1 + d - u + v)^(3/2)))/(u*(Sqrt[1 - d - u + v] + d*Sqrt[1 - d - u + v] - u*Sqrt[1 - d - u + v] + v*Sqrt[1 - d - u + v] - Sqrt[1 + d - u + v] + d*Sqrt[1 + d - u + v] + u*Sqrt[1 + d - u + v] - v*Sqrt[1 + d - u + v])^3*(Sqrt[1 - d - u + v] + d*Sqrt[1 - d - u + v] - u*Sqrt[1 - d - u + v] + v*Sqrt[1 - d - u + v] + Sqrt[1 + d - u + v] - d*Sqrt[1 + d - u + v] - u*Sqrt[1 + d - u + v] + v*Sqrt[1 + d - u + v])^3)",
+        "(v^(7/2)*(-8*Sqrt[-(u*(-1 + d + u - v))] + 4*Sqrt[1 - d - u + v] - 4*d*Sqrt[1 - d - u + v] + 4*u*Sqrt[1 - d - u + v] - (1 - d - u + v)^(3/2) - d*(1 - d - u + v)^(3/2) + u*(1 - d - u + v)^(3/2) - v*(1 - d - u + v)^(3/2))*(-8*Sqrt[-(u*(-1 - d + u - v))] + 4*Sqrt[1 + d - u + v] + 4*d*Sqrt[1 + d - u + v] + 4*u*Sqrt[1 + d - u + v] - (1 + d - u + v)^(3/2) + d*(1 + d - u + v)^(3/2) + u*(1 + d - u + v)^(3/2) - v*(1 + d - u + v)^(3/2)))/(u*(Sqrt[1 - d - u + v] + d*Sqrt[1 - d - u + v] - u*Sqrt[1 - d - u + v] + v*Sqrt[1 - d - u + v] - Sqrt[1 + d - u + v] + d*Sqrt[1 + d - u + v] + u*Sqrt[1 + d - u + v] - v*Sqrt[1 + d - u + v])^3*(Sqrt[1 - d - u + v] + d*Sqrt[1 - d - u + v] - u*Sqrt[1 - d - u + v] + v*Sqrt[1 - d - u + v] + Sqrt[1 + d - u + v] - d*Sqrt[1 + d - u + v] - u*Sqrt[1 + d - u + v] + v*Sqrt[1 + d - u + v])^3)",
+        "(Sqrt[u*v]*(-Sqrt[u] - u + Sqrt[u*v])*(-Sqrt[u] + u + Sqrt[u*v]))/(d^3*u^(3/2))",
+        "(Sqrt[u*v]*(Sqrt[u] - u + Sqrt[u*v])*(Sqrt[u] + u + Sqrt[u*v]))/(d^3*u^(3/2))",
+        "(v^(3/2)*(-2*u - 2*d*u + 2*u^2 - 2*u*v + Sqrt[2]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2])*(-2*u - 2*d*u + 2*u^2 - 2*u*v - Sqrt[2]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[2]*d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[2]*v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2])*(-2*u + 2*d*u + 2*u^2 - 2*u*v + Sqrt[2]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])*(-2*u + 2*d*u + 2*u^2 - 2*u*v - Sqrt[2]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - Sqrt[2]*d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - Sqrt[2]*u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2]))/(u*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3)",
+        "(v^(3/2)*(-2*u - 2*d*u + 2*u^2 - 2*u*v + Sqrt[2]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2])*(-2*u - 2*d*u + 2*u^2 - 2*u*v - Sqrt[2]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[2]*d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[2]*v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2])*(-2*u + 2*d*u + 2*u^2 - 2*u*v + Sqrt[2]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])*(-2*u + 2*d*u + 2*u^2 - 2*u*v - Sqrt[2]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - Sqrt[2]*d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - Sqrt[2]*u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2]))/(u*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2]))",
+        "(Sqrt[v]*(-4*u + Sqrt[2]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2])*(4*u + Sqrt[2]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2])*(-4*u + Sqrt[2]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])*(4*u + Sqrt[2]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2]))/(u*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3)",
+        "(Sqrt[v]*(-4*u + Sqrt[2]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2])*(4*u + Sqrt[2]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2])*(-4*u + Sqrt[2]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])*(4*u + Sqrt[2]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + Sqrt[2]*u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - Sqrt[2]*v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2]))/(u*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2]))",
+        "(u^3*(-2*u + Sqrt[2]*Sqrt[u*(1 - d + u - v)])*(2*u + Sqrt[2]*Sqrt[u*(1 - d + u - v)])*(2*u - Sqrt[2]*Sqrt[u*(1 + d + u - v)])*(2*u + Sqrt[2]*Sqrt[u*(1 + d + u - v)])*(1 - d + u - v)*(Sqrt[-(u*(-1 - d + u - v))] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])*(Sqrt[u*(1 - d + u - v)]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[u*(1 + d + u - v)]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2]))/((u*(1 - d + u - v))^(3/2)*Sqrt[v]*(Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3)",
+        "(u^3*(-2*u + Sqrt[2]*Sqrt[u*(1 - d + u - v)])*(2*u + Sqrt[2]*Sqrt[u*(1 - d + u - v)])*(2*u - Sqrt[2]*Sqrt[u*(1 + d + u - v)])*(2*u + Sqrt[2]*Sqrt[u*(1 + d + u - v)])*(1 - d + u - v)*(Sqrt[-(u*(-1 - d + u - v))] - Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])*(Sqrt[u*(1 - d + u - v)]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[u*(1 + d + u - v)]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2]))/((u*(1 - d + u - v))^(3/2)*Sqrt[v]*(Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3)",
+        "(v^2*(2*u + 2*d*u - 2*u^2 + 2*u*v + Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[2]*d*Sqrt[-(u*(-1 - d + u + v))] + Sqrt[2]*u*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[2]*v*Sqrt[-(u*(-1 - d + u + v))])*(2*u + 2*d*u - 2*u^2 + 2*u*v - Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))] + Sqrt[2]*d*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[2]*u*Sqrt[-(u*(-1 - d + u + v))] + Sqrt[2]*v*Sqrt[-(u*(-1 - d + u + v))])*(2*u - 2*d*u - 2*u^2 + 2*u*v + Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))] + Sqrt[2]*d*Sqrt[-(u*(-1 + d + u + v))] + Sqrt[2]*u*Sqrt[-(u*(-1 + d + u + v))] - Sqrt[2]*v*Sqrt[-(u*(-1 + d + u + v))])*(2*u - 2*d*u - 2*u^2 + 2*u*v - Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))] - Sqrt[2]*d*Sqrt[-(u*(-1 + d + u + v))] - Sqrt[2]*u*Sqrt[-(u*(-1 + d + u + v))] + Sqrt[2]*v*Sqrt[-(u*(-1 + d + u + v))]))/(Sqrt[u*v]*(-Sqrt[-(u*(-1 - d + u + v))] + d*Sqrt[-(u*(-1 - d + u + v))] + u*Sqrt[-(u*(-1 - d + u + v))] + v*Sqrt[-(u*(-1 - d + u + v))] + Sqrt[-(u*(-1 + d + u + v))] + d*Sqrt[-(u*(-1 + d + u + v))] - u*Sqrt[-(u*(-1 + d + u + v))] - v*Sqrt[-(u*(-1 + d + u + v))])*(-Sqrt[-(u*(-1 - d + u + v))] + d*Sqrt[-(u*(-1 - d + u + v))] + u*Sqrt[-(u*(-1 - d + u + v))] + v*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[-(u*(-1 + d + u + v))] - d*Sqrt[-(u*(-1 + d + u + v))] + u*Sqrt[-(u*(-1 + d + u + v))] + v*Sqrt[-(u*(-1 + d + u + v))])^3)",
+        "(v^2*(2*u + 2*d*u - 2*u^2 + 2*u*v + Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[2]*d*Sqrt[-(u*(-1 - d + u + v))] + Sqrt[2]*u*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[2]*v*Sqrt[-(u*(-1 - d + u + v))])*(2*u + 2*d*u - 2*u^2 + 2*u*v - Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))] + Sqrt[2]*d*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[2]*u*Sqrt[-(u*(-1 - d + u + v))] + Sqrt[2]*v*Sqrt[-(u*(-1 - d + u + v))])*(2*u - 2*d*u - 2*u^2 + 2*u*v + Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))] + Sqrt[2]*d*Sqrt[-(u*(-1 + d + u + v))] + Sqrt[2]*u*Sqrt[-(u*(-1 + d + u + v))] - Sqrt[2]*v*Sqrt[-(u*(-1 + d + u + v))])*(2*u - 2*d*u - 2*u^2 + 2*u*v - Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))] - Sqrt[2]*d*Sqrt[-(u*(-1 + d + u + v))] - Sqrt[2]*u*Sqrt[-(u*(-1 + d + u + v))] + Sqrt[2]*v*Sqrt[-(u*(-1 + d + u + v))]))/(Sqrt[u*v]*(-Sqrt[-(u*(-1 - d + u + v))] + d*Sqrt[-(u*(-1 - d + u + v))] + u*Sqrt[-(u*(-1 - d + u + v))] + v*Sqrt[-(u*(-1 - d + u + v))] + Sqrt[-(u*(-1 + d + u + v))] + d*Sqrt[-(u*(-1 + d + u + v))] - u*Sqrt[-(u*(-1 + d + u + v))] - v*Sqrt[-(u*(-1 + d + u + v))])^3*(-Sqrt[-(u*(-1 - d + u + v))] + d*Sqrt[-(u*(-1 - d + u + v))] + u*Sqrt[-(u*(-1 - d + u + v))] + v*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[-(u*(-1 + d + u + v))] - d*Sqrt[-(u*(-1 + d + u + v))] + u*Sqrt[-(u*(-1 + d + u + v))] + v*Sqrt[-(u*(-1 + d + u + v))]))",
+        "(v*(u*v)^(5/2)*(8*u^3*Sqrt[1 + d - u - v] + 4*u^2*Sqrt[-(u*(-1 - d + u + v))] - 4*d*u^2*Sqrt[-(u*(-1 - d + u + v))] + 4*u^3*Sqrt[-(u*(-1 - d + u + v))] + (-(u*(-1 - d + u + v)))^(3/2) - d*(-(u*(-1 - d + u + v)))^(3/2) - u*(-(u*(-1 - d + u + v)))^(3/2) - v*(-(u*(-1 - d + u + v)))^(3/2))*(8*u^3*Sqrt[1 - d - u - v] + 4*u^2*Sqrt[-(u*(-1 + d + u + v))] + 4*d*u^2*Sqrt[-(u*(-1 + d + u + v))] + 4*u^3*Sqrt[-(u*(-1 + d + u + v))] + (-(u*(-1 + d + u + v)))^(3/2) + d*(-(u*(-1 + d + u + v)))^(3/2) - u*(-(u*(-1 + d + u + v)))^(3/2) - v*(-(u*(-1 + d + u + v)))^(3/2)))/(u^3*(-Sqrt[-(u*(-1 - d + u + v))] + d*Sqrt[-(u*(-1 - d + u + v))] + u*Sqrt[-(u*(-1 - d + u + v))] + v*Sqrt[-(u*(-1 - d + u + v))] + Sqrt[-(u*(-1 + d + u + v))] + d*Sqrt[-(u*(-1 + d + u + v))] - u*Sqrt[-(u*(-1 + d + u + v))] - v*Sqrt[-(u*(-1 + d + u + v))])^3*(-Sqrt[-(u*(-1 - d + u + v))] + d*Sqrt[-(u*(-1 - d + u + v))] + u*Sqrt[-(u*(-1 - d + u + v))] + v*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[-(u*(-1 + d + u + v))] - d*Sqrt[-(u*(-1 + d + u + v))] + u*Sqrt[-(u*(-1 + d + u + v))] + v*Sqrt[-(u*(-1 + d + u + v))])^3)",
+        "(v*(u*v)^(5/2)*(-8*u^3*Sqrt[1 + d - u - v] + 4*u^2*Sqrt[-(u*(-1 - d + u + v))] - 4*d*u^2*Sqrt[-(u*(-1 - d + u + v))] + 4*u^3*Sqrt[-(u*(-1 - d + u + v))] + (-(u*(-1 - d + u + v)))^(3/2) - d*(-(u*(-1 - d + u + v)))^(3/2) - u*(-(u*(-1 - d + u + v)))^(3/2) - v*(-(u*(-1 - d + u + v)))^(3/2))*(-8*u^3*Sqrt[1 - d - u - v] + 4*u^2*Sqrt[-(u*(-1 + d + u + v))] + 4*d*u^2*Sqrt[-(u*(-1 + d + u + v))] + 4*u^3*Sqrt[-(u*(-1 + d + u + v))] + (-(u*(-1 + d + u + v)))^(3/2) + d*(-(u*(-1 + d + u + v)))^(3/2) - u*(-(u*(-1 + d + u + v)))^(3/2) - v*(-(u*(-1 + d + u + v)))^(3/2)))/(u^3*(-Sqrt[-(u*(-1 - d + u + v))] + d*Sqrt[-(u*(-1 - d + u + v))] + u*Sqrt[-(u*(-1 - d + u + v))] + v*Sqrt[-(u*(-1 - d + u + v))] + Sqrt[-(u*(-1 + d + u + v))] + d*Sqrt[-(u*(-1 + d + u + v))] - u*Sqrt[-(u*(-1 + d + u + v))] - v*Sqrt[-(u*(-1 + d + u + v))])^3*(-Sqrt[-(u*(-1 - d + u + v))] + d*Sqrt[-(u*(-1 - d + u + v))] + u*Sqrt[-(u*(-1 - d + u + v))] + v*Sqrt[-(u*(-1 - d + u + v))] - Sqrt[-(u*(-1 + d + u + v))] - d*Sqrt[-(u*(-1 + d + u + v))] + u*Sqrt[-(u*(-1 + d + u + v))] + v*Sqrt[-(u*(-1 + d + u + v))])^3)",
+        "(Sqrt[v]*(-Sqrt[v] - v + Sqrt[u*v])*(-Sqrt[v] + v + Sqrt[u*v]))/(d^3*Sqrt[u*v])",
+        "(Sqrt[v]*(Sqrt[v] - v + Sqrt[u*v])*(Sqrt[v] + v + Sqrt[u*v]))/(d^3*Sqrt[u*v])",
+        "((-4*v - Sqrt[2]*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v])*(4*v - Sqrt[2]*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v])*(-4*v - Sqrt[2]*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])*(4*v - Sqrt[2]*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v]))/(Sqrt[u]*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v]))",
+        "((-4*v - Sqrt[2]*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v])*(4*v - Sqrt[2]*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v])*(-4*v - Sqrt[2]*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])*(4*v - Sqrt[2]*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v]))/(Sqrt[u]*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3)",
+        "(Sqrt[u]*(2*v + 2*d*v + 2*u*v - 2*v^2 - Sqrt[2]*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v])*(-2*v - 2*d*v - 2*u*v + 2*v^2 - Sqrt[2]*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v])*(2*v - 2*d*v + 2*u*v - 2*v^2 - Sqrt[2]*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])*(2*v - 2*d*v + 2*u*v - 2*v^2 + Sqrt[2]*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + Sqrt[2]*d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + Sqrt[2]*v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v]))/((-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3)",
+        "(Sqrt[u]*(2*v + 2*d*v + 2*u*v - 2*v^2 - Sqrt[2]*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v])*(-2*v - 2*d*v - 2*u*v + 2*v^2 - Sqrt[2]*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v])*(2*v - 2*d*v + 2*u*v - 2*v^2 - Sqrt[2]*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + Sqrt[2]*u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])*(2*v - 2*d*v + 2*u*v - 2*v^2 + Sqrt[2]*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + Sqrt[2]*d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - Sqrt[2]*u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + Sqrt[2]*v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v]))/((-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v]))",
+        "((-(v*(-1 - d + u + v)))^(5/2)*(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + 3*v - 2*d*v - 3*u*v + d*u*v - 3*v^2 + d*v^2 + v^3)*(-2*v + Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))])*(2*v + Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))])*(2*v - Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))])*(2*v + Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))])*(Sqrt[-(v*(-1 - d - u + v))] + Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v])*(Sqrt[-(v*(-1 + d + u + v))]*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[-(v*(-1 - d + u + v))]*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v]))/(Sqrt[u]*v^3*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3)",
+        "((-(v*(-1 - d + u + v)))^(5/2)*(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + 3*v - 2*d*v - 3*u*v + d*u*v - 3*v^2 + d*v^2 + v^3)*(-2*v + Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))])*(2*v + Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))])*(2*v - Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))])*(2*v + Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))])*(Sqrt[-(v*(-1 - d - u + v))] - Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v])*(-(Sqrt[-(v*(-1 + d + u + v))]*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v]) + Sqrt[-(v*(-1 - d + u + v))]*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v]))/(Sqrt[u]*v^3*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3)",
+        "(Sqrt[v]*(-4*v - Sqrt[2]*Sqrt[v*(1 - d - u + v)] - Sqrt[2]*d*Sqrt[v*(1 - d - u + v)] + Sqrt[2]*u*Sqrt[v*(1 - d - u + v)] - Sqrt[2]*v*Sqrt[v*(1 - d - u + v)])*(4*v - Sqrt[2]*Sqrt[v*(1 - d - u + v)] - Sqrt[2]*d*Sqrt[v*(1 - d - u + v)] + Sqrt[2]*u*Sqrt[v*(1 - d - u + v)] - Sqrt[2]*v*Sqrt[v*(1 - d - u + v)])*(-4*v - Sqrt[2]*Sqrt[v*(1 + d - u + v)] + Sqrt[2]*d*Sqrt[v*(1 + d - u + v)] + Sqrt[2]*u*Sqrt[v*(1 + d - u + v)] - Sqrt[2]*v*Sqrt[v*(1 + d - u + v)])*(4*v - Sqrt[2]*Sqrt[v*(1 + d - u + v)] + Sqrt[2]*d*Sqrt[v*(1 + d - u + v)] + Sqrt[2]*u*Sqrt[v*(1 + d - u + v)] - Sqrt[2]*v*Sqrt[v*(1 + d - u + v)]))/(u*(Sqrt[v*(1 - d - u + v)] + d*Sqrt[v*(1 - d - u + v)] - u*Sqrt[v*(1 - d - u + v)] + v*Sqrt[v*(1 - d - u + v)] - Sqrt[v*(1 + d - u + v)] + d*Sqrt[v*(1 + d - u + v)] + u*Sqrt[v*(1 + d - u + v)] - v*Sqrt[v*(1 + d - u + v)])*(Sqrt[v*(1 - d - u + v)] + d*Sqrt[v*(1 - d - u + v)] - u*Sqrt[v*(1 - d - u + v)] + v*Sqrt[v*(1 - d - u + v)] + Sqrt[v*(1 + d - u + v)] - d*Sqrt[v*(1 + d - u + v)] - u*Sqrt[v*(1 + d - u + v)] + v*Sqrt[v*(1 + d - u + v)])^3)",
+        "(Sqrt[v]*(-4*v - Sqrt[2]*Sqrt[v*(1 - d - u + v)] - Sqrt[2]*d*Sqrt[v*(1 - d - u + v)] + Sqrt[2]*u*Sqrt[v*(1 - d - u + v)] - Sqrt[2]*v*Sqrt[v*(1 - d - u + v)])*(4*v - Sqrt[2]*Sqrt[v*(1 - d - u + v)] - Sqrt[2]*d*Sqrt[v*(1 - d - u + v)] + Sqrt[2]*u*Sqrt[v*(1 - d - u + v)] - Sqrt[2]*v*Sqrt[v*(1 - d - u + v)])*(-4*v - Sqrt[2]*Sqrt[v*(1 + d - u + v)] + Sqrt[2]*d*Sqrt[v*(1 + d - u + v)] + Sqrt[2]*u*Sqrt[v*(1 + d - u + v)] - Sqrt[2]*v*Sqrt[v*(1 + d - u + v)])*(4*v - Sqrt[2]*Sqrt[v*(1 + d - u + v)] + Sqrt[2]*d*Sqrt[v*(1 + d - u + v)] + Sqrt[2]*u*Sqrt[v*(1 + d - u + v)] - Sqrt[2]*v*Sqrt[v*(1 + d - u + v)]))/(u*(Sqrt[v*(1 - d - u + v)] + d*Sqrt[v*(1 - d - u + v)] - u*Sqrt[v*(1 - d - u + v)] + v*Sqrt[v*(1 - d - u + v)] - Sqrt[v*(1 + d - u + v)] + d*Sqrt[v*(1 + d - u + v)] + u*Sqrt[v*(1 + d - u + v)] - v*Sqrt[v*(1 + d - u + v)])^3*(Sqrt[v*(1 - d - u + v)] + d*Sqrt[v*(1 - d - u + v)] - u*Sqrt[v*(1 - d - u + v)] + v*Sqrt[v*(1 - d - u + v)] + Sqrt[v*(1 + d - u + v)] - d*Sqrt[v*(1 + d - u + v)] - u*Sqrt[v*(1 + d - u + v)] + v*Sqrt[v*(1 + d - u + v)]))",
+        "(Sqrt[v]*(8*Sqrt[-(u*(-1 + d + u - v))]*v^3 - 4*d*v^2*Sqrt[v*(1 - d - u + v)] + 4*u*v^2*Sqrt[v*(1 - d - u + v)] + 4*v^3*Sqrt[v*(1 - d - u + v)] - (v*(1 - d - u + v))^(3/2) - d*(v*(1 - d - u + v))^(3/2) + u*(v*(1 - d - u + v))^(3/2) - v*(v*(1 - d - u + v))^(3/2))*(8*Sqrt[-(u*(-1 - d + u - v))]*v^3 + 4*d*v^2*Sqrt[v*(1 + d - u + v)] + 4*u*v^2*Sqrt[v*(1 + d - u + v)] + 4*v^3*Sqrt[v*(1 + d - u + v)] - (v*(1 + d - u + v))^(3/2) + d*(v*(1 + d - u + v))^(3/2) + u*(v*(1 + d - u + v))^(3/2) - v*(v*(1 + d - u + v))^(3/2)))/(u*(Sqrt[v*(1 - d - u + v)] + d*Sqrt[v*(1 - d - u + v)] - u*Sqrt[v*(1 - d - u + v)] + v*Sqrt[v*(1 - d - u + v)] - Sqrt[v*(1 + d - u + v)] + d*Sqrt[v*(1 + d - u + v)] + u*Sqrt[v*(1 + d - u + v)] - v*Sqrt[v*(1 + d - u + v)])^3*(Sqrt[v*(1 - d - u + v)] + d*Sqrt[v*(1 - d - u + v)] - u*Sqrt[v*(1 - d - u + v)] + v*Sqrt[v*(1 - d - u + v)] + Sqrt[v*(1 + d - u + v)] - d*Sqrt[v*(1 + d - u + v)] - u*Sqrt[v*(1 + d - u + v)] + v*Sqrt[v*(1 + d - u + v)])^3)",
+        "(Sqrt[v]*(-8*Sqrt[-(u*(-1 + d + u - v))]*v^3 - 4*d*v^2*Sqrt[v*(1 - d - u + v)] + 4*u*v^2*Sqrt[v*(1 - d - u + v)] + 4*v^3*Sqrt[v*(1 - d - u + v)] - (v*(1 - d - u + v))^(3/2) - d*(v*(1 - d - u + v))^(3/2) + u*(v*(1 - d - u + v))^(3/2) - v*(v*(1 - d - u + v))^(3/2))*(-8*Sqrt[-(u*(-1 - d + u - v))]*v^3 + 4*d*v^2*Sqrt[v*(1 + d - u + v)] + 4*u*v^2*Sqrt[v*(1 + d - u + v)] + 4*v^3*Sqrt[v*(1 + d - u + v)] - (v*(1 + d - u + v))^(3/2) + d*(v*(1 + d - u + v))^(3/2) + u*(v*(1 + d - u + v))^(3/2) - v*(v*(1 + d - u + v))^(3/2)))/(u*(Sqrt[v*(1 - d - u + v)] + d*Sqrt[v*(1 - d - u + v)] - u*Sqrt[v*(1 - d - u + v)] + v*Sqrt[v*(1 - d - u + v)] - Sqrt[v*(1 + d - u + v)] + d*Sqrt[v*(1 + d - u + v)] + u*Sqrt[v*(1 + d - u + v)] - v*Sqrt[v*(1 + d - u + v)])^3*(Sqrt[v*(1 - d - u + v)] + d*Sqrt[v*(1 - d - u + v)] - u*Sqrt[v*(1 - d - u + v)] + v*Sqrt[v*(1 - d - u + v)] + Sqrt[v*(1 + d - u + v)] - d*Sqrt[v*(1 + d - u + v)] - u*Sqrt[v*(1 + d - u + v)] + v*Sqrt[v*(1 + d - u + v)])^3)",
+        "(v*(-Sqrt[u] - u + Sqrt[u*v])*(-Sqrt[u] + u + Sqrt[u*v]))/(d^3*Sqrt[u]*Sqrt[u*v])",
+        "(v*(Sqrt[u] - u + Sqrt[u*v])*(Sqrt[u] + u + Sqrt[u*v]))/(d^3*Sqrt[u]*Sqrt[u*v])",
+        "(Sqrt[v]*(-(u*(-1 + d + u + v)))^(5/2)*(-1 - d + 3*u + 2*d*u - 3*u^2 - d*u^2 + u^3 + 3*v + 2*d*v - 3*u*v - d*u*v - 3*v^2 - d*v^2 + v^3)*(2*u - Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))])*(2*u + Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))])*(-2*u + Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))])*(2*u + Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))])*(Sqrt[-(u*(-1 + d + u - v))] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])*(Sqrt[-(u*(-1 + d + u + v))]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[-(u*(-1 - d + u + v))]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2]))/(u^4*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3)",
+        "(Sqrt[v]*(-(u*(-1 + d + u + v)))^(5/2)*(-1 - d + 3*u + 2*d*u - 3*u^2 - d*u^2 + u^3 + 3*v + 2*d*v - 3*u*v - d*u*v - 3*v^2 - d*v^2 + v^3)*(2*u - Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))])*(2*u + Sqrt[2]*Sqrt[-(u*(-1 - d + u + v))])*(-2*u + Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))])*(2*u + Sqrt[2]*Sqrt[-(u*(-1 + d + u + v))])*(Sqrt[-(u*(-1 + d + u - v))] - Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])*(Sqrt[-(u*(-1 + d + u + v))]*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[-(u*(-1 - d + u + v))]*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2]))/(u^4*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3*(-Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + d*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + u*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] + v*Sqrt[1 + d - u - 2*v - d*v - u*v + v^2] - Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] - d*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + u*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2] + v*Sqrt[1 - d - u - 2*v + d*v - u*v + v^2])^3)",
+        "((-2*u + Sqrt[2]*Sqrt[u*(1 - d + u - v)])*(2*u + Sqrt[2]*Sqrt[u*(1 - d + u - v)])*(2*u - Sqrt[2]*Sqrt[u*(1 + d + u - v)])*(2*u + Sqrt[2]*Sqrt[u*(1 + d + u - v)]))/(u^(3/2)*(Sqrt[u*(1 - d + u - v)] - Sqrt[u*(1 + d + u - v)])*(Sqrt[u*(1 - d + u - v)] + Sqrt[u*(1 + d + u - v)])^3)",
+        "((-2*u + Sqrt[2]*Sqrt[u*(1 - d + u - v)])*(2*u + Sqrt[2]*Sqrt[u*(1 - d + u - v)])*(2*u - Sqrt[2]*Sqrt[u*(1 + d + u - v)])*(2*u + Sqrt[2]*Sqrt[u*(1 + d + u - v)]))/(u^(3/2)*(Sqrt[u*(1 - d + u - v)] - Sqrt[u*(1 + d + u - v)])^3*(Sqrt[u*(1 - d + u - v)] + Sqrt[u*(1 + d + u - v)]))",
+        "(u^(3/2)*(-Sqrt[u*(1 + d + u - v)] + d*Sqrt[u*(1 + d + u - v)] + u*Sqrt[u*(1 + d + u - v)] - Sqrt[u*(1 + d + u - v)]*v + Sqrt[-(v*(-1 - d - u + v))] + d*Sqrt[-(v*(-1 - d - u + v))] + u*Sqrt[-(v*(-1 - d - u + v))] - v*Sqrt[-(v*(-1 - d - u + v))])*(-Sqrt[u*(1 - d + u - v)] - d*Sqrt[u*(1 - d + u - v)] + u*Sqrt[u*(1 - d + u - v)] - Sqrt[u*(1 - d + u - v)]*v + Sqrt[-(v*(-1 + d - u + v))] - d*Sqrt[-(v*(-1 + d - u + v))] + u*Sqrt[-(v*(-1 + d - u + v))] - v*Sqrt[-(v*(-1 + d - u + v))]))/((Sqrt[u*(1 - d + u - v)] - Sqrt[u*(1 + d + u - v)])^3*(Sqrt[u*(1 - d + u - v)] + Sqrt[u*(1 + d + u - v)])^3)",
+        "(u^(3/2)*(-Sqrt[u*(1 + d + u - v)] + d*Sqrt[u*(1 + d + u - v)] + u*Sqrt[u*(1 + d + u - v)] - Sqrt[u*(1 + d + u - v)]*v - Sqrt[-(v*(-1 - d - u + v))] - d*Sqrt[-(v*(-1 - d - u + v))] - u*Sqrt[-(v*(-1 - d - u + v))] + v*Sqrt[-(v*(-1 - d - u + v))])*(-Sqrt[u*(1 - d + u - v)] - d*Sqrt[u*(1 - d + u - v)] + u*Sqrt[u*(1 - d + u - v)] - Sqrt[u*(1 - d + u - v)]*v - Sqrt[-(v*(-1 + d - u + v))] + d*Sqrt[-(v*(-1 + d - u + v))] - u*Sqrt[-(v*(-1 + d - u + v))] + v*Sqrt[-(v*(-1 + d - u + v))]))/((Sqrt[u*(1 - d + u - v)] - Sqrt[u*(1 + d + u - v)])^3*(Sqrt[u*(1 - d + u - v)] + Sqrt[u*(1 + d + u - v)])^3)",
+        "(Sqrt[u*v]*(-Sqrt[v] - v + Sqrt[u*v])*(-Sqrt[v] + v + Sqrt[u*v]))/(d^3*u*Sqrt[v])",
+        "(Sqrt[u*v]*(Sqrt[v] - v + Sqrt[u*v])*(Sqrt[v] + v + Sqrt[u*v]))/(d^3*u*Sqrt[v])",
+        "((Sqrt[1 - d - u - v] + Sqrt[1 + d - u - v])*(v*(1 + d - u + v))^(5/2)*(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + d*v + 3*u*v - 2*d*u*v - 3*u^2*v + d*v^2 + 3*u*v^2 - v^3)*(2*v - Sqrt[2]*Sqrt[v*(1 - d - u + v)])*(2*v + Sqrt[2]*Sqrt[v*(1 - d - u + v)])*(2*v - Sqrt[2]*Sqrt[v*(1 + d - u + v)])*(2*v + Sqrt[2]*Sqrt[v*(1 + d - u + v)])*(Sqrt[-(v*(-1 + d - u + v))] + Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v]))/(u^(3/2)*v^2*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3)",
+        "((Sqrt[1 - d - u - v] - Sqrt[1 + d - u - v])*(v*(1 + d - u + v))^(5/2)*(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + d*v + 3*u*v - 2*d*u*v - 3*u^2*v + d*v^2 + 3*u*v^2 - v^3)*(2*v - Sqrt[2]*Sqrt[v*(1 - d - u + v)])*(2*v + Sqrt[2]*Sqrt[v*(1 - d - u + v)])*(2*v - Sqrt[2]*Sqrt[v*(1 + d - u + v)])*(2*v + Sqrt[2]*Sqrt[v*(1 + d - u + v)])*(Sqrt[-(v*(-1 + d - u + v))] - Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v]))/(u^(3/2)*v^2*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3*(-Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + d*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + u*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] - v*Sqrt[1 + d - 2*u - d*u + u^2 - v - u*v] + Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + d*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] - u*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v] + v*Sqrt[1 - d - 2*u + d*u + u^2 - v - u*v])^3)",
+        "(u*v*(2*v + 2*d*v + 2*u*v - 2*v^2 - Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))] + Sqrt[2]*d*Sqrt[-(v*(-1 - d + u + v))] + Sqrt[2]*u*Sqrt[-(v*(-1 - d + u + v))] - Sqrt[2]*v*Sqrt[-(v*(-1 - d + u + v))])*(2*v + 2*d*v + 2*u*v - 2*v^2 + Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))] - Sqrt[2]*d*Sqrt[-(v*(-1 - d + u + v))] - Sqrt[2]*u*Sqrt[-(v*(-1 - d + u + v))] + Sqrt[2]*v*Sqrt[-(v*(-1 - d + u + v))])*(2*v - 2*d*v + 2*u*v - 2*v^2 - Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))] - Sqrt[2]*d*Sqrt[-(v*(-1 + d + u + v))] + Sqrt[2]*u*Sqrt[-(v*(-1 + d + u + v))] - Sqrt[2]*v*Sqrt[-(v*(-1 + d + u + v))])*(2*v - 2*d*v + 2*u*v - 2*v^2 + Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))] + Sqrt[2]*d*Sqrt[-(v*(-1 + d + u + v))] - Sqrt[2]*u*Sqrt[-(v*(-1 + d + u + v))] + Sqrt[2]*v*Sqrt[-(v*(-1 + d + u + v))]))/(Sqrt[u*v]*(-Sqrt[-(v*(-1 - d + u + v))] + d*Sqrt[-(v*(-1 - d + u + v))] + u*Sqrt[-(v*(-1 - d + u + v))] + v*Sqrt[-(v*(-1 - d + u + v))] + Sqrt[-(v*(-1 + d + u + v))] + d*Sqrt[-(v*(-1 + d + u + v))] - u*Sqrt[-(v*(-1 + d + u + v))] - v*Sqrt[-(v*(-1 + d + u + v))])*(-Sqrt[-(v*(-1 - d + u + v))] + d*Sqrt[-(v*(-1 - d + u + v))] + u*Sqrt[-(v*(-1 - d + u + v))] + v*Sqrt[-(v*(-1 - d + u + v))] - Sqrt[-(v*(-1 + d + u + v))] - d*Sqrt[-(v*(-1 + d + u + v))] + u*Sqrt[-(v*(-1 + d + u + v))] + v*Sqrt[-(v*(-1 + d + u + v))])^3)",
+        "(u*v*(2*v + 2*d*v + 2*u*v - 2*v^2 - Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))] + Sqrt[2]*d*Sqrt[-(v*(-1 - d + u + v))] + Sqrt[2]*u*Sqrt[-(v*(-1 - d + u + v))] - Sqrt[2]*v*Sqrt[-(v*(-1 - d + u + v))])*(2*v + 2*d*v + 2*u*v - 2*v^2 + Sqrt[2]*Sqrt[-(v*(-1 - d + u + v))] - Sqrt[2]*d*Sqrt[-(v*(-1 - d + u + v))] - Sqrt[2]*u*Sqrt[-(v*(-1 - d + u + v))] + Sqrt[2]*v*Sqrt[-(v*(-1 - d + u + v))])*(2*v - 2*d*v + 2*u*v - 2*v^2 - Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))] - Sqrt[2]*d*Sqrt[-(v*(-1 + d + u + v))] + Sqrt[2]*u*Sqrt[-(v*(-1 + d + u + v))] - Sqrt[2]*v*Sqrt[-(v*(-1 + d + u + v))])*(2*v - 2*d*v + 2*u*v - 2*v^2 + Sqrt[2]*Sqrt[-(v*(-1 + d + u + v))] + Sqrt[2]*d*Sqrt[-(v*(-1 + d + u + v))] - Sqrt[2]*u*Sqrt[-(v*(-1 + d + u + v))] + Sqrt[2]*v*Sqrt[-(v*(-1 + d + u + v))]))/(Sqrt[u*v]*(-Sqrt[-(v*(-1 - d + u + v))] + d*Sqrt[-(v*(-1 - d + u + v))] + u*Sqrt[-(v*(-1 - d + u + v))] + v*Sqrt[-(v*(-1 - d + u + v))] + Sqrt[-(v*(-1 + d + u + v))] + d*Sqrt[-(v*(-1 + d + u + v))] - u*Sqrt[-(v*(-1 + d + u + v))] - v*Sqrt[-(v*(-1 + d + u + v))])^3*(-Sqrt[-(v*(-1 - d + u + v))] + d*Sqrt[-(v*(-1 - d + u + v))] + u*Sqrt[-(v*(-1 - d + u + v))] + v*Sqrt[-(v*(-1 - d + u + v))] - Sqrt[-(v*(-1 + d + u + v))] - d*Sqrt[-(v*(-1 + d + u + v))] + u*Sqrt[-(v*(-1 + d + u + v))] + v*Sqrt[-(v*(-1 + d + u + v))]))",
+        "((u*v)^(5/2)*(8*Sqrt[1 + d - u - v]*v^3 + 4*v^2*Sqrt[-(v*(-1 - d + u + v))] - 4*d*v^2*Sqrt[-(v*(-1 - d + u + v))] + 4*v^3*Sqrt[-(v*(-1 - d + u + v))] + (-(v*(-1 - d + u + v)))^(3/2) - d*(-(v*(-1 - d + u + v)))^(3/2) - u*(-(v*(-1 - d + u + v)))^(3/2) - v*(-(v*(-1 - d + u + v)))^(3/2))*(8*Sqrt[1 - d - u - v]*v^3 + 4*v^2*Sqrt[-(v*(-1 + d + u + v))] + 4*d*v^2*Sqrt[-(v*(-1 + d + u + v))] + 4*v^3*Sqrt[-(v*(-1 + d + u + v))] + (-(v*(-1 + d + u + v)))^(3/2) + d*(-(v*(-1 + d + u + v)))^(3/2) - u*(-(v*(-1 + d + u + v)))^(3/2) - v*(-(v*(-1 + d + u + v)))^(3/2)))/(v^2*(-Sqrt[-(v*(-1 - d + u + v))] + d*Sqrt[-(v*(-1 - d + u + v))] + u*Sqrt[-(v*(-1 - d + u + v))] + v*Sqrt[-(v*(-1 - d + u + v))] + Sqrt[-(v*(-1 + d + u + v))] + d*Sqrt[-(v*(-1 + d + u + v))] - u*Sqrt[-(v*(-1 + d + u + v))] - v*Sqrt[-(v*(-1 + d + u + v))])^3*(-Sqrt[-(v*(-1 - d + u + v))] + d*Sqrt[-(v*(-1 - d + u + v))] + u*Sqrt[-(v*(-1 - d + u + v))] + v*Sqrt[-(v*(-1 - d + u + v))] - Sqrt[-(v*(-1 + d + u + v))] - d*Sqrt[-(v*(-1 + d + u + v))] + u*Sqrt[-(v*(-1 + d + u + v))] + v*Sqrt[-(v*(-1 + d + u + v))])^3)",
+        "((u*v)^(5/2)*(-8*Sqrt[1 + d - u - v]*v^3 + 4*v^2*Sqrt[-(v*(-1 - d + u + v))] - 4*d*v^2*Sqrt[-(v*(-1 - d + u + v))] + 4*v^3*Sqrt[-(v*(-1 - d + u + v))] + (-(v*(-1 - d + u + v)))^(3/2) - d*(-(v*(-1 - d + u + v)))^(3/2) - u*(-(v*(-1 - d + u + v)))^(3/2) - v*(-(v*(-1 - d + u + v)))^(3/2))*(-8*Sqrt[1 - d - u - v]*v^3 + 4*v^2*Sqrt[-(v*(-1 + d + u + v))] + 4*d*v^2*Sqrt[-(v*(-1 + d + u + v))] + 4*v^3*Sqrt[-(v*(-1 + d + u + v))] + (-(v*(-1 + d + u + v)))^(3/2) + d*(-(v*(-1 + d + u + v)))^(3/2) - u*(-(v*(-1 + d + u + v)))^(3/2) - v*(-(v*(-1 + d + u + v)))^(3/2)))/(v^2*(-Sqrt[-(v*(-1 - d + u + v))] + d*Sqrt[-(v*(-1 - d + u + v))] + u*Sqrt[-(v*(-1 - d + u + v))] + v*Sqrt[-(v*(-1 - d + u + v))] + Sqrt[-(v*(-1 + d + u + v))] + d*Sqrt[-(v*(-1 + d + u + v))] - u*Sqrt[-(v*(-1 + d + u + v))] - v*Sqrt[-(v*(-1 + d + u + v))])^3*(-Sqrt[-(v*(-1 - d + u + v))] + d*Sqrt[-(v*(-1 - d + u + v))] + u*Sqrt[-(v*(-1 - d + u + v))] + v*Sqrt[-(v*(-1 - d + u + v))] - Sqrt[-(v*(-1 + d + u + v))] - d*Sqrt[-(v*(-1 + d + u + v))] + u*Sqrt[-(v*(-1 + d + u + v))] + v*Sqrt[-(v*(-1 + d + u + v))])^3)",
+        "((-1 - d + u - v)*(2*u*Sqrt[v] - 2*d*u*Sqrt[v] - 2*u^2*Sqrt[v] + 2*v^(3/2) + 2*d*v^(3/2) + 4*u*v^(3/2) - 2*v^(5/2) - 2*Sqrt[u*v] + 2*d*Sqrt[u*v] + 2*u*Sqrt[u*v] - 2*v*Sqrt[u*v] + 2*Sqrt[2]*Sqrt[u*v*(1 - d - 2*u + d*u + u^2 - d*v - 2*u*v + v^2)] - Sqrt[2]*Sqrt[v*(1 - d - d*u + u^2 - 2*v + d*v - 2*u*v + v^2)] + Sqrt[2]*d*Sqrt[v*(1 - d - d*u + u^2 - 2*v + d*v - 2*u*v + v^2)] + Sqrt[2]*u*Sqrt[v*(1 - d - d*u + u^2 - 2*v + d*v - 2*u*v + v^2)] - Sqrt[2]*v*Sqrt[v*(1 - d - d*u + u^2 - 2*v + d*v - 2*u*v + v^2)]))/(d^3*Sqrt[u*v])",
+        "((-1 - d + u - v)*(-2*u*Sqrt[v] + 2*d*u*Sqrt[v] + 2*u^2*Sqrt[v] - 2*v^(3/2) - 2*d*v^(3/2) - 4*u*v^(3/2) + 2*v^(5/2) - 2*Sqrt[u*v] + 2*d*Sqrt[u*v] + 2*u*Sqrt[u*v] - 2*v*Sqrt[u*v] + 2*Sqrt[2]*Sqrt[u*v*(1 - d - 2*u + d*u + u^2 - d*v - 2*u*v + v^2)] + Sqrt[2]*Sqrt[v*(1 - d - d*u + u^2 - 2*v + d*v - 2*u*v + v^2)] - Sqrt[2]*d*Sqrt[v*(1 - d - d*u + u^2 - 2*v + d*v - 2*u*v + v^2)] - Sqrt[2]*u*Sqrt[v*(1 - d - d*u + u^2 - 2*v + d*v - 2*u*v + v^2)] + Sqrt[2]*v*Sqrt[v*(1 - d - d*u + u^2 - 2*v + d*v - 2*u*v + v^2)]))/(d^3*Sqrt[u*v])",
+        "((-Sqrt[1 + d + u - v] - d*Sqrt[1 + d + u - v] + u*Sqrt[1 + d + u - v] - Sqrt[1 + d + u - v]*v - 2*Sqrt[-(v*(-1 - d - u + v))])*(-Sqrt[1 - d + u - v] + d*Sqrt[1 - d + u - v] + u*Sqrt[1 - d + u - v] - Sqrt[1 - d + u - v]*v - 2*Sqrt[-(v*(-1 + d - u + v))]))/(Sqrt[u]*(Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])^3*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])^3)",
+        "((-Sqrt[1 + d + u - v] - d*Sqrt[1 + d + u - v] + u*Sqrt[1 + d + u - v] - Sqrt[1 + d + u - v]*v + 2*Sqrt[-(v*(-1 - d - u + v))])*(-Sqrt[1 - d + u - v] + d*Sqrt[1 - d + u - v] + u*Sqrt[1 - d + u - v] - Sqrt[1 - d + u - v]*v + 2*Sqrt[-(v*(-1 + d - u + v))]))/(Sqrt[u]*(Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])^3*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])^3)"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 154,
+      "v3_status": "Success",
+      "v3_timing": 18.6,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "(u*v*(1 + v))/(d*(-1 + v)^3)"
+      ],
+      "v3_wd_counts": {
+        "1": 4
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(-1 + d + u + 2*v - d*v + u*v - v^2)/(u*(-1 + v)^2)",
+          "(-1 - d + u + 2*v + d*v + u*v - v^2)/(u*(-1 + v)^2)",
+          "(v*(-1 + d + u + 2*v - d*v + u*v - v^2))/(u*(-1 + v)^2)",
+          "(v*(-1 - d + u + 2*v + d*v + u*v - v^2))/(u*(-1 + v)^2)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 155,
+      "v3_status": "Success",
+      "v3_timing": 15.860000000000001,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 4,
+      "v3_w0_prefs": [
+        "v/(d*(u - v))",
+        "v/(d*(-1 + v))",
+        "v/(d*(1 + u - v))",
+        "v/d^2"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 156,
+      "v3_status": "Empty",
+      "v3_timing": 4.6000000000000005,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 0,
+      "v3_w0_prefs": [],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "u^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_pure_higher_pole"
+    },
+    {
+      "index": 170,
+      "v3_status": "Empty",
+      "v3_timing": 1.12,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 0,
+      "v3_w0_prefs": [],
+      "v3_wd_counts": {
+        "2": 1
+      },
+      "v3_wd_prefs": {
+        "2": [
+          "(-1 + u - v)/d^2"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I29"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I29",
+          "channel": "I29(v)",
+          "type": "MatchingBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I29"
+    },
+    {
+      "index": 171,
+      "v3_status": "Success",
+      "v3_timing": 9.6,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + v))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 177,
+      "v3_status": "Success",
+      "v3_timing": 8.9,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + v))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 178,
+      "v3_status": "Success",
+      "v3_timing": 9.38,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "1/(d*(u - v))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 182,
+      "v3_status": "Success",
+      "v3_timing": 0.49,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 183,
+      "v3_status": "Success",
+      "v3_timing": 3.91,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/d^2",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 4
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)",
+          "u/d^2",
+          "(-1 + d - u + v)/d^2",
+          "(1 + d + u - v)/d^2"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 184,
+      "v3_status": "Success",
+      "v3_timing": 9.82,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "(1 - u - 2*v - u*v + v^2)/(d*(-1 + v)^3)"
+      ],
+      "v3_wd_counts": {
+        "1": 1,
+        "2": 2
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ],
+        "2": [
+          "(1 + d + u - v)/(d*u)",
+          "(-1 + d - u + v)/(d*u)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 190,
+      "v3_status": "Success",
+      "v3_timing": 4.94,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 5,
+      "v3_w0_prefs": [
+        "1/(d*v)",
+        "1/(d*(-1 + u))",
+        "d^(-1)",
+        "(-1 + v)/(d*v)",
+        "u/(d*(-1 + u))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 191,
+      "v3_status": "Success",
+      "v3_timing": 19.37,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 6,
+      "v3_w0_prefs": [
+        "(u*v)/(d*(u - v)^3)",
+        "(u*v)/d",
+        "(u*v)/(d*(-1 + v)^3)",
+        "(u*v)/(d*(-1 + u)^3)",
+        "u/(d*v^2)",
+        "v/(d*u^2)"
+      ],
+      "v3_wd_counts": {
+        "2": 1
+      },
+      "v3_wd_prefs": {
+        "2": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 213,
+      "v3_status": "Success",
+      "v3_timing": 14.46,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "(u*(-1 + u + 2*v + u*v - v^2))/(d*(-1 + v)^3)"
+      ],
+      "v3_wd_counts": {
+        "1": 4
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(1 - d - u - 2*v + d*v - u*v + v^2)/(-1 + v)^2",
+          "(1 + d - u - 2*v - d*v - u*v + v^2)/(-1 + v)^2",
+          "(1 - d - u - 2*v + d*v - u*v + v^2)/((-1 + v)^2*v)",
+          "(1 + d - u - 2*v - d*v - u*v + v^2)/((-1 + v)^2*v)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I29"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I29",
+          "channel": "I29(v)",
+          "type": "MatchingBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I29"
+    },
+    {
+      "index": 217,
+      "v3_status": "Success",
+      "v3_timing": 21.52,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + u))",
+        "d^(-1)",
+        "1/(d*(-1 + u))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 218,
+      "v3_status": "Success",
+      "v3_timing": 10.57,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 219,
+      "v3_status": "Success",
+      "v3_timing": 0.55,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 221,
+      "v3_status": "Success",
+      "v3_timing": 4.65,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "v/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])"
+      ],
+      "v3_wd_counts": {
+        "1": 2
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(-1 + u - v)/d",
+          "1"
+        ]
+      },
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "v/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 222,
+      "v3_status": "Success",
+      "v3_timing": 3.92,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 8
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)",
+          "(1 - u + v)/(d*v)",
+          "v^(-1)",
+          "(-1 + u + v)/(d*v)",
+          "(1 + d - 2*u - d*u + u^2 - 2*v - d*v + v^2)/(u*v^2)",
+          "(1 - d - 2*u + d*u + u^2 - 2*v + d*v + v^2)/(u*v^2)",
+          "(-1 + d - u + v)/d^2",
+          "(1 + d + u - v)/d^2"
+        ]
+      },
+      "v3_alg_count": 7,
+      "v3_alg_prefs": [
+        "((1 + Sqrt[v])^2*Sqrt[1 - d - u + v]*(1 + d - u - 2*Sqrt[v] + v)^2)/(d*(-1 + d + u + 2*Sqrt[v] - v)^2*(1 + d - u + v)^(3/2))",
+        "((-1 + Sqrt[v])^2*Sqrt[1 - d - u + v]*(1 + d - u + 2*Sqrt[v] + v)^2)/(d*(-1 + d + u - 2*Sqrt[v] - v)^2*(1 + d - u + v)^(3/2))",
+        "(-1 + d^4 + 4*u - 6*u^2 + 4*u^3 - u^4 - 8*Sqrt[v] + 8*u*Sqrt[v] + 4*v + 12*u*v - 4*u^2*v + 4*u^3*v + 16*v^(3/2) + 8*u*v^(3/2) - 6*v^2 - 4*u*v^2 - 6*u^2*v^2 - 8*v^(5/2) + 4*v^3 + 4*u*v^3 - v^4)/(d*v*(1 - u - 2*Sqrt[v] + v))",
+        "((1 + Sqrt[v])^2*(-1 + d + u + 2*Sqrt[v] - v)^2*Sqrt[1 + d - u + v])/(d*(1 - d - u + v)^(3/2)*(1 + d - u - 2*Sqrt[v] + v)^2)",
+        "((-1 + Sqrt[v])^2*(-1 + d + u - 2*Sqrt[v] - v)^2*Sqrt[1 + d - u + v])/(d*(1 - d - u + v)^(3/2)*(1 + d - u + 2*Sqrt[v] + v)^2)",
+        "(1 + Sqrt[v])^2/(d*Sqrt[v])",
+        "(-1 + Sqrt[v])^2/(d*Sqrt[v])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 223,
+      "v3_status": "Success",
+      "v3_timing": 4.51,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + u - v))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 3
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(-1 + u - v)/d",
+          "1",
+          "(1 + u - v)/d"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 226,
+      "v3_status": "Success",
+      "v3_timing": 17.080000000000002,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/(d*(u - v)^2)",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 227,
+      "v3_status": "Empty",
+      "v3_timing": 19.37,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 0,
+      "v3_w0_prefs": [],
+      "v3_wd_counts": {
+        "1": 1,
+        "2": 2
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ],
+        "2": [
+          "(-1 + d - u + v)/d",
+          "(1 + d + u - v)/d"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_pure_higher_pole"
+    },
+    {
+      "index": 228,
+      "v3_status": "Success",
+      "v3_timing": 4.6000000000000005,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "u/(d*v)",
+        "u/(d*(-1 + u))",
+        "u/(d*(-1 + v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 229,
+      "v3_status": "Success",
+      "v3_timing": 26.86,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/(d*u)",
+        "v/(d*(-1 + v))"
+      ],
+      "v3_wd_counts": {
+        "1": 4
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(-1 + u + v)/(d*u)",
+          "u^(-1)",
+          "v/u",
+          "((1 + u - v)*v)/(d*u)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 2,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 230,
+      "v3_status": "Success",
+      "v3_timing": 17.88,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 7,
+      "v3_w0_prefs": [
+        "d^(-2)",
+        "v/(d*(u - v)^2)",
+        "v/(d*(-1 + v)^2)",
+        "(1 + d - u - v)/(d^2*u)",
+        "(-1 + d + u + v)/(d^2*u)",
+        "(-1 + d + u - v)/d^2",
+        "(1 + d - u + v)/d^2"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "1/(d*Sqrt[u])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_sqrt_uv_star_family"
+    },
+    {
+      "index": 231,
+      "v3_status": "Success",
+      "v3_timing": 29.17,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 5,
+      "v3_w0_prefs": [
+        "v/(d*(u - v)^2)",
+        "1/(d*u)",
+        "v/(d*(-1 + v)^2)",
+        "d^(-2)",
+        "(v*(1 + v))/(d*(-1 + v)^3)"
+      ],
+      "v3_wd_counts": {
+        "2": 2
+      },
+      "v3_wd_prefs": {
+        "2": [
+          "(-1 - d + 2*u + d*u - u^2 + 2*v + d*v - v^2)/(d*u^2*v)",
+          "(1 - d - 2*u + d*u + u^2 - 2*v + d*v + v^2)/(d*u^2*v)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 232,
+      "v3_status": "Success",
+      "v3_timing": 28.150000000000002,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 8,
+      "v3_w0_prefs": [
+        "1/(d*(-1 + v))",
+        "1/(d*u)",
+        "1/(d*(u - v))",
+        "v/(d*u*(u - v))",
+        "(-1 + u + v)/(d^2*u)",
+        "(1 + d - u - v)/(d*u*v)",
+        "(-1 + d + u + v)/(d*u*v)",
+        "(1 + d - u - v)/(d^2*u)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 234,
+      "v3_status": "Success",
+      "v3_timing": 35.910000000000004,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 6,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + u))",
+        "v/d^2",
+        "v/d",
+        "v/(d*u)",
+        "(-1 + d + u - v)/d",
+        "(-1 + d + u + v)/(d*u)"
+      ],
+      "v3_wd_counts": {
+        "1": 3
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "1",
+          "u^(-1)",
+          "v/u"
+        ]
+      },
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "v/(d*Sqrt[1 - 2*u + u^2 - 4*v])",
+        "v/(d*Sqrt[1 - 2*u + u^2 - 4*u*v])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 3,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(v/u^2)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic_plus_alg(I33):I26"
+    },
+    {
+      "index": 237,
+      "v3_status": "Success",
+      "v3_timing": 11.450000000000001,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + u))",
+        "d^(-1)",
+        "1/(d*(-1 + u))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 238,
+      "v3_status": "Success",
+      "v3_timing": 22.44,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 5,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "1/(d*u)",
+        "(-1 + d - u + v)/(d*u)",
+        "(1 + d + u - v)/(d*u)",
+        "(-1 + u - v)/(d*u)"
+      ],
+      "v3_wd_counts": {
+        "1": 7,
+        "2": 16
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(-1 + u - v)/(d*u)",
+          "d^(-1)",
+          "1/(d*u)",
+          "(-u + u^2 - v - 2*u*v + v^2)/(d*u)",
+          "(u - v)/u",
+          "(1 + u - v)/(d*u)",
+          "u^(-1)"
+        ],
+        "2": [
+          "((-1 + u - 3*v)*(-1 + u - v))/(d*u*v)",
+          "(-1 + u - 3*v)/(u*v)",
+          "((-1 + u - v)*(-1 + u + v))/(d*u*v)",
+          "(-1 + u - v)/(u*v)",
+          "((-3 + u - v)*(-1 + u - v))/(d*u)",
+          "(-3 + u - v)/u",
+          "((-1 + u - v)*(1 + u - v))/(d*u)",
+          "(-1 + u - v)/u",
+          "((-1 + u - 2*v)*(-1 + u - v))/(d*u*v)",
+          "(-1 + u - 2*v)/(u*v)",
+          "((-1 + u)*(-1 + u + v))/(d*u*v)",
+          "(-1 + u)/(u*v)",
+          "1/(d*u)",
+          "(-1 + u - v)/(d*u)",
+          "u^(-1)",
+          "(1 + u - v)/(d*u)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 239,
+      "v3_status": "Success",
+      "v3_timing": 15.610000000000001,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + v))",
+        "v/(d*u)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "v/(d*u)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 240,
+      "v3_status": "Success",
+      "v3_timing": 22.44,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + v))",
+        "v/d^2"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "v/d^2"
+        ]
+      },
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "v/(d*Sqrt[1 - 2*v - 4*u*v + v^2])",
+        "v/(d*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [
+        "Sqrt[1 - 2*v - 4*u*v + v^2]",
+        "Sqrt[1 - 4*u - 2*v + v^2]"
+      ],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 241,
+      "v3_status": "Success",
+      "v3_timing": 4.0600000000000005,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "v/(d*u)",
+        "(u - v)/(d*u)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 243,
+      "v3_status": "Success",
+      "v3_timing": 3.9,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + v))",
+        "v/(d*(u - v))",
+        "v/(d*(-1 + u))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 244,
+      "v3_status": "Success",
+      "v3_timing": 8.36,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "v/d",
+        "v/d^2"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 245,
+      "v3_status": "Success",
+      "v3_timing": 4.68,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + u))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 247,
+      "v3_status": "Success",
+      "v3_timing": 32.3,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 8,
+      "v3_w0_prefs": [
+        "1/(d*(-1 + v))",
+        "v/(d*(-1 + v))",
+        "(-1 + d + u - v)/d^2",
+        "(1 + d - u + v)/d^2",
+        "d^(-1)",
+        "(-1 + d - u + v)/d^2",
+        "(1 + d - u - v)/d^2",
+        "(1 - d - u - 2*v + d*v - u*v + v^2)/(d^2*u)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "1/(d*Sqrt[1 - 4*u - 2*v + v^2])",
+        "v/(d*Sqrt[1 - 2*v - 4*u*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [
+        "Sqrt[1 - 4*u - 2*v + v^2]",
+        "Sqrt[1 - 2*v - 4*u*v + v^2]"
+      ],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 248,
+      "v3_status": "Success",
+      "v3_timing": 9.66,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + v)^2)",
+        "(1 - u - 2*v - u*v + v^2)/(d*(-1 + v)^3)"
+      ],
+      "v3_wd_counts": {
+        "1": 8,
+        "2": 12
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(-1 + u + 2*v + u*v - v^2)/(d*u)",
+          "(-1 + v)/u",
+          "(1 + u - v)/d",
+          "1",
+          "(1 - u - 2*v - u*v + v^2)/(d*(-1 + v)^3)",
+          "1/(d*(-1 + v))",
+          "u/(d*(-1 + v)^2)",
+          "d^(-1)"
+        ],
+        "2": [
+          "((1 + u - v)*(-1 + u + 2*v + u*v - v^2))/(d*u*(-1 + v)^2)",
+          "(-1 + u + 2*v + u*v - v^2)/(u*(-1 + v)^2)",
+          "((-1 + u + v)*(1 - 3*u - 2*v + u*v + v^2))/(d*u*(-1 + v)^2)",
+          "(1 - 3*u - 2*v + u*v + v^2)/(u*(-1 + v)^2)",
+          "u/(d*(-1 + v)^2)",
+          "(1 + u - v)/(d*(-1 + v))",
+          "(-1 + v)^(-1)",
+          "(-1 + u + v)/(d*(-1 + v))",
+          "(-1 + u + v)/(d*v)",
+          "v^(-1)",
+          "(1 - u + v)/(d*v)",
+          "(-1 - u + v)/(d*(-1 + v))"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 249,
+      "v3_status": "Success",
+      "v3_timing": 5.83,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "u/(d*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "u/(d*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [
+        "Sqrt[1 - 4*u - 2*v + v^2]"
+      ],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 250,
+      "v3_status": "Success",
+      "v3_timing": 8.02,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "u/(d*v)",
+        "u/(d*(-1 + v))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 252,
+      "v3_status": "Success",
+      "v3_timing": 34.52,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 6,
+      "v3_w0_prefs": [
+        "1/(d*(-1 + u))",
+        "v/(d*(u - v))",
+        "d^(-1)",
+        "(1 + d - u + v)/d^2",
+        "(-1 + d + u + v)/d^2",
+        "(-1 + d - u + v)/d^2"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 253,
+      "v3_status": "Success",
+      "v3_timing": 36.67,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 16,
+      "v3_w0_prefs": [
+        "1/(d*(-1 + v))",
+        "u/(d*(-1 + v)*v)",
+        "u/(d*(-1 + v))",
+        "(u*v)/(d*(-1 + v))",
+        "v/(d*(-1 + v))",
+        "u/d",
+        "d^(-1)",
+        "(-1 + d - u + v)/d",
+        "(1 + d + u - v)/d",
+        "u/(d*v)",
+        "u/(d*(-1 + v)^2)",
+        "(u*(-1 + 2*v))/(d*(-1 + v)^2*v)",
+        "(u*v)/(d*(-1 + v)^3)",
+        "(1 + u - 2*v - 2*u*v + v^2)/(d*(-1 + v)^2*v)",
+        "(u + v)/d",
+        "(-1 + d + u + v)/(d*v)"
+      ],
+      "v3_wd_counts": {
+        "1": 15
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(v*(-1 + u + 2*v + u*v - v^2))/(d*u*(-1 + v))",
+          "v/u",
+          "(-1 + u + 2*v + u*v - v^2)/(d*u*(-1 + v))",
+          "u^(-1)",
+          "1/(d*(-1 + v))",
+          "(-1 + u + v)/(d*v)",
+          "v^(-1)",
+          "(-1 + d + u + 2*v - d*v + u*v - v^2)/(u*(-1 + v)^2)",
+          "(-1 - d + u + 2*v + d*v + u*v - v^2)/(u*(-1 + v)^2*v)",
+          "(-1 + d + u + 2*v - d*v + u*v - v^2)/(u*(-1 + v)^2*v)",
+          "(-1 - d + u + 2*v + d*v + u*v - v^2)/(u*(-1 + v)^2)",
+          "(v*(-1 - d + u + 2*v + d*v + u*v - v^2))/(u*(-1 + v)^2)",
+          "(v*(-1 + d + u + 2*v - d*v + u*v - v^2))/(u*(-1 + v)^2)",
+          "(-1 + u + 2*v + u*v - v^2)/(d*u*(-1 + v)*v)",
+          "1/(u*v)"
+        ]
+      },
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "u/(d*Sqrt[1 - 4*u - 2*v + v^2])",
+        "u/(d*Sqrt[1 - 2*v - 4*u*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 2,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic_plus_alg(I33):I26"
+    },
+    {
+      "index": 254,
+      "v3_status": "Success",
+      "v3_timing": 36.22,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 15,
+      "v3_w0_prefs": [
+        "u/(d*(1 + u - v)*(-1 + v))",
+        "1/(d*(-1 + v))",
+        "(u*v)/(d*(-1 + v)*(-1 + u + v))",
+        "v/(d*(-1 + v))",
+        "u/(d*(-1 + v)^2)",
+        "(-1 + d - u + v)/(d*u)",
+        "(1 + d + u - v)/(d*u)",
+        "(u*v)/(d*(-1 + v)^2)",
+        "(1 + d - u - v)/(d*u)",
+        "(-1 + d + u + v)/(d*u)",
+        "d^(-1)",
+        "(1 + d - u + v)/d^2",
+        "(1 - 2*v - 2*u*v + v^2)/(d*(-1 + v)^3)",
+        "1/(d*(1 + u - v))",
+        "v/(d*(-1 + u + v))"
+      ],
+      "v3_wd_counts": {
+        "1": 3
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)",
+          "1/(d*u)",
+          "v/(d*u)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 2,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 257,
+      "v3_status": "Success",
+      "v3_timing": 36.67,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 8,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "v/d^2",
+        "v/(d*(-1 + v))",
+        "(1 + d - u + v)/d^2",
+        "v/(d*(u - v))",
+        "(u*v)/(d*(-1 + v)*(-1 + u + v))",
+        "v/(d*(-1 + u - v))",
+        "v/(d*(1 + u - v))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 3,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(v/u^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 258,
+      "v3_status": "Success",
+      "v3_timing": 35.74,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 11,
+      "v3_w0_prefs": [
+        "(u*(-1 + d + u - v))/(d*(u - v))",
+        "(u*(1 + d - u + v))/(d*(u - v))",
+        "(u*v)/(d*(u - v)^2)",
+        "(u*(-1 + d + u - v))/d^2",
+        "(u*(1 + d - u + v))/d^2",
+        "u/d",
+        "(u*(-1 - d + 2*u + d*u - u^2 - d*v + 2*u*v - v^2))/d^3",
+        "u/d^2",
+        "(u*(-1 + u + 2*v + u*v - v^2))/d^4",
+        "(u*v)/(d^2*(u - v))",
+        "(u*(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 - v - 2*d*v - 2*d*u*v - 3*u^2*v + 3*v^2 + d*v^2 + 3*u*v^2 - v^3))/d^4"
+      ],
+      "v3_wd_counts": {
+        "1": 12
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(u*(1 + u - v)*v)/d^4",
+          "(u^2*(-1 + u - v))/d^4",
+          "(-1 - d + u + 2*v + d*v + u*v - v^2)/d^2",
+          "(-u^2 + d*u^2 + u^3 - v - d*v - u*v - 2*d*u*v - 3*u^2*v + 2*v^2 + d*v^2 + 3*u*v^2 - v^3)/d^2",
+          "(1 - d - u - 2*v + d*v - u*v + v^2)/d^2",
+          "(u^2 + d*u^2 - u^3 + v - d*v + u*v - 2*d*u*v + 3*u^2*v - 2*v^2 + d*v^2 - 3*u*v^2 + v^3)/d^2",
+          "(u*(-u + d*u + u^2 - v - d*v - 2*u*v + v^2))/d^2",
+          "(u*(u + d*u - u^2 + v - d*v + 2*u*v - v^2))/d^2",
+          "(u^2 - d*u^2 - 2*u^3 + d*u^3 + u^4 + 2*u^2*v - 3*d*u^2*v - 4*u^3*v + v^2 + d*v^2 + 2*u*v^2 + 3*d*u*v^2 + 6*u^2*v^2 - 2*v^3 - d*v^3 - 4*u*v^3 + v^4)/((u - v)*v)",
+          "(u^2 + d*u^2 - 2*u^3 - d*u^3 + u^4 + 2*u^2*v + 3*d*u^2*v - 4*u^3*v + v^2 - d*v^2 + 2*u*v^2 - 3*d*u*v^2 + 6*u^2*v^2 - 2*v^3 + d*v^3 - 4*u*v^3 + v^4)/((u - v)*v)",
+          "(u*(u - d*u - 2*u^2 + d*u^2 + u^3 + u*v - 2*d*u*v - 3*u^2*v + v^2 + d*v^2 + 3*u*v^2 - v^3))/((u - v)*v)",
+          "(u*(u + d*u - 2*u^2 - d*u^2 + u^3 + u*v + 2*d*u*v - 3*u^2*v + v^2 - d*v^2 + 3*u*v^2 - v^3))/((u - v)*v)"
+        ]
+      },
+      "v3_alg_count": 17,
+      "v3_alg_prefs": [
+        "((1 + Sqrt[u])^2*Sqrt[u])/(d*(1 + 2*Sqrt[u] + u - v))",
+        "((-1 + Sqrt[u])^2*Sqrt[u])/(d*(1 - 2*Sqrt[u] + u - v))",
+        "(Sqrt[u]*(-2 + Sqrt[2]*Sqrt[1 + d + u - v])*(2 + Sqrt[2]*Sqrt[1 + d + u - v])*(-Sqrt[1 - d + u - v] + d*Sqrt[1 - d + u - v] + u*Sqrt[1 - d + u - v] - Sqrt[1 - d + u - v]*v - 2*Sqrt[v*(-1 - d - u + v)])*(Sqrt[1 + d + u - v] + d*Sqrt[1 + d + u - v] - u*Sqrt[1 + d + u - v] + Sqrt[1 + d + u - v]*v + 2*Sqrt[v*(-1 + d - u + v)])^3)/((-2 + Sqrt[2]*Sqrt[1 - d + u - v])*(2 + Sqrt[2]*Sqrt[1 - d + u - v])*(Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])^3*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])^3*(-2*Sqrt[1 + d + u - v] + (1 + d + u - v)^(3/2) - 2*Sqrt[v*(-1 + d - u + v)])^2)",
+        "(Sqrt[u]*(-2 + Sqrt[2]*Sqrt[1 + d + u - v])*(2 + Sqrt[2]*Sqrt[1 + d + u - v])*(-Sqrt[1 - d + u - v] + d*Sqrt[1 - d + u - v] + u*Sqrt[1 - d + u - v] - Sqrt[1 - d + u - v]*v + 2*Sqrt[v*(-1 - d - u + v)])*(Sqrt[1 + d + u - v] + d*Sqrt[1 + d + u - v] - u*Sqrt[1 + d + u - v] + Sqrt[1 + d + u - v]*v - 2*Sqrt[v*(-1 + d - u + v)])^3)/((-2 + Sqrt[2]*Sqrt[1 - d + u - v])*(2 + Sqrt[2]*Sqrt[1 - d + u - v])*(Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])^3*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])^3*(-2*Sqrt[1 + d + u - v] + (1 + d + u - v)^(3/2) + 2*Sqrt[v*(-1 + d - u + v)])^2)",
+        "(Sqrt[v]*(Sqrt[u] + d^4*Sqrt[u] - 4*u^(5/2) + 4*u^(7/2) - u^(9/2) + Sqrt[v] - d^4*Sqrt[v] + 4*u*Sqrt[v] - 2*u^2*Sqrt[v] - 4*u^3*Sqrt[v] + u^4*Sqrt[v] + 8*u^(3/2)*v - 4*u^(5/2)*v + 4*u^(7/2)*v - 4*v^(3/2) - 4*u*v^(3/2) + 4*u^2*v^(3/2) - 4*u^3*v^(3/2) - 4*Sqrt[u]*v^2 - 4*u^(3/2)*v^2 - 6*u^(5/2)*v^2 + 6*v^(5/2) + 4*u*v^(5/2) + 6*u^2*v^(5/2) + 4*Sqrt[u]*v^3 + 4*u^(3/2)*v^3 - 4*v^(7/2) - 4*u*v^(7/2) - Sqrt[u]*v^4 + v^(9/2)))/(d^3*(-1 + Sqrt[u] - Sqrt[v])*(1 + Sqrt[u] - Sqrt[v])*(Sqrt[u] + Sqrt[v])^2)",
+        "(Sqrt[u]*(-2 + Sqrt[2]*Sqrt[1 - d + u - v])*(2 + Sqrt[2]*Sqrt[1 - d + u - v])*(-Sqrt[1 - d + u - v] + d*Sqrt[1 - d + u - v] + u*Sqrt[1 - d + u - v] - Sqrt[1 - d + u - v]*v - 2*Sqrt[v*(-1 - d - u + v)])^3*(-Sqrt[1 + d + u - v] - d*Sqrt[1 + d + u - v] + u*Sqrt[1 + d + u - v] - Sqrt[1 + d + u - v]*v - 2*Sqrt[v*(-1 + d - u + v)]))/((Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])^3*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])^3*(-2 + Sqrt[2]*Sqrt[1 + d + u - v])*(2 + Sqrt[2]*Sqrt[1 + d + u - v])*(-2*Sqrt[1 - d + u - v] + (1 - d + u - v)^(3/2) - 2*Sqrt[v*(-1 - d - u + v)])^2)",
+        "(Sqrt[u]*(-2 + Sqrt[2]*Sqrt[1 - d + u - v])*(2 + Sqrt[2]*Sqrt[1 - d + u - v])*(-Sqrt[1 - d + u - v] + d*Sqrt[1 - d + u - v] + u*Sqrt[1 - d + u - v] - Sqrt[1 - d + u - v]*v + 2*Sqrt[v*(-1 - d - u + v)])^3*(-Sqrt[1 + d + u - v] - d*Sqrt[1 + d + u - v] + u*Sqrt[1 + d + u - v] - Sqrt[1 + d + u - v]*v + 2*Sqrt[v*(-1 + d - u + v)]))/((Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])^3*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])^3*(-2 + Sqrt[2]*Sqrt[1 + d + u - v])*(2 + Sqrt[2]*Sqrt[1 + d + u - v])*(-2*Sqrt[1 - d + u - v] + (1 - d + u - v)^(3/2) + 2*Sqrt[v*(-1 - d - u + v)])^2)",
+        "(u*(-1 + u + 2*Sqrt[v] - v)*(-1 + d + u + 2*Sqrt[v] - v)*(1 + d - u + v))/(d^3*(1 + d - u - 2*Sqrt[v] + v))",
+        "(u*(-1 + u - 2*Sqrt[v] - v)*(-1 + d + u - 2*Sqrt[v] - v)*(1 + d - u + v))/(d^3*(1 + d - u + 2*Sqrt[v] + v))",
+        "(u*(-1 + u + 2*Sqrt[v] - v)*Sqrt[v])/d^3",
+        "(u*(-1 + d + u - v)*(-1 + u + 2*Sqrt[v] - v)*(1 + d - u - 2*Sqrt[v] + v))/(d^3*(-1 + d + u + 2*Sqrt[v] - v))",
+        "(u*(-1 + d + u - v)*(-1 + u - 2*Sqrt[v] - v)*(1 + d - u + 2*Sqrt[v] + v))/(d^3*(-1 + d + u - 2*Sqrt[v] - v))",
+        "(u*(-1 + u - 2*Sqrt[v] - v)*Sqrt[v])/d^3",
+        "(u*v*(-1 + d^4 + 2*u - 4*u^2 + 4*u^3 - u^4 + 2*v + 8*u*v - 4*u^2*v + 4*u^3*v - 4*v^2 - 4*u*v^2 - 6*u^2*v^2 + 4*v^3 + 4*u*v^3 - v^4 - 4*Sqrt[u*v] + 8*u*Sqrt[u*v] + 8*v*Sqrt[u*v]))/(d^3*(u - v)^2*Sqrt[u*v])",
+        "(u*v*(1 - d^4 - 2*u + 4*u^2 - 4*u^3 + u^4 - 2*v - 8*u*v + 4*u^2*v - 4*u^3*v + 4*v^2 + 4*u*v^2 + 6*u^2*v^2 - 4*v^3 - 4*u*v^3 + v^4 - 4*Sqrt[u*v] + 8*u*Sqrt[u*v] + 8*v*Sqrt[u*v]))/(d^3*(u - v)^2*Sqrt[u*v])",
+        "((-1 + Sqrt[u])^2*Sqrt[u]*(1 + 2*Sqrt[u] + u - v))/d^3",
+        "((1 + Sqrt[u])^2*Sqrt[u]*(1 - 2*Sqrt[u] + u - v))/d^3"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 259,
+      "v3_status": "Success",
+      "v3_timing": 35.32,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 16,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "u/(d*(u - v))",
+        "1/(d*(-1 + v))",
+        "(u*v)/(d*(-1 + u)*(-1 + u - v))",
+        "v/(d*(-1 + u)*(-1 + u + v))",
+        "(u - v)/(d*(1 + u - v))",
+        "u/(d*(-1 + u))",
+        "v/(d*(-1 + v))",
+        "(1 + d - u - v)/d^2",
+        "(-1 + d + u - v)/d^2",
+        "(-1 + d - u + v)/d^2",
+        "(1 - d - 2*u + d*u + u^2 - v - u*v)/(d^2*(-1 + u))",
+        "v/(d*(u - v))",
+        "u/(d*(-1 + u - v))",
+        "u/(d*(-1 + v)*(-1 + u + v))",
+        "u/(d*(1 + u - v)*(-1 + v))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 261,
+      "v3_status": "Success",
+      "v3_timing": 38.82,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 16,
+      "v3_w0_prefs": [
+        "v/d^3",
+        "(-1 + d + u - v)/d^2",
+        "(1 + d - u + v)/d^2",
+        "(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + v - 2*d*v - 2*u*v - 2*d*u*v - 3*u^2*v + v^2 + d*v^2 + 3*u*v^2 - v^3)/d^4",
+        "(v*(1 - u - 2*v - u*v + v^2))/d^4",
+        "(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + 3*v - 2*d*v - 2*d*u*v - 3*u^2*v - v^2 + d*v^2 + 3*u*v^2 - v^3)/d^4",
+        "(-1 + u + 2*v + u*v - v^2)/d^4",
+        "(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + 3*v - 2*d*v - 2*d*u*v - 3*u^2*v + 3*v^2 + d*v^2 + 3*u*v^2 - v^3)/d^4",
+        "(-1 + d + u + v)/d^2",
+        "(-1 + d - u + v)/d^2",
+        "u/(d*(u - v))",
+        "1/(d*(-1 + u))",
+        "v/(d^2*(-1 + u))",
+        "(u + d*u - u^2 + v - d*v + 2*u*v - v^2)/(d^2*(u - v))",
+        "v/(d*(u - v)*(1 + u - v))",
+        "1/(d*(-1 + u + v))"
+      ],
+      "v3_wd_counts": {
+        "1": 14
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "u/d^3",
+          "(v*(-1 + d + u + v))/d^4",
+          "(u*(1 + d - u - v))/d^4",
+          "((1 + d - u - v)*v)/d^4",
+          "(-1 + d - u + v)/d^3",
+          "(1 + d + u - v)/d^3",
+          "(v*(-1 + d + u + v))/d^3",
+          "(u*(-1 + d + u - v)*v)/d^4",
+          "(u*(1 + d - u + v))/d^4",
+          "((1 + d - u - v)*v)/d^3",
+          "(v*(-1 - d + u + 2*v + d*v + u*v - v^2))/d^4",
+          "(u*(1 + d - u - v)*v)/d^4",
+          "(u*(1 + d + u - v))/d^4",
+          "((-1 + d + u - v)*v)/d^4"
+        ]
+      },
+      "v3_alg_count": 6,
+      "v3_alg_prefs": [
+        "v/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])",
+        "v/(d*Sqrt[4*u - u^2 + 2*u*v - v^2])",
+        "u/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])",
+        "1/(d*Sqrt[1 - 2*u + u^2 - 4*v])",
+        "1/(d*Sqrt[1 - 2*u + u^2 - 4*u*v])",
+        "u/(d*Sqrt[1 - 2*u + u^2 - 4*v])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 262,
+      "v3_status": "Success",
+      "v3_timing": 17.42,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 4,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + v))",
+        "d^(-1)",
+        "(-1 + u + v)/d^2",
+        "(1 + d - u - v)/d^2"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 263,
+      "v3_status": "Success",
+      "v3_timing": 1.05,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "u/d^2"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 264,
+      "v3_status": "Success",
+      "v3_timing": 4.07,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + u + v))",
+        "(-1 + u)/(d*(-1 + u + v))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 4
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)",
+          "(-1 + u + v)/(d*v)",
+          "v^(-1)",
+          "(1 - u + v)/(d*v)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 265,
+      "v3_status": "Success",
+      "v3_timing": 25.25,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 11,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + v))",
+        "d^(-1)",
+        "(-1 + v)/(d*(-1 + u + v))",
+        "1/(d*(-1 + u))",
+        "v/(d*(u - v))",
+        "u/(d*(-1 + u))",
+        "(1 + d + u - v)/d^2",
+        "(-1 + d + u + v)/d^2",
+        "(1 + d - u + v)/d^2",
+        "(-1 - d + 2*u + d*u - u^2 + v + u*v)/(d^2*v)",
+        "1/(d*(-1 + v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 266,
+      "v3_status": "Success",
+      "v3_timing": 15.35,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 15,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + u - v))",
+        "(u*v)/(d*(-1 + u)*(-1 + u - v))",
+        "u/(d*(-1 + u + v))",
+        "(u*v)/(d*(-1 + u)*(-1 + u + v))",
+        "u/(d*(-1 + u))",
+        "u/(d*(1 + u - v))",
+        "(-1 + v)/(d*(-1 - u + v))",
+        "d^(-1)",
+        "u/(d*(u - v))",
+        "v/(d*(u - v))",
+        "u/(d*(-1 + u - v)*(u - v))",
+        "u/(d*(u - v)*(1 + u - v))",
+        "(-1 + v)/(d*(-1 + u + v))",
+        "1/(d*(-1 + u))",
+        "(-1 + v)/(d*(1 + u - v))"
+      ],
+      "v3_wd_counts": {
+        "1": 4
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)",
+          "(1 + u - v)/(d*u)",
+          "u^(-1)",
+          "(-1 + u + v)/(d*u)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 267,
+      "v3_status": "Success",
+      "v3_timing": 36.69,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 17,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + u))",
+        "u/(d*(-1 + v)*(-1 + u + v))",
+        "u/(d*(-1 + v)^2)",
+        "(-1 + d - u + v)/d^2",
+        "(1 + d + u - v)/d^2",
+        "u/(d*(u - v))",
+        "(u*v)/(d*(1 + u - v)*(-1 + v))",
+        "(u*v)/(d*(-1 + v)^2)",
+        "(1 + d - u - v)/d^2",
+        "(-1 + d + u + v)/d^2",
+        "(-1 + d + u - v)/d^2",
+        "d^(-1)",
+        "v/(d*(-1 + v))",
+        "(-1 - d + u + 2*v + d*v + u*v - v^2)/(d^2*(-1 + v))",
+        "(-1 + d + u - v)/(d*v)",
+        "(v*(1 + 2*u - 2*v + v^2))/(d*(-1 + v)^3)",
+        "(1 + d - u + v)/d"
+      ],
+      "v3_wd_counts": {
+        "1": 3
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(1 + u - v)/d^2",
+          "d^(-1)",
+          "(-1 + u + v)/d^2"
+        ]
+      },
+      "v3_alg_count": 4,
+      "v3_alg_prefs": [
+        "1/(d*Sqrt[1 - 2*v - 4*u*v + v^2])",
+        "v/(d*Sqrt[1 - 4*u - 2*v + v^2])",
+        "1/(d*Sqrt[1 - 4*u - 2*v + v^2])",
+        "v/(d*Sqrt[1 - 2*v - 4*u*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 269,
+      "v3_status": "Success",
+      "v3_timing": 40.21,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 15,
+      "v3_w0_prefs": [
+        "(u*v)/d^4",
+        "(u*(-1 + d + u - v)*v)/d^5",
+        "(u*v*(-1 + d + u + v))/d^5",
+        "(u*v*(-1 + d - u + v))/d^5",
+        "(u*v*(1 - 2*u + u^2 + v - 2*u*v + v^2))/d^6",
+        "(u*v*(2 - 4*u + 2*u^2 - v - u*v - v^2))/d^6",
+        "(u*v*(-2 + u + u^2 + v - 2*u*v + v^2))/d^6",
+        "(u*v*(1 - 2*u + u^2 - 2*v + u*v + v^2))/d^6",
+        "(u*v*(1 + u + u^2 - 2*v - 2*u*v + v^2))/d^6",
+        "(u^2*v*(1 - 2*u + u^2 + 4*v - 2*u*v + v^2))/d^6",
+        "(u*(u - 2*u^2 + u^3 + v + 2*u*v - u^2*v - 2*v^2 - u*v^2 + v^3))/d^6",
+        "(v*(1 - 2*u + u^2 - 2*v + 4*u*v + v^2))/d^6",
+        "(u*(1 - 2*u + u^2 - v + 2*u*v + u^2*v - v^2 - 2*u*v^2 + v^3))/d^6",
+        "(u*v^2*(1 + 4*u + u^2 - 2*v - 2*u*v + v^2))/d^6",
+        "(v*(2*u - u^2 - u^3 + v + 3*u*v + 3*u^2*v - 2*v^2 - 3*u*v^2 + v^3))/d^6"
+      ],
+      "v3_wd_counts": {
+        "1": 7,
+        "2": 27
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(u*v)/d^4",
+          "(u*(-1 + u - v)*v)/d^5",
+          "(u*v*(-1 + u + v))/d^5",
+          "(u*(1 + u - v)*v)/d^5",
+          "(u*(1 - 2*u + u^2 + v + u*v - 2*v^2))/d^5",
+          "(u*v*(-2 + u + u^2 + v - 2*u*v + v^2))/d^5",
+          "(v*(1 + u - 2*u^2 - 2*v + u*v + v^2))/d^5"
+        ],
+        "2": [
+          "(u*v)/d^4",
+          "u/d^4",
+          "(u*(1 + d - u + v))/d^5",
+          "(u*(-1 + d + u - v)*v^2)/d^5",
+          "(u*v^2*(1 + d - u + v))/d^5",
+          "(u*(-1 + d + u - v)*v)/d^5",
+          "u^2/d^4",
+          "(u^2*(1 + d - u - v))/d^5",
+          "(v^2*(-1 + d + u + v))/d^5",
+          "((1 + d - u - v)*v^2)/d^5",
+          "(u*v*(-1 + d + u + v))/d^5",
+          "(u^2*v)/d^4",
+          "(u^2*(1 + d + u - v)*v)/d^5",
+          "(v*(-1 + d - u + v))/d^5",
+          "((1 + d + u - v)*v)/d^5",
+          "(u*v*(-1 + d - u + v))/d^5",
+          "(u*(-1 - d + 2*u + d*u - u^2 - d*v + 2*u*v - v^2))/d^6",
+          "(u*v^2*(1 - d - 2*u + d*u + u^2 - d*v - 2*u*v + v^2))/d^6",
+          "(u*v^2)/d^6",
+          "(u^2*(-1 - d + 2*u + d*u - u^2 + v + u*v))/d^6",
+          "(v^2*(1 - d - 2*u + d*u + u^2 - v - u*v))/d^6",
+          "((1 + d + u - v)*v^3)/d^6",
+          "(u*v^2*(-1 + d - u + v))/d^6",
+          "(u^2*(1 + d - u - v)*v)/d^5",
+          "(u^2*v*(-1 - d + u + 2*v + d*v + u*v - v^2))/d^6",
+          "(u^2*(1 + d + u - v))/d^5",
+          "(u^2*(1 + d - u - v))/d^6"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 270,
+      "v3_status": "Success",
+      "v3_timing": 11.120000000000001,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + v))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 272,
+      "v3_status": "Success",
+      "v3_timing": 4.49,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "u/(d*v)",
+        "d^(-1)",
+        "(u - v)/(d*v)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 273,
+      "v3_status": "Success",
+      "v3_timing": 8.52,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "v^2/(d*(-1 + v)^2)"
+      ],
+      "v3_wd_counts": {
+        "1": 18
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)",
+          "(1 + u - v)/d",
+          "1",
+          "(-1 + u - v)/d",
+          "(-1 + 2*v)/(d*(-1 + v)^2)",
+          "(1 + u - v)/(d*u*(-1 + v))",
+          "1/(u*(-1 + v))",
+          "(-1 + u + v)/(d*u*(-1 + v))",
+          "(v*(1 + d + d*u + u^2 - 2*v - d*v - 2*u*v + v^2))/(d^2*u)",
+          "(u^2 - d*u^2 - 2*u^3 + d*u^3 + u^4 + 2*u^2*v - 3*d*u^2*v - 4*u^3*v + v^2 + d*v^2 + 2*u*v^2 + 3*d*u*v^2 + 6*u^2*v^2 - 2*v^3 - d*v^3 - 4*u*v^3 + v^4)/(u*v)",
+          "(v*(-1 + d + d*u - u^2 + 2*v - d*v + 2*u*v - v^2))/(d^2*u)",
+          "(u^2 + d*u^2 - 2*u^3 - d*u^3 + u^4 + 2*u^2*v + 3*d*u^2*v - 4*u^3*v + v^2 - d*v^2 + 2*u*v^2 - 3*d*u*v^2 + 6*u^2*v^2 - 2*v^3 + d*v^3 - 4*u*v^3 + v^4)/(u*v)",
+          "((1 + d + u - v)*v)/d^2",
+          "(-u + d*u + 2*u^2 - d*u^2 - u^3 - u*v + 2*d*u*v + 3*u^2*v - v^2 - d*v^2 - 3*u*v^2 + v^3)/v",
+          "(v*(-1 + d - u + v))/d^2",
+          "(-u - d*u + 2*u^2 + d*u^2 - u^3 - u*v - 2*d*u*v + 3*u^2*v - v^2 + d*v^2 - 3*u*v^2 + v^3)/v",
+          "(1 - d - 2*u + d*u + u^2 - 2*v + d*v + v^2)/(u^2*(-1 + v)*v)",
+          "(1 + d - 2*u - d*u + u^2 - 2*v - d*v + v^2)/(u^2*(-1 + v)*v)"
+        ]
+      },
+      "v3_alg_count": 7,
+      "v3_alg_prefs": [
+        "((-1 + d + u + 2*Sqrt[v] - v)^4*(1 + d - u + v)^(7/2))/(d*(1 + Sqrt[v])^2*Sqrt[1 - d - u + v]*(1 + d - u - 2*Sqrt[v] + v)^4)",
+        "((-1 + d + u - 2*Sqrt[v] - v)^4*(1 + d - u + v)^(7/2))/(d*(-1 + Sqrt[v])^2*Sqrt[1 - d - u + v]*(1 + d - u + 2*Sqrt[v] + v)^4)",
+        "(v^2*(1 - u - 2*Sqrt[v] + v))/(d*(-1 + d^4 + 4*u - 6*u^2 + 4*u^3 - u^4 - 8*Sqrt[v] + 8*u*Sqrt[v] + 4*v + 12*u*v - 4*u^2*v + 4*u^3*v + 16*v^(3/2) + 8*u*v^(3/2) - 6*v^2 - 4*u*v^2 - 6*u^2*v^2 - 8*v^(5/2) + 4*v^3 + 4*u*v^3 - v^4))",
+        "((1 - d - u + v)^(7/2)*(1 + d - u - 2*Sqrt[v] + v)^4)/(d*(1 + Sqrt[v])^2*(-1 + d + u + 2*Sqrt[v] - v)^4*Sqrt[1 + d - u + v])",
+        "((1 - d - u + v)^(7/2)*(1 + d - u + 2*Sqrt[v] + v)^4)/(d*(-1 + Sqrt[v])^2*(-1 + d + u - 2*Sqrt[v] - v)^4*Sqrt[1 + d - u + v])",
+        "v^(3/2)/(d*(1 + Sqrt[v])^2)",
+        "v^(3/2)/(d*(-1 + Sqrt[v])^2)"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 274,
+      "v3_status": "Success",
+      "v3_timing": 10.47,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 7,
+      "v3_w0_prefs": [
+        "u/(d*v)",
+        "u/(d*(-1 + u))",
+        "d^(-1)",
+        "u/(d*(-1 + v))",
+        "u/(d*(-1 + v)*v)",
+        "u/(d*Sqrt[1 - 4*u - 2*v + v^2])",
+        "1/(d*(-1 + u))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "u/(d*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 275,
+      "v3_status": "Success",
+      "v3_timing": 36.34,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 20,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + u))",
+        "u/(d*(-1 + v)*(-1 + u + v))",
+        "u/(d*(-1 + v)^2)",
+        "(-1 + d - u + v)/d^2",
+        "(1 + d + u - v)/d^2",
+        "u/(d*(u - v))",
+        "(u*v)/(d*(1 + u - v)*(-1 + v))",
+        "(u*v)/(d*(-1 + v)^2)",
+        "(1 + d - u - v)/d^2",
+        "(-1 + d + u + v)/d^2",
+        "1/(d*(-1 + u))",
+        "v/(d*(u - v))",
+        "1/(d*(-1 + v))",
+        "v/(d*(-1 + v))",
+        "(-1 + d + u - v)/d^2",
+        "(1 + d - u + v)/d^2",
+        "d^(-1)",
+        "(-1 - d + u + 2*v + d*v + u*v - v^2)/(d^2*(-1 + v))",
+        "(v*(1 + 2*u - 2*v + v^2))/(d*(-1 + v)^3)",
+        "1/(d*(-1 + u + v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "1/(d*Sqrt[1 - 2*v - 4*u*v + v^2])",
+        "v/(d*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 279,
+      "v3_status": "Success",
+      "v3_timing": 18.89,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 5,
+      "v3_w0_prefs": [
+        "v/(d*(u - v)^2)",
+        "v/(d*(-1 + u)^2)",
+        "d^(-1)",
+        "1/(d*(-1 + v))",
+        "v/(d*(-1 + v))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 280,
+      "v3_status": "Success",
+      "v3_timing": 25.650000000000002,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 4,
+      "v3_w0_prefs": [
+        "1/(d*(-1 + u))",
+        "d^(-2)",
+        "v/(d*(u - v)^2)",
+        "v/(d*(-1 + v)^2)"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 282,
+      "v3_status": "Success",
+      "v3_timing": 17.17,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/d^2",
+        "(v*(1 + u - 2*v + u*v + v^2))/(d*(-1 + v)^3)"
+      ],
+      "v3_wd_counts": {
+        "1": 4
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(-1 + d + u + 2*v - d*v + u*v - v^2)/(u*(-1 + v)^2)",
+          "(-1 - d + u + 2*v + d*v + u*v - v^2)/(u*(-1 + v)^2)",
+          "(v*(-1 + d + u + 2*v - d*v + u*v - v^2))/(u*(-1 + v)^2)",
+          "(v*(-1 - d + u + 2*v + d*v + u*v - v^2))/(u*(-1 + v)^2)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 283,
+      "v3_status": "Success",
+      "v3_timing": 26.16,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 14,
+      "v3_w0_prefs": [
+        "u/(d*(u - v))",
+        "v/(d*(u - v))",
+        "(1 + d - u - v)/d^2",
+        "(-1 + d + u + v)/d^2",
+        "u/(d*(-1 + u))",
+        "1/(d*(-1 + u))",
+        "(-1 + d - u + v)/d^2",
+        "(1 + d + u - v)/d^2",
+        "v/(d*(-1 + v))",
+        "1/(d*(-1 + v))",
+        "(-1 + d + u - v)/d^2",
+        "(1 + d - u + v)/d^2",
+        "d^(-1)",
+        "v/d^2"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_pure_w8"
+    },
+    {
+      "index": 284,
+      "v3_status": "Success",
+      "v3_timing": 37.83,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 17,
+      "v3_w0_prefs": [
+        "(-1 + d + u - v)/d^2",
+        "v/(d*(-1 + v))",
+        "1/(d*(-1 + v))",
+        "(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + v - 2*d*v + 6*u*v - 2*d*u*v - 3*u^2*v + v^2 + d*v^2 + 3*u*v^2 - v^3)/d^4",
+        "(v*(1 - 3*u + 2*u^2 - 2*v - 3*u*v + v^2))/d^4",
+        "(1 - 3*u + 2*u^2 - 2*v - 3*u*v + v^2)/d^4",
+        "(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 - v - 2*d*v + 4*u*v - 2*d*u*v - 3*u^2*v + 3*v^2 + d*v^2 + 3*u*v^2 - v^3)/d^4",
+        "(1 + d - 3*u - 2*d*u + 3*u^2 + d*u^2 - u^3 + v - 2*d*v - 4*u*v - 2*d*u*v + 3*u^2*v + v^2 + d*v^2 - 3*u*v^2 + v^3)/d^4",
+        "u/(d*(-1 + u))",
+        "d^(-2)",
+        "v/d^2",
+        "v/(d*(u - v))",
+        "(-1 - d + u + 2*v + d*v + u*v - v^2)/(d^2*(-1 + v))",
+        "1/(d*(-1 + u - v))",
+        "u/(d*(-1 + v)*(-1 + u + v))",
+        "v/(d*(-1 + u - v))",
+        "(u*v)/(d*(1 + u - v)*(-1 + v))"
+      ],
+      "v3_wd_counts": {
+        "1": 14
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(u*v)/d^4",
+          "(u*v)/d^3",
+          "(u*(1 + d + u - v)*v)/d^4",
+          "(v*(-1 + d - u + v))/d^4",
+          "((1 + d + u - v)*v)/d^4",
+          "u/d^3",
+          "(u*(1 + d - u - v))/d^4",
+          "(u*v^2)/d^4",
+          "u/d^4",
+          "v^2/d^4",
+          "(-1 + d + u + v)/d^4",
+          "(1 + d - u - v)/d^4",
+          "(v^2*(-1 + d - u + v))/d^4",
+          "((1 + d + u - v)*v^2)/d^4"
+        ]
+      },
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "1/(d*Sqrt[1 - 2*v - 4*u*v + v^2])",
+        "v/(d*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 3,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(v/u^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic_plus_alg(I33):I26"
+    },
+    {
+      "index": 285,
+      "v3_status": "Success",
+      "v3_timing": 36.81,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 25,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + v)^2)",
+        "1/(d*(-1 + v))",
+        "(u*v)/(d*(-1 + v)^2)",
+        "v/(d*(-1 + v))",
+        "u/(d*(1 + u - v)*(-1 + v))",
+        "(1 + d - u - v)/(d*u*v)",
+        "(-1 + d + u + v)/(d*u*v)",
+        "(u*v)/(d*(-1 + v)*(-1 + u + v))",
+        "(v*(-1 + d - u + v))/(d*u)",
+        "((1 + d + u - v)*v)/(d*u)",
+        "(-1 + d - u + v)/(d*u)",
+        "(1 + d + u - v)/(d*u)",
+        "(1 + d - u - v)/(d*u)",
+        "(-1 + d + u + v)/(d*u)",
+        "d^(-1)",
+        "u/(d*(u - v))",
+        "u/(d*(-1 + u))",
+        "1/(d*(-1 + u))",
+        "v/(d*(u - v))",
+        "(1 + d - u + v)/d^2",
+        "(1 + d + u - v)/d^2",
+        "(-1 + d + u + v)/d^2",
+        "(1 - 2*v - 2*u*v + v^2)/(d*(-1 + v)^3)",
+        "1/(d*(1 + u - v))",
+        "v/(d*(-1 + u + v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 2,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 286,
+      "v3_status": "Success",
+      "v3_timing": 17.6,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "(u*(-2 + u + 4*v + u*v - 2*v^2))/(d*(-1 + v)^3)"
+      ],
+      "v3_wd_counts": {
+        "1": 4
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(1 - d - u - 2*v + d*v - u*v + v^2)/(-1 + v)^2",
+          "(1 + d - u - 2*v - d*v - u*v + v^2)/(-1 + v)^2",
+          "(1 - d - u - 2*v + d*v - u*v + v^2)/((-1 + v)^2*v)",
+          "(1 + d - u - 2*v - d*v - u*v + v^2)/((-1 + v)^2*v)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I29"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I29",
+          "channel": "I29(v)",
+          "type": "MatchingBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I29"
+    },
+    {
+      "index": 288,
+      "v3_status": "Success",
+      "v3_timing": 36.19,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 16,
+      "v3_w0_prefs": [
+        "(u*v)/(d*(-1 + u)^3)",
+        "(u*v)/(d*(u - v)^3)",
+        "(u*v)/d",
+        "(u*v)/(d*(-1 + v)^3)",
+        "d^(-1)",
+        "u/(d*(u - v))",
+        "1/(d*(-1 + v))",
+        "u/(d*(-1 + u))",
+        "v/(d*(-1 + v))",
+        "1/(d*(-1 + u))",
+        "v/(d*(u - v))",
+        "(-1 + d - u + v)/d^2",
+        "(-1 + d + u + v)/d^2",
+        "(-1 + d + u - v)/d^2",
+        "u/(d*v^2)",
+        "v/(d*u^2)"
+      ],
+      "v3_wd_counts": {
+        "2": 1
+      },
+      "v3_wd_prefs": {
+        "2": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 292,
+      "v3_status": "Success",
+      "v3_timing": 26.14,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 6,
+      "v3_w0_prefs": [
+        "(1 + d - u - v)/(d*v)",
+        "(-1 + d + u + v)/(d*v)",
+        "d^(-1)",
+        "(-1 + d - u + v)/d",
+        "(1 + d + u - v)/d",
+        "u/(d*(-1 + v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 2,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 294,
+      "v3_status": "Success",
+      "v3_timing": 24.900000000000002,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + v))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 5
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)",
+          "(-1 + d + u - v)/d",
+          "(1 + d - u + v)/d",
+          "(u*(-1 + d + u - v))/(d*v)",
+          "(u*(1 + d - u + v))/(d*v)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 295,
+      "v3_status": "Success",
+      "v3_timing": 7.42,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + u))",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 1,
+        "2": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ],
+        "2": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 297,
+      "v3_status": "Success",
+      "v3_timing": 25.27,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "(1 + d - u - v)/(d*v)",
+        "(-1 + d + u + v)/(d*v)",
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 2
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(-1 + u - v)/(d*v)",
+          "v^(-1)"
+        ]
+      },
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "u/(d*Sqrt[1 - 2*v - 4*u*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 2,
+      "v3_ell_families": [
+        "I26",
+        "I29"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I29",
+          "channel": "I29(v)",
+          "type": "MatchingBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic_plus_alg(I33):I26+I29"
+    },
+    {
+      "index": 300,
+      "v3_status": "Success",
+      "v3_timing": 6.88,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + v))",
+        "d^(-1)",
+        "u/d^2"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 301,
+      "v3_status": "Success",
+      "v3_timing": 15.75,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 1,
+      "v3_w0_prefs": [
+        "d^(-1)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 6,
+      "v3_alg_prefs": [
+        "(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])/(Sqrt[u]*(Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v]))",
+        "(Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])/(Sqrt[u]*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v]))",
+        "(1 - 2*Sqrt[u] + u - v)/(d*Sqrt[u])",
+        "(1 + 2*Sqrt[u] + u - v)/(d*Sqrt[u])",
+        "(Sqrt[u*(1 - d + u - v)] + Sqrt[u*(1 + d + u - v)])/(Sqrt[u]*(Sqrt[u*(1 - d + u - v)] - Sqrt[u*(1 + d + u - v)]))",
+        "(Sqrt[u*(1 - d + u - v)] - Sqrt[u*(1 + d + u - v)])/(Sqrt[u]*(Sqrt[u*(1 - d + u - v)] + Sqrt[u*(1 + d + u - v)]))"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_sqrt_uv_star_family"
+    },
+    {
+      "index": 302,
+      "v3_status": "Success",
+      "v3_timing": 25.54,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "(1 + d - u - v)/(d*v)",
+        "(-1 + d + u + v)/(d*v)"
+      ],
+      "v3_wd_counts": {
+        "2": 2
+      },
+      "v3_wd_prefs": {
+        "2": [
+          "(1 + d + u - v)/(d*u)",
+          "(-1 + d - u + v)/(d*u)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 306,
+      "v3_status": "Success",
+      "v3_timing": 32.85,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 13,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + u)*(-1 + u - v))",
+        "(u*v)/(d*(-1 + u)*(-1 + u + v))",
+        "d^(-1)",
+        "(-1 + d + u - v)/(d*(-1 + u))",
+        "(1 + d - u + v)/(d*(-1 + u))",
+        "(-1 + d + u - v)/(d*v)",
+        "(1 + d - u + v)/(d*v)",
+        "(1 - 2*u + u^2 - v)/(d*(-1 + u)^2)",
+        "1/(d*(-1 + u))",
+        "1/(d*v)",
+        "(u - v)/(d*v)",
+        "1/(d*(-1 + u - v))",
+        "(-1 + v)/(d*(-1 + u + v))"
+      ],
+      "v3_wd_counts": {
+        "1": 5
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)",
+          "(1 - 2*u + u^2 - v - u*v)/(d*u*v)",
+          "(-1 + u)/(u*v)",
+          "(1 + d - 2*u - d*u + u^2 - 2*v - d*v + v^2)/((-1 + u)*u*v)",
+          "(1 - d - 2*u + d*u + u^2 - 2*v + d*v + v^2)/((-1 + u)*u*v)"
+        ]
+      },
+      "v3_alg_count": 4,
+      "v3_alg_prefs": [
+        "(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])/((1 + Sqrt[u])^2*Sqrt[u]*(Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v]))",
+        "(Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])/((-1 + Sqrt[u])^2*Sqrt[u]*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v]))",
+        "(1 - 2*Sqrt[u] + u - v)/(d*(-1 + Sqrt[u])^2*Sqrt[u])",
+        "(1 + 2*Sqrt[u] + u - v)/(d*(1 + Sqrt[u])^2*Sqrt[u])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_sqrt_uv_star_family"
+    },
+    {
+      "index": 308,
+      "v3_status": "Success",
+      "v3_timing": 27.21,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "(-1 + d - u + v)/d",
+        "(1 + d + u - v)/d"
+      ],
+      "v3_wd_counts": {
+        "1": 2
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "u^(-1)",
+          "1"
+        ]
+      },
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "u/(d*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic_plus_alg(I33):I26"
+    },
+    {
+      "index": 311,
+      "v3_status": "Success",
+      "v3_timing": 36.75,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 11,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + v))",
+        "1/(d*(-1 + v))",
+        "(-1 + d + u - v)/d^2",
+        "(1 + d - u + v)/d^2",
+        "d^(-1)",
+        "d^(-2)",
+        "(1 + d - 3*u - 2*d*u + 3*u^2 + d*u^2 - u^3 - 3*v - 2*d*v + 4*u*v - 2*d*u*v - u^2*v + 3*v^2 + d*v^2 + 3*u*v^2 - v^3)/d^4",
+        "(1 - 3*u + 2*u^2 - 2*v - 3*u*v + v^2)/d^4",
+        "(1 + d - u - v)/d^2",
+        "(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 - v - 2*d*v + 4*u*v - 2*d*u*v - 3*u^2*v + 3*v^2 + d*v^2 + 3*u*v^2 - v^3)/d^4",
+        "(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + 3*v - 2*d*v + 4*u*v - 2*d*u*v - 3*u^2*v - v^2 + d*v^2 + 3*u*v^2 - v^3)/d^4"
+      ],
+      "v3_wd_counts": {
+        "1": 17
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(v*(-1 + u + v))/d^4",
+          "(u*(-1 + u - v)*v)/d^4",
+          "(v*(-1 - u + v))/d^4",
+          "(u*(-1 + u - v))/d^4",
+          "(-1 + d + u + v)/d^2",
+          "(1 + d - u - v)/d^2",
+          "(-1 - d + u + 2*v + d*v + u*v - v^2)/(d^2*u)",
+          "(-u^2 + d*u^2 + u^3 - v - d*v - u*v - 2*d*u*v - 3*u^2*v + 2*v^2 + d*v^2 + 3*u*v^2 - v^3)/(d^2*u)",
+          "(1 - d - u - 2*v + d*v - u*v + v^2)/(d^2*u)",
+          "(u^2 + d*u^2 - u^3 + v - d*v + u*v - 2*d*u*v + 3*u^2*v - 2*v^2 + d*v^2 - 3*u*v^2 + v^3)/(d^2*u)",
+          "(-u + d*u + u^2 - v - d*v - 2*u*v + v^2)/d^2",
+          "(u + d*u - u^2 + v - d*v + 2*u*v - v^2)/d^2",
+          "(-1 + d - u + v)/d^2",
+          "(1 + d - 3*u - 2*d*u + 3*u^2 + d*u^2 - u^3 - 2*v - d*v + u*v + u^2*v + v^2)/(d^2*u*v)",
+          "(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + 2*v - d*v - u*v - u^2*v - v^2)/(d^2*u*v)",
+          "(-1 - d + 2*u + d*u - u^2 + v + u*v)/(d^2*v)",
+          "(1 - d - 2*u + d*u + u^2 - v - u*v)/(d^2*v)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 312,
+      "v3_status": "Success",
+      "v3_timing": 38.28,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 21,
+      "v3_w0_prefs": [
+        "v/d",
+        "1/(d*v)",
+        "(-1 + d + u - v)/d^2",
+        "(1 + d - u + v)/d^2",
+        "v/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])",
+        "u/(d*(u - v))",
+        "u/(d*v)",
+        "u^2/(d*(u - v)*v)",
+        "u/(d*Sqrt[4*u - u^2 + 2*u*v - v^2])",
+        "(1 + d - u - v)/d^2",
+        "(-1 + d + u + v)/d^2",
+        "1/(d*Sqrt[1 - 2*u + u^2 - 4*v])",
+        "u/(d*(-1 + u))",
+        "u/(d*Sqrt[1 - 2*u + u^2 - 4*u*v])",
+        "u/d",
+        "u^2/(d*(-1 + u))",
+        "(-1 + d - u + v)/d^2",
+        "(1 + d + u - v)/d^2",
+        "d^(-1)",
+        "v/(d*(u - v))",
+        "1/(d*(-1 + u))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 4,
+      "v3_alg_prefs": [
+        "v/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])",
+        "u/(d*Sqrt[4*u - u^2 + 2*u*v - v^2])",
+        "1/(d*Sqrt[1 - 2*u + u^2 - 4*v])",
+        "u/(d*Sqrt[1 - 2*u + u^2 - 4*u*v])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 318,
+      "v3_status": "Success",
+      "v3_timing": 4.67,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + u + v))",
+        "d^(-1)",
+        "(-1 + u)/(d*(-1 + u + v))"
+      ],
+      "v3_wd_counts": {
+        "1": 8
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(-1 + u - v)/(d*v)",
+          "v^(-1)",
+          "d^(-1)",
+          "(-1 + u + v)/(d*v)",
+          "(1 - u + v)/(d*v)",
+          "(-1 + u + v)/(d*u)",
+          "u^(-1)",
+          "(1 + u - v)/(d*u)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 324,
+      "v3_status": "Success",
+      "v3_timing": 35.92,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 15,
+      "v3_w0_prefs": [
+        "(u*v)/(d*(-1 + v))",
+        "u/(d*(-1 + v))",
+        "1/(d*(-1 + v))",
+        "u/(d*(-1 + v)*v)",
+        "d^(-1)",
+        "u/(d*v)",
+        "u/d",
+        "(1 + d - u - v)/(d*v)",
+        "(-1 + d + u + v)/(d*v)",
+        "u/(d*(-1 + v)^2)",
+        "(1 - 2*v - 2*u*v + v^2)/(d*(-1 + v)^3)",
+        "(u*v)/(d*(-1 + v)^2)",
+        "(-1 + u + v)/d",
+        "(1 + u - 2*v - 2*u*v + v^2)/(d*(-1 + v)^2*v)",
+        "(1 + d + u - v)/d"
+      ],
+      "v3_wd_counts": {
+        "1": 15
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "1/(d*(-1 + v))",
+          "(v*(-1 + u + 2*v + u*v - v^2))/(d*u*(-1 + v))",
+          "v/u",
+          "(-1 + u + 2*v + u*v - v^2)/(d*u*(-1 + v))",
+          "u^(-1)",
+          "(-1 + u + v)/(d*v)",
+          "v^(-1)",
+          "(-1 + d + u + 2*v - d*v + u*v - v^2)/(u*(-1 + v)^2)",
+          "(v*(-1 - d + u + 2*v + d*v + u*v - v^2))/(u*(-1 + v)^2)",
+          "(v*(-1 + d + u + 2*v - d*v + u*v - v^2))/(u*(-1 + v)^2)",
+          "(-1 - d + u + 2*v + d*v + u*v - v^2)/(u*(-1 + v)^2)",
+          "(-1 - d + u + 2*v + d*v + u*v - v^2)/(u*(-1 + v)^2*v)",
+          "(-1 + d + u + 2*v - d*v + u*v - v^2)/(u*(-1 + v)^2*v)",
+          "v/(d*(-1 + v))",
+          "1/(u*v)"
+        ]
+      },
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "u/(d*Sqrt[1 - 2*v - 4*u*v + v^2])",
+        "u/(d*Sqrt[1 - 4*u - 2*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 3,
+      "v3_ell_families": [
+        "I26",
+        "I29"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I29",
+          "channel": "I29(v)",
+          "type": "MatchingBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic_plus_alg(I33):I26+I29"
+    },
+    {
+      "index": 326,
+      "v3_status": "Success",
+      "v3_timing": 17.42,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 8,
+      "v3_w0_prefs": [
+        "1/(d*Sqrt[1 - 2*u + u^2 - 4*v])",
+        "1/(d*(-1 + u))",
+        "1/(d*u)",
+        "1/(d*(-1 + u)*u)",
+        "d^(-1)",
+        "v/(d*u)",
+        "(u - v)/(d*u)",
+        "u/(d*(-1 + u))"
+      ],
+      "v3_wd_counts": {
+        "1": 8
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)",
+          "(-1 + u + v)/(d*v)",
+          "v^(-1)",
+          "(1 - u + v)/(d*v)",
+          "(-1 + u + v)/(d*u)",
+          "u^(-1)",
+          "(1 + u - v)/(d*u)",
+          "(-1 + u - v)/(d*v)"
+        ]
+      },
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "1/(d*Sqrt[1 - 2*u + u^2 - 4*v])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 331,
+      "v3_status": "Success",
+      "v3_timing": 21.650000000000002,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 3,
+      "v3_w0_prefs": [
+        "(-1 + d + u - v)/d^2",
+        "(1 + d - u + v)/d^2",
+        "v/(d*(-1 + u))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 1,
+      "v3_alg_prefs": [
+        "v/(d*Sqrt[1 - 2*u + u^2 - 4*v])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_I33_family"
+    },
+    {
+      "index": 332,
+      "v3_status": "Success",
+      "v3_timing": 16.26,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "u/(d*(-1 + v))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 336,
+      "v3_status": "Success",
+      "v3_timing": 14.48,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 4,
+      "v3_w0_prefs": [
+        "1/(d*(u - v))",
+        "d^(-1)",
+        "(1 + u - v)/d^2",
+        "(1 + d + u - v)/d^2"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 337,
+      "v3_status": "Success",
+      "v3_timing": 22.29,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 4,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "(1 + d + u - v)/d^2",
+        "u/(d*(-1 + u))",
+        "u/(d*(-1 + u + v))"
+      ],
+      "v3_wd_counts": {},
+      "v3_wd_prefs": {},
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 343,
+      "v3_status": "Success",
+      "v3_timing": 37.81,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 6,
+      "v3_w0_prefs": [
+        "u/(d*(-1 + v))",
+        "d^(-1)",
+        "(u*v)/(d*(-1 + v))",
+        "(u - v)/(d*v)",
+        "1/(d*(-1 + u))",
+        "u/(d*(u - v))"
+      ],
+      "v3_wd_counts": {
+        "1": 4
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "u/v",
+          "v^(-1)",
+          "1",
+          "u^(-1)"
+        ]
+      },
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "u/(d*Sqrt[1 - 4*u - 2*v + v^2])",
+        "u/(d*Sqrt[1 - 2*v - 4*u*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 3,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(v/u^2)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic_plus_alg(I33):I26"
+    },
+    {
+      "index": 344,
+      "v3_status": "Success",
+      "v3_timing": 19.28,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 4,
+      "v3_w0_prefs": [
+        "u/d^2",
+        "u/(d*(u - v))",
+        "u/(d*(-1 + u))",
+        "u/(d*(-1 + u - v))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "u/d^2"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(v/u^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 346,
+      "v3_status": "Success",
+      "v3_timing": 35.45,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 9,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "u/(d*v)",
+        "v/(d*(u - v))",
+        "u/(d*(u - v))",
+        "(-1 + d - u + v)/d",
+        "(1 + d + u - v)/d",
+        "(1 + d - u - v)/(d*v)",
+        "(-1 + d + u + v)/(d*v)",
+        "(1 + u - v)/(d*v)"
+      ],
+      "v3_wd_counts": {
+        "1": 5,
+        "2": 16
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)",
+          "(1 + u - v)/d",
+          "1",
+          "(-1 - u + v)/(d*v)",
+          "u/(d*v)"
+        ],
+        "2": [
+          "((-3 - u + v)*(-1 - u + v))/(d*v)",
+          "(-3 - u + v)/v",
+          "((-1 - u + v)*(1 - u + v))/(d*v)",
+          "(-1 - u + v)/v",
+          "((1 + u - v)*(1 + 3*u - v))/(d*u*v)",
+          "(1 + 3*u - v)/(u*v)",
+          "((1 + u - v)*(-1 + u + v))/(d*u*v)",
+          "(1 + u - v)/(u*v)",
+          "((-2 - u + v)*(-1 - u + v))/(d*v)",
+          "(-2 - u + v)/v",
+          "((-u + v)*(1 - u + v))/(d*v)",
+          "(-u + v)/v",
+          "u/(d*v)",
+          "(1 + u - v)/(d*v)",
+          "v^(-1)",
+          "(-1 + u + v)/(d*v)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 2,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    },
+    {
+      "index": 349,
+      "v3_status": "Success",
+      "v3_timing": 24.09,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 6,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + u))",
+        "v/(d*u)",
+        "v/(d*(u - v))",
+        "v/(d*(-1 + v))",
+        "v/(d*(-1 + u)*u)",
+        "v^2/(d*u*(u - v))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "v/(d*u)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": true,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 350,
+      "v3_status": "Success",
+      "v3_timing": 35.71,
+      "v3_deg5_method": "Chart6D",
+      "v3_w0_count": 4,
+      "v3_w0_prefs": [
+        "1/(d*(-1 + u))",
+        "d^(-2)",
+        "(-1 + u + 2*v + u*v - v^2)/d^4",
+        "(-u + u^2 - v - 2*u*v + v^2)/d^4"
+      ],
+      "v3_wd_counts": {
+        "1": 17
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(v*(-1 - u + v))/d^4",
+          "(u*(-1 + u - v))/d^4",
+          "(-1 + u + v)/d^4",
+          "(-1 - d + u + 2*v + d*v + u*v - v^2)/(d^2*u)",
+          "(-u^2 + d*u^2 + u^3 - v - d*v - u*v - 2*d*u*v - 3*u^2*v + 2*v^2 + d*v^2 + 3*u*v^2 - v^3)/(d^2*u)",
+          "(1 - d - u - 2*v + d*v - u*v + v^2)/(d^2*u)",
+          "(u^2 + d*u^2 - u^3 + v - d*v + u*v - 2*d*u*v + 3*u^2*v - 2*v^2 + d*v^2 - 3*u*v^2 + v^3)/(d^2*u)",
+          "(-u + d*u + u^2 - v - d*v - 2*u*v + v^2)/d^2",
+          "(u + d*u - u^2 + v - d*v + 2*u*v - v^2)/d^2",
+          "(1 + d - u - v)/(d^2*u)",
+          "(-1 + d + u + v)/(d^2*u)",
+          "(u + d*u - u^2 + v - d*v + 2*u*v - v^2)/(d^2*u)",
+          "(1 - d - u - 3*v + 2*d*v - u*v + d*u*v - u^2*v + 3*v^2 - d*v^2 + 2*u*v^2 - v^3)/(d^2*u^2)",
+          "(-u + d*u + u^2 - v - d*v - 2*u*v + v^2)/(d^2*u)",
+          "(-1 - d + u + 3*v + 2*d*v + u*v + d*u*v + u^2*v - 3*v^2 - d*v^2 - 2*u*v^2 + v^3)/(d^2*u^2)",
+          "(1 - d - u - 2*v + d*v - u*v + v^2)/(d^2*u^2)",
+          "(-1 - d + u + 2*v + d*v + u*v - v^2)/(d^2*u^2)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 352,
+      "v3_status": "Success",
+      "v3_timing": 34.910000000000004,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 15,
+      "v3_w0_prefs": [
+        "1/(d*(-1 + u))",
+        "v/(d*(u - v))",
+        "1/(d*(-1 + v))",
+        "(-1 + v)/(d*(1 + u - v))",
+        "d^(-1)",
+        "v/(d*(-1 + v))",
+        "(-1 + v)/(d*(-1 + u + v))",
+        "(-1 + d + u - v)/d^2",
+        "(1 + d - u + v)/d^2",
+        "(-1 + d - u + v)/d^2",
+        "(1 + d + u - v)/d^2",
+        "(1 + d - u - v)/d^2",
+        "(-1 + d + u + v)/d^2",
+        "u/(d*(u - v))",
+        "u/(d*(1 + u - v))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 353,
+      "v3_status": "Success",
+      "v3_timing": 23.94,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 6,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "1/(d*(-1 + u))",
+        "(1 + d + u - v)/d^2",
+        "u/d^2",
+        "(u*v)/(d*(-1 + u)^2)",
+        "(-1 + 3*u - 3*u^2 + u^3 - u*v - u^2*v)/(d*(-1 + u)^3)"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 354,
+      "v3_status": "Success",
+      "v3_timing": 34.81,
+      "v3_deg5_method": "Gram7(MidCut)+Chart6D",
+      "v3_w0_count": 16,
+      "v3_w0_prefs": [
+        "d^(-1)",
+        "u/(d*(u - v))",
+        "1/(d*(-1 + v))",
+        "(u - v)/(d*(1 + u - v))",
+        "(-1 + v)/(d*(-1 - u + v))",
+        "(-1 + d - u + v)/d^2",
+        "(1 + d + u - v)/d^2",
+        "u/(d*(1 + u - v))",
+        "v/(d*(u - v))",
+        "(1 + d - u - v)/d^2",
+        "(-1 + d + u + v)/d^2",
+        "1/(d*(1 + u - v))",
+        "v/(d*(-1 + v))",
+        "(-1 + d + u - v)/d^2",
+        "(1 + d - u + v)/d^2",
+        "(-1 + v)/(d*(1 + u - v))"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "d^(-1)"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 355,
+      "v3_status": "Success",
+      "v3_timing": 36.25,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 15,
+      "v3_w0_prefs": [
+        "((1 + d + u - v)*v)/d^2",
+        "v/d",
+        "(v*(u + u^2 - 2*u*v + v^2))/(d*(u - v)^2)",
+        "(u*v)/d^2",
+        "(u*v)/(d*(u - v))",
+        "(v*(-u + d*u + u^2 - v - d*v - 2*u*v + v^2))/(d^2*(u - v))",
+        "((-1 + d + u - v)*v)/d^2",
+        "(1 + d - u + v)/d",
+        "(-1 + d + u - v)/d",
+        "v/(d*(u - v))",
+        "(u*v*(-u + u^2 - v - 2*u*v + v^2))/(d*(u - v)^3)",
+        "(u*v)/(d*(u - v)*(1 + u - v))",
+        "v^2/(d*(-1 + u - v)*(u - v))",
+        "(u*v)/(d*(-1 + u))",
+        "(u*v)/(d*(-1 + u - v))"
+      ],
+      "v3_wd_counts": {
+        "1": 7
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(v*(-u - d*u + u^2 - v + d*v - 2*u*v + v^2))/(u*(u - v))",
+          "(v*(-u + d*u + u^2 - v - d*v - 2*u*v + v^2))/(u*(u - v))",
+          "(-u + d*u + u^2 - v - d*v - 2*u*v + v^2)/(u - v)",
+          "(-u - d*u + u^2 - v + d*v - 2*u*v + v^2)/(u - v)",
+          "v/(u - v)",
+          "(1 + d - 2*u - d*u + u^2 + d*v - 2*u*v + v^2)/(u - v)",
+          "(1 - d - 2*u + d*u + u^2 - d*v - 2*u*v + v^2)/(u - v)"
+        ]
+      },
+      "v3_alg_count": 7,
+      "v3_alg_prefs": [
+        "(Sqrt[u*v]*(Sqrt[1 + d + u - v] + d*Sqrt[1 + d + u - v] - u*Sqrt[1 + d + u - v] + Sqrt[1 + d + u - v]*v + 2*Sqrt[v*(-1 + d - u + v)])^2)/((Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])*(-2*Sqrt[1 - d + u - v] + (1 - d + u - v)^(3/2) - 2*Sqrt[v*(-1 - d - u + v)])^2)",
+        "(Sqrt[u*v]*(Sqrt[1 + d + u - v] + d*Sqrt[1 + d + u - v] - u*Sqrt[1 + d + u - v] + Sqrt[1 + d + u - v]*v - 2*Sqrt[v*(-1 + d - u + v)])^2)/((Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])*(-2*Sqrt[1 - d + u - v] + (1 - d + u - v)^(3/2) + 2*Sqrt[v*(-1 - d - u + v)])^2)",
+        "(Sqrt[u]*Sqrt[v])/(d*(Sqrt[u] + Sqrt[v])^2)",
+        "(Sqrt[u*v]*(-Sqrt[1 - d + u - v] + d*Sqrt[1 - d + u - v] + u*Sqrt[1 - d + u - v] - Sqrt[1 - d + u - v]*v - 2*Sqrt[v*(-1 - d - u + v)])^2)/((Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])*(-2*Sqrt[1 + d + u - v] + (1 + d + u - v)^(3/2) - 2*Sqrt[v*(-1 + d - u + v)])^2)",
+        "(Sqrt[u*v]*(-Sqrt[1 - d + u - v] + d*Sqrt[1 - d + u - v] + u*Sqrt[1 - d + u - v] - Sqrt[1 - d + u - v]*v + 2*Sqrt[v*(-1 - d - u + v)])^2)/((Sqrt[1 - d + u - v] - Sqrt[1 + d + u - v])*(Sqrt[1 - d + u - v] + Sqrt[1 + d + u - v])*(-2*Sqrt[1 + d + u - v] + (1 + d + u - v)^(3/2) + 2*Sqrt[v*(-1 + d - u + v)])^2)",
+        "(u*v*(-u - v + 2*Sqrt[u*v]))/(d*(u - v)^2*Sqrt[u*v])",
+        "(u*v*(u + v + 2*Sqrt[u*v]))/(d*(u - v)^2*Sqrt[u*v])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "algebraic_sqrt_uv_star_family"
+    },
+    {
+      "index": 359,
+      "v3_status": "Success",
+      "v3_timing": 35.64,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 2,
+      "v3_w0_prefs": [
+        "v/(d*(-1 + u - v))",
+        "v/d^2"
+      ],
+      "v3_wd_counts": {
+        "1": 1
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "1"
+        ]
+      },
+      "v3_alg_count": 2,
+      "v3_alg_prefs": [
+        "v/(d*Sqrt[1 - 2*u + u^2 - 4*v])",
+        "v/(d*Sqrt[u^2 - 4*v - 2*u*v + v^2])"
+      ],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 1,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(v/u^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic_plus_alg(I33):I26"
+    },
+    {
+      "index": 360,
+      "v3_status": "Success",
+      "v3_timing": 38.64,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 9,
+      "v3_w0_prefs": [
+        "v/d^2",
+        "(v*(1 + u^2 - 2*v - 2*u*v + v^2))/d^4",
+        "(v*(1 - u - 2*v - u*v + v^2))/d^4",
+        "(v*(-u + u^2 - v - 2*u*v + v^2))/d^4",
+        "(v*(1 - 2*u + u^2 - 2*v + v^2))/d^4",
+        "(v*(1 - 2*u + u^2 - 2*u*v + v^2))/d^4",
+        "v/(d*(1 + u - v))",
+        "v/(d*(-1 + u + v))",
+        "v/(d*(-1 + u - v))"
+      ],
+      "v3_wd_counts": {
+        "1": 18
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "v/d^2",
+          "(u*v)/d^3",
+          "(v*(-1 + d - u + v))/d^4",
+          "(u*(1 + d + u - v)*v)/d^4",
+          "((1 + d + u - v)*v)/d^4",
+          "(v*(-1 + d - u + v))/d^3",
+          "(u*v)/d^4",
+          "(u*v^2)/d^3",
+          "(u*(1 + d + u - v)*v^2)/d^4",
+          "(u*(1 + d - u - v)*v^2)/d^4",
+          "(u*v^2)/d^4",
+          "(v*(1 + d - u + v))/d^4",
+          "v^2/(d^3*u)",
+          "(v^2*(-1 + d - u + v))/(d^4*u)",
+          "(v^2*(1 + d - u + v))/(d^4*u)",
+          "u/d^3",
+          "(u*(1 + d - u - v))/d^4",
+          "(u*(1 + d + u - v))/d^4"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 0,
+      "v3_ell_families": [],
+      "v3_ell_channels": [],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "rational_mixed_weight"
+    },
+    {
+      "index": 361,
+      "v3_status": "Success",
+      "v3_timing": 39.86,
+      "v3_deg5_method": "Gram7+Chart6D",
+      "v3_w0_count": 21,
+      "v3_w0_prefs": [
+        "(u*v)/d^4",
+        "(u*(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + d*v + 3*u*v - 2*d*u*v - 3*u^2*v + d*v^2 + 3*u*v^2 - v^3))/d^5",
+        "(u*(1 + d - 3*u - 2*d*u + 3*u^2 + d*u^2 - u^3 + d*v - 3*u*v - 2*d*u*v + 3*u^2*v + d*v^2 - 3*u*v^2 + v^3))/d^5",
+        "(-1 + d + 3*u - 2*d*u - 3*u^2 + d*u^2 + u^3 + 3*v - 2*d*v - 3*u*v + d*u*v - 3*v^2 + d*v^2 + v^3)/d^5",
+        "(1 + d - 3*u - 2*d*u + 3*u^2 + d*u^2 - u^3 - 3*v - 2*d*v + 3*u*v + d*u*v + 3*v^2 + d*v^2 - v^3)/d^5",
+        "(v*(-1 + d + d*u + d*u^2 - u^3 + 3*v - 2*d*v + 3*u*v - 2*d*u*v + 3*u^2*v - 3*v^2 + d*v^2 - 3*u*v^2 + v^3))/d^5",
+        "(v*(1 + d + d*u + d*u^2 + u^3 - 3*v - 2*d*v - 3*u*v - 2*d*u*v - 3*u^2*v + 3*v^2 + d*v^2 + 3*u*v^2 - v^3))/d^5",
+        "(u*(1 - 4*u + 6*u^2 - 4*u^3 + u^4 - 4*u*v + 8*u^2*v - 4*u^3*v + 4*v^2 - 4*u*v^2 + 6*u^2*v^2 - 4*u*v^3 + v^4))/d^6",
+        "d^(-1)",
+        "(u*v*(1 - 2*u + u^2 + v + u*v - 2*v^2))/d^6",
+        "(u*v*(-2 + u + u^2 + v - 2*u*v + v^2))/d^6",
+        "(1 - 4*u + 6*u^2 - 4*u^3 + u^4 - 4*v + 8*u*v - 4*u^2*v + 6*v^2 - 4*u*v^2 + 4*u^2*v^2 - 4*v^3 + v^4)/d^6",
+        "v/(d*(u - v))",
+        "1/(d*(-1 + u))",
+        "v/(d*(-1 + v))",
+        "(u*v)/(d*(1 + u - v)*(-1 + v))",
+        "u/(d*(-1 + v)*(-1 + u + v))",
+        "u/(d*(-1 + u - v)*(u - v))",
+        "(-1 - d + u + 2*v + d*v + u*v - v^2)/d^3",
+        "(u + d*u - u^2 + v - d*v + 2*u*v - v^2)/d^3",
+        "(v*(1 + 4*u^2 + u^4 - 4*v - 4*u*v - 4*u^2*v - 4*u^3*v + 6*v^2 + 8*u*v^2 + 6*u^2*v^2 - 4*v^3 - 4*u*v^3 + v^4))/d^6"
+      ],
+      "v3_wd_counts": {
+        "1": 7,
+        "2": 27
+      },
+      "v3_wd_prefs": {
+        "1": [
+          "(u*v)/d^4",
+          "(u*(-1 + u - v)*v)/d^5",
+          "(u*v*(-1 + u + v))/d^5",
+          "(u*(1 + u - v)*v)/d^5",
+          "(u*(1 - 2*u + u^2 + v + u*v - 2*v^2))/d^5",
+          "(u*v*(-2 + u + u^2 + v - 2*u*v + v^2))/d^5",
+          "(v*(1 + u - 2*u^2 - 2*v + u*v + v^2))/d^5"
+        ],
+        "2": [
+          "(u*v)/d^4",
+          "u/d^4",
+          "(u*(1 + d - u + v))/d^5",
+          "(u*(-1 + d + u - v)*v^2)/d^5",
+          "(u*v^2*(1 + d - u + v))/d^5",
+          "(u*(-1 + d + u - v)*v)/d^5",
+          "u^2/d^4",
+          "(u^2*(1 + d - u - v))/d^5",
+          "(v^2*(-1 + d + u + v))/d^5",
+          "((1 + d - u - v)*v^2)/d^5",
+          "(u*v*(-1 + d + u + v))/d^5",
+          "(u^2*v)/d^4",
+          "(u^2*(1 + d + u - v)*v)/d^5",
+          "(v*(-1 + d - u + v))/d^5",
+          "((1 + d + u - v)*v)/d^5",
+          "(u*v*(-1 + d - u + v))/d^5",
+          "(u*(-1 - d + 2*u + d*u - u^2 - d*v + 2*u*v - v^2))/d^6",
+          "(u*v^2*(1 - d - 2*u + d*u + u^2 - d*v - 2*u*v + v^2))/d^6",
+          "(u*v^2)/d^6",
+          "(u^2*(1 + d + u - v))/d^5",
+          "(v^2*(1 + d - u + v))/d^5",
+          "(v^2*(-1 - d + 2*u + d*u - u^2 + v + u*v))/d^6",
+          "(u*v^2*(-1 + d - u + v))/d^6",
+          "(v*(u - d*u - u^2 + v + d*v + 2*u*v - v^2))/d^6",
+          "(u^2*(1 + d - u - v)*v)/d^5",
+          "(u^2*v*(-1 - d + u + 2*v + d*v + u*v - v^2))/d^6",
+          "(u^2*(-1 - d + u + 2*v + d*v + u*v - v^2))/d^6"
+        ]
+      },
+      "v3_alg_count": 0,
+      "v3_alg_prefs": [],
+      "v3_alg_curve_rads": [],
+      "v3_ell_count": 3,
+      "v3_ell_families": [
+        "I26"
+      ],
+      "v3_ell_channels": [
+        {
+          "family": "I26",
+          "channel": "I26(u/v^2)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(u*v)",
+          "type": "BipartiteBoxPair"
+        },
+        {
+          "family": "I26",
+          "channel": "I26(v/u^2)",
+          "type": "BipartiteBoxPair"
+        }
+      ],
+      "v3_hyper_count": 0,
+      "v3_unresolved_multi": false,
+      "solved": false,
+      "v3_classification": "elliptic:I26"
+    }
+  ]
+}

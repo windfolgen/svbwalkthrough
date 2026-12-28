@@ -1,0 +1,194 @@
+{
+  "index": 285,
+  "status": "SOLVED",
+  "kind": "elliptic_subtraction_numerator_split",
+  "decomposition": "I285(u, v) = D285(u, v) + 2*I143(v, u) + v*I26(u, v) + (1/v^2)*I26(u/v, 1/v)",
+  "elliptic_primitive": "I26",
+  "remainder_name": "D285",
+  "space": "2g",
+  "mixed_weight": false,
+  "weights": [
+    8
+  ],
+  "symmetries": {
+    "S": "v"
+  },
+  "sectors": [
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "(-u + v + 1)/d**2"
+    ],
+    [
+      8,
+      "(u - v + 1)/d**2"
+    ],
+    [
+      8,
+      "(u + v - 1)/d**2"
+    ],
+    [
+      8,
+      "v/(d*v - d)"
+    ],
+    [
+      8,
+      "u/(d*u - d)"
+    ],
+    [
+      8,
+      "-u/(d*u - d*v)"
+    ],
+    [
+      8,
+      "1/(d*u - d*v + d)"
+    ],
+    [
+      8,
+      "-v/(d*u + d*v - d)"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "(-u + v + 1)/d**2",
+    "(u - v + 1)/d**2",
+    "(u + v - 1)/d**2",
+    "v/(d*v - d)",
+    "u/(d*u - d)",
+    "-u/(d*u - d*v)",
+    "1/(d*u - d*v + d)",
+    "-v/(d*u + d*v - d)"
+  ],
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "rem1": 292,
+    "mism": 0,
+    "max_den": 8192
+  },
+  "period_report": {
+    "zeta3": {
+      "1": 282,
+      "2": 24,
+      "joint_box2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      1206,
+      830,
+      834,
+      854,
+      732,
+      727,
+      623,
+      573,
+      934
+    ],
+    "zeta3": [
+      96,
+      67,
+      63,
+      67,
+      54,
+      67,
+      51,
+      38,
+      71
+    ],
+    "zeta5": [
+      2,
+      4,
+      4,
+      4,
+      2,
+      4,
+      2,
+      0,
+      0
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 1.957166642568467e-12,
+    "max_imag": 5.753683164848281e-22,
+    "s_sym_rel_diff": 1.256020975690394e-22,
+    "elapsed_s": 568.8
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "D285_real": -199.04341057198883,
+      "D285_imag": -1.6377214315417612e-10,
+      "trillo": 156.7374564702837,
+      "trillo_err": 0.7332564305003616,
+      "D285_maple_real": -199.0434105716489,
+      "D285_maple_imag": 3.8088074198712664e-22,
+      "D285_maple_rel_diff": 1.7077864763841098e-12,
+      "I143_vu_maple_real": 91.18986035716178,
+      "I143_vu_maple_imag": 5.2952663908552765e-24,
+      "elliptic_i26_deg16": 175.61889849720467,
+      "elliptic_i26_deg24": 175.6188984972047,
+      "elliptic_conv_rel": 1.618374199679677e-16,
+      "I285_total": 158.95520863987934,
+      "z_score": 3.0245246783342896
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "D285_real": -147.81806209050384,
+      "D285_imag": -4.4634752802935266e-11,
+      "trillo": 164.91313541373788,
+      "trillo_err": 0.8209069766569486,
+      "D285_maple_real": -147.81806209021454,
+      "D285_maple_imag": -5.753683164848281e-22,
+      "D285_maple_rel_diff": 1.957166642568467e-12,
+      "I143_vu_maple_real": 97.63875026728617,
+      "I143_vu_maple_imag": 1.8809113269040254e-23,
+      "elliptic_i26_deg16": 120.31910389245913,
+      "elliptic_i26_deg24": 120.31910389245913,
+      "elliptic_conv_rel": 0.0,
+      "I285_total": 167.77854233681694,
+      "z_score": 3.490537910578019
+    }
+  ],
+  "maple_max_rel_diff": 1.957166642568467e-12,
+  "maple_max_imag": 5.753683164848281e-22,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/R285_svmpl.mpl"
+}

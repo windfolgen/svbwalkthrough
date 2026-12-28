@@ -1,0 +1,624 @@
+{
+  "index": 324,
+  "remainder_name": "R324",
+  "exact_word_audit": {
+    "passed": true,
+    "weight_grades": [
+      {
+        "weight": 8,
+        "grade": "bare",
+        "words": 40948,
+        "nontrivial_wedge_groups": 48552
+      },
+      {
+        "weight": 8,
+        "grade": "zeta3",
+        "words": 2063,
+        "nontrivial_wedge_groups": 852
+      },
+      {
+        "weight": 8,
+        "grade": "zeta5",
+        "words": 64,
+        "nontrivial_wedge_groups": 16
+      }
+    ],
+    "words": 43075,
+    "wedge_rank": 17,
+    "method": "Native words in each period grade. All adjacent dlog wedges vanish. Reflection was checked with exact rational prefactors modulo the Gram relation."
+  },
+  "suffix_checks": 100113,
+  "principal_parts": [
+    {
+      "divisor": "v-1",
+      "field": "Q(t)",
+      "passed": true,
+      "checks": [
+        [
+          "bare",
+          -3,
+          0,
+          0,
+          0
+        ],
+        [
+          "bare",
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          "bare",
+          -1,
+          1,
+          0,
+          0
+        ],
+        [
+          "zeta3",
+          -3,
+          0,
+          0,
+          0
+        ],
+        [
+          "zeta3",
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          "zeta3",
+          -1,
+          1,
+          0,
+          0
+        ],
+        [
+          "zeta3_squared",
+          -3,
+          0,
+          0,
+          0
+        ],
+        [
+          "zeta3_squared",
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          "zeta3_squared",
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          "zeta5",
+          -3,
+          0,
+          0,
+          0
+        ],
+        [
+          "zeta5",
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          "zeta5",
+          -1,
+          1,
+          0,
+          0
+        ],
+        [
+          "zeta7",
+          -3,
+          0,
+          0,
+          0
+        ],
+        [
+          "zeta7",
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          "zeta7",
+          -1,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "divisor": "d",
+      "field": "Q(t)",
+      "passed": true,
+      "checks": [
+        [
+          "bare",
+          -1,
+          2,
+          0,
+          0
+        ],
+        [
+          "zeta3",
+          -1,
+          2,
+          0,
+          0
+        ],
+        [
+          "zeta3_squared",
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          "zeta5",
+          -1,
+          2,
+          0,
+          0
+        ],
+        [
+          "zeta7",
+          -1,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "exact_q": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "target_r_ords": [
+      3,
+      3,
+      5
+    ],
+    "checks": {
+      "1234_c2_bare": 45,
+      "1234_c2_zeta3": 45,
+      "1234_c2_zeta5": 45,
+      "1234_c2_zeta3_squared": 45,
+      "1234_c2_zeta7": 45,
+      "1234_c3_bare": 45,
+      "1234_c3_zeta3": 45,
+      "1234_c3_zeta5": 45,
+      "1234_c3_zeta3_squared": 45,
+      "1234_c3_zeta7": 45,
+      "1234_c5_bare": 45,
+      "1234_c5_zeta3": 45,
+      "1234_c5_zeta5": 45,
+      "1234_c5_zeta3_squared": 45,
+      "1234_c5_zeta7": 45,
+      "1432_c2_bare": 36,
+      "1432_c2_zeta3": 36,
+      "1432_c2_zeta5": 36,
+      "1432_c2_zeta3_squared": 36,
+      "1432_c2_zeta7": 36,
+      "1432_c3_bare": 36,
+      "1432_c3_zeta3": 36,
+      "1432_c3_zeta5": 36,
+      "1432_c3_zeta3_squared": 36,
+      "1432_c3_zeta7": 36,
+      "1432_c5_bare": 36,
+      "1432_c5_zeta3": 36,
+      "1432_c5_zeta5": 36,
+      "1432_c5_zeta3_squared": 36,
+      "1432_c5_zeta7": 36,
+      "1324_c2_bare": 36,
+      "1324_c2_zeta3": 36,
+      "1324_c2_zeta5": 36,
+      "1324_c2_zeta3_squared": 36,
+      "1324_c2_zeta7": 36,
+      "1324_c3_bare": 36,
+      "1324_c3_zeta3": 36,
+      "1324_c3_zeta5": 36,
+      "1324_c3_zeta3_squared": 36,
+      "1324_c3_zeta7": 36,
+      "1324_c5_bare": 36,
+      "1324_c5_zeta3": 36,
+      "1324_c5_zeta5": 36,
+      "1324_c5_zeta3_squared": 36,
+      "1324_c5_zeta7": 36
+    },
+    "method": "Rational power-log series on full transported words (all 8 letters)"
+  },
+  "kind": "numerator_split",
+  "decomposition": "I324(u,v) = I253(u,v) + I63(u,v) + R324(u,v)",
+  "dependencies": [
+    "I253",
+    "I63"
+  ],
+  "ansatz": "The paired 16 and 25 numerator split leaves two weight-eight sectors with factors 1/d and 1/(d*(v-1)). The coefficients were fixed on this support and checked on independent parent data.",
+  "boundary_source": "Three degree-two graph combinations. The two parents were also evaluated separately in the crossed channel.",
+  "evaluation_notes": "R324SV gives the remainder after subtracting I253 and I63. Use their banked decompositions and continuous limits at apparent poles.",
+  "space": "2g",
+  "mixed_weight": false,
+  "weights": [
+    8
+  ],
+  "symmetries": {
+    "S": "v"
+  },
+  "sectors": [
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "1/(d*v - d)"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "1/(d*v - d)"
+  ],
+  "status": "SOLVED",
+  "qualification": "Unique in the indicated bootstrap space with the recorded constraints. The function space and subtraction are ansatz assumptions.",
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "third_prime": 1000037,
+    "mism": 0,
+    "n_nz": 355,
+    "max_den": 2048,
+    "max_abs_num": 543
+  },
+  "period_report": {
+    "smw_raw": {
+      "zeta3": {
+        "full_weight_two": 0
+      },
+      "zeta3_squared": {
+        "full_weight_two": 0
+      },
+      "zeta5": {
+        "1": 0
+      },
+      "zeta7": {
+        "1": 0
+      }
+    },
+    "grades": {
+      "bare": {
+        "active": 2,
+        "total_words": 40948,
+        "max_den": 2048,
+        "non_pow2": 0
+      },
+      "zeta3": {
+        "active": 2,
+        "total_words": 2063,
+        "max_den": 128,
+        "non_pow2": 0
+      },
+      "zeta3_squared": {
+        "active": 0,
+        "total_words": 0,
+        "max_den": 1,
+        "non_pow2": 0
+      },
+      "zeta5": {
+        "active": 2,
+        "total_words": 64,
+        "max_den": 4,
+        "non_pow2": 0
+      },
+      "zeta7": {
+        "active": 0,
+        "total_words": 0,
+        "max_den": 1,
+        "non_pow2": 0
+      }
+    }
+  },
+  "word_counts": {
+    "bare": [
+      907,
+      431
+    ],
+    "zeta3": [
+      74,
+      36
+    ],
+    "zeta3_squared": [
+      0,
+      0
+    ],
+    "zeta5": [
+      2,
+      2
+    ],
+    "zeta7": [
+      0,
+      0
+    ]
+  },
+  "p2_5grade_verify": {
+    "prime": 1000037,
+    "n_ray": 8,
+    "slopes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "grades": {
+      "bare": {
+        "poly_lc_all3": true,
+        "ope_checks": 450,
+        "ope_bad": 0,
+        "passed": true
+      },
+      "zeta3": {
+        "pole_bad": 0,
+        "ope_checks": 540,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta5": {
+        "pole_bad": 0,
+        "ope_checks": 360,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta3_squared": {
+        "pole_bad": 0,
+        "ope_checks": 270,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta7": {
+        "pole_bad": 0,
+        "ope_checks": 180,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      }
+    }
+  },
+  "third_prime_5grade_verify": true,
+  "maple_3frame_exact": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "target_r_ords": [
+      3,
+      3,
+      5
+    ],
+    "series_orders": {
+      "1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "1/(d*v - d)": {
+        "r_orders": [
+          -2,
+          -1,
+          3
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "inverse_comparison_power_of_x": 0,
+    "inverse_comparison_r_order": 5,
+    "diffs": {
+      "2": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "5"
+      },
+      "3": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "5"
+      },
+      "5": {
+        "1234_terms": "0",
+        "1234_ord": "3",
+        "1432_terms": "0",
+        "1432_ord": "3",
+        "1324_terms": "0",
+        "1324_ord": "5"
+      }
+    },
+    "elapsed_s": 180.2
+  },
+  "holdout": {
+    "prime": 1000003,
+    "passed": true,
+    "checks": [
+      [
+        "1234",
+        17,
+        62,
+        338
+      ],
+      [
+        "1432",
+        17,
+        62,
+        448
+      ]
+    ],
+    "per_chart": {
+      "1234": {
+        "blocks": 130,
+        "extra": 208,
+        "max_degree": 62,
+        "max_degree_by_k": {
+          "0": 62,
+          "1": 52,
+          "2": 42,
+          "3": 36
+        }
+      },
+      "1432": {
+        "blocks": 288,
+        "extra": 160,
+        "max_degree": 62,
+        "max_degree_by_k": {
+          "0": 62,
+          "1": 52,
+          "2": 42,
+          "3": 36
+        }
+      }
+    },
+    "additional": 786,
+    "new_direct_graphs": {
+      "prime": 1000037,
+      "checks": [
+        [
+          "1234",
+          23,
+          3,
+          12
+        ],
+        [
+          "1234",
+          23,
+          4,
+          12
+        ],
+        [
+          "1234",
+          24,
+          3,
+          13
+        ],
+        [
+          "1234",
+          24,
+          4,
+          13
+        ],
+        [
+          "1432",
+          23,
+          3,
+          12
+        ],
+        [
+          "1432",
+          23,
+          4,
+          12
+        ],
+        [
+          "1432",
+          24,
+          3,
+          13
+        ],
+        [
+          "1432",
+          24,
+          4,
+          13
+        ]
+      ],
+      "passed": true,
+      "per_graph": 100
+    },
+    "paired_quadratic": {
+      "31": 16,
+      "33": 17,
+      "35": 18,
+      "38": 20
+    }
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": -51.819225619195024,
+      "imag": -4.6183894189716667e-11,
+      "maple_real": -51.81922561913116,
+      "maple_imag": -8.83045127378009e-19,
+      "maple_rel_diff": 1.2324302481768462e-12,
+      "I253_total": 130.20834943462648,
+      "I63_total": 105.1481742028754,
+      "I324_total": 183.53729801837073,
+      "trillo": 183.33035627513397,
+      "trillo_err": 0.5503653854579005,
+      "z_score": 0.37600791892933894
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": -43.77535204229514,
+      "imag": 1.9052349778172047e-12,
+      "maple_real": -43.77535204226583,
+      "maple_imag": -2.1417437137898886e-19,
+      "maple_rel_diff": 6.695523047262978e-13,
+      "I253_total": 112.1368638026391,
+      "I63_total": 65.78698467042295,
+      "I324_total": 134.1484964307962,
+      "trillo": 135.96114291821323,
+      "trillo_err": 1.7318091352583909,
+      "z_score": -1.0466779799880053
+    }
+  ],
+  "maple_max_rel_diff": 1.2324302481768462e-12,
+  "maple_max_imag": 8.83045127378009e-19,
+  "verified_4way": true,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/R324_svmpl.mpl",
+  "audit_directory": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/standalone27"
+}

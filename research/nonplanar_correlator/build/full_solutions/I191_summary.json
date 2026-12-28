@@ -1,0 +1,1518 @@
+{
+  "index": 191,
+  "kind": "algebraic_subtraction_split",
+  "remainder_name": "F191",
+  "decomposition": "I191(u,v) = F191(u,v) - H34(u,v)/8",
+  "H34": "(1-u+v)/v*I34(u,v) + (1+u-v)/u*I34(v,u) + (u+v-1)/(u*v)*I34(1/u,v/u)",
+  "algebraic_term": "-H34(u,v)/8",
+  "algebraic_primitive": "I34",
+  "algebraic_primitive_file": "I34_onefold.mpl",
+  "boundary_source": "Local reassembly of the native graph through relative degree four with repeat191.wls. The earlier native file lacks 21*u^2*zeta(3)^2/25. The N2 truncation is unchanged. Three frames are related by symmetry.",
+  "boundary_reassembly": {
+    "old": "c814649f98e748ffa94efaaf8dfd7fcce2fc909294236a4f228ed7b312145cf7",
+    "local": "b67af4bb5b8533daad3fbfcd19b37a2bb58fae9338105dd8fe9c9b866747266f",
+    "reassembly": "1464c6e9020c0a45dabd829ed657f884fe70d27f8653c023e2ccd02981f62e3c",
+    "difference": "21*Z3**2*u**2/25",
+    "applies_to": "I191 native graph at N4 only",
+    "local_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/standalone27/boundary191/I191_N4/boundary.m",
+    "same_reduction_rule_multiset": true,
+    "negative_power_projection": "At Y=0 the only negative-power soft master is G[1,{0,0,1,1,1,1,1,1,1,1,1,0,0,0}]. Its projection alone gives (4*u + 21*u^2/25)*zeta(3)^2. Keep the u^3 coefficient before multiplying by 36*zeta(3)^2/u.",
+    "projection_script_sha256": "c35265d4391454e29a405bf8a7e428dfc9ed4766683252b59152fc2a2dcdce49"
+  },
+  "ansatz": "Symmetric 2g trial 02. The zeta-seven projection and angular measurements fix the bare solution without a derivative restriction. Two additional primes refit all coefficients in the selected support. A period-only weight-five sector over d completes the strict mixed lift.",
+  "evaluation_notes": "F191SV is the subtracted function. H34 values obtained using the I148 decomposition and the same I34 quadrature. Take continuous limits at removable poles.",
+  "principal_parts": {
+    "diagonal": [
+      [
+        "bare",
+        0,
+        0
+      ],
+      [
+        "zeta3",
+        0,
+        0
+      ],
+      [
+        "zeta3_squared",
+        0,
+        0
+      ],
+      [
+        "zeta5",
+        0,
+        0
+      ],
+      [
+        "zeta7",
+        0,
+        0
+      ]
+    ],
+    "Laurent": [
+      [
+        "bare",
+        -3,
+        0,
+        0
+      ],
+      [
+        "bare",
+        -2,
+        60,
+        0
+      ],
+      [
+        "bare",
+        -1,
+        118,
+        0
+      ],
+      [
+        "zeta3",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta3",
+        -2,
+        14,
+        0
+      ],
+      [
+        "zeta3",
+        -1,
+        25,
+        0
+      ],
+      [
+        "zeta3_squared",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta3_squared",
+        -2,
+        0,
+        0
+      ],
+      [
+        "zeta3_squared",
+        -1,
+        0,
+        0
+      ],
+      [
+        "zeta5",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta5",
+        -2,
+        2,
+        0
+      ],
+      [
+        "zeta5",
+        -1,
+        4,
+        0
+      ],
+      [
+        "zeta7",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta7",
+        -2,
+        0,
+        0
+      ],
+      [
+        "zeta7",
+        -1,
+        0,
+        0
+      ]
+    ],
+    "Laurent_u-1": [
+      [
+        "bare",
+        -3,
+        0,
+        0
+      ],
+      [
+        "bare",
+        -2,
+        60,
+        0
+      ],
+      [
+        "bare",
+        -1,
+        148,
+        0
+      ],
+      [
+        "zeta3",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta3",
+        -2,
+        14,
+        0
+      ],
+      [
+        "zeta3",
+        -1,
+        25,
+        0
+      ],
+      [
+        "zeta3_squared",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta3_squared",
+        -2,
+        0,
+        0
+      ],
+      [
+        "zeta3_squared",
+        -1,
+        0,
+        0
+      ],
+      [
+        "zeta5",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta5",
+        -2,
+        2,
+        0
+      ],
+      [
+        "zeta5",
+        -1,
+        4,
+        0
+      ],
+      [
+        "zeta7",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta7",
+        -2,
+        0,
+        0
+      ],
+      [
+        "zeta7",
+        -1,
+        0,
+        0
+      ]
+    ],
+    "Laurent_u-v": [
+      [
+        "bare",
+        -3,
+        0,
+        0
+      ],
+      [
+        "bare",
+        -2,
+        60,
+        0
+      ],
+      [
+        "bare",
+        -1,
+        118,
+        0
+      ],
+      [
+        "zeta3",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta3",
+        -2,
+        14,
+        0
+      ],
+      [
+        "zeta3",
+        -1,
+        25,
+        0
+      ],
+      [
+        "zeta3_squared",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta3_squared",
+        -2,
+        0,
+        0
+      ],
+      [
+        "zeta3_squared",
+        -1,
+        0,
+        0
+      ],
+      [
+        "zeta5",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta5",
+        -2,
+        2,
+        0
+      ],
+      [
+        "zeta5",
+        -1,
+        4,
+        0
+      ],
+      [
+        "zeta7",
+        -3,
+        0,
+        0
+      ],
+      [
+        "zeta7",
+        -2,
+        0,
+        0
+      ],
+      [
+        "zeta7",
+        -1,
+        0,
+        0
+      ]
+    ]
+  },
+  "suffix_checks": 197391,
+  "direct_integrations": [
+    {
+      "index": 191,
+      "u": 0.3,
+      "v": 0.4,
+      "samples": 180000,
+      "seed": 9111910,
+      "mean": 125.99687186334806,
+      "error": 0.26078080260685854
+    },
+    {
+      "index": 191,
+      "u": 0.6,
+      "v": 0.3,
+      "samples": 180000,
+      "seed": 9111911,
+      "mean": 110.46348754034486,
+      "error": 0.3520704215477434
+    }
+  ],
+  "previous_integrations": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "gamma_multiplier": 24,
+      "value": 126.82041648247238,
+      "error": 0.316621758479269,
+      "samples": 250000
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "gamma_multiplier": 24,
+      "value": 111.05623237653613,
+      "error": 0.48263246775614294,
+      "samples": 250000
+    }
+  ],
+  "exact_q": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "target_r_ords": [
+      5,
+      5,
+      7
+    ],
+    "checks": {
+      "1234_c2_bare": 63,
+      "1234_c2_zeta3": 63,
+      "1234_c2_zeta5": 63,
+      "1234_c2_zeta3_squared": 63,
+      "1234_c2_zeta7": 63,
+      "1234_c3_bare": 63,
+      "1234_c3_zeta3": 63,
+      "1234_c3_zeta5": 63,
+      "1234_c3_zeta3_squared": 63,
+      "1234_c3_zeta7": 63,
+      "1234_c5_bare": 63,
+      "1234_c5_zeta3": 63,
+      "1234_c5_zeta5": 63,
+      "1234_c5_zeta3_squared": 63,
+      "1234_c5_zeta7": 63,
+      "1432_c2_bare": 63,
+      "1432_c2_zeta3": 63,
+      "1432_c2_zeta5": 63,
+      "1432_c2_zeta3_squared": 63,
+      "1432_c2_zeta7": 63,
+      "1432_c3_bare": 63,
+      "1432_c3_zeta3": 63,
+      "1432_c3_zeta5": 63,
+      "1432_c3_zeta3_squared": 63,
+      "1432_c3_zeta7": 63,
+      "1432_c5_bare": 63,
+      "1432_c5_zeta3": 63,
+      "1432_c5_zeta5": 63,
+      "1432_c5_zeta3_squared": 63,
+      "1432_c5_zeta7": 63,
+      "1324_c2_bare": 63,
+      "1324_c2_zeta3": 63,
+      "1324_c2_zeta5": 63,
+      "1324_c2_zeta3_squared": 63,
+      "1324_c2_zeta7": 63,
+      "1324_c3_bare": 63,
+      "1324_c3_zeta3": 63,
+      "1324_c3_zeta5": 63,
+      "1324_c3_zeta3_squared": 63,
+      "1324_c3_zeta7": 63,
+      "1324_c5_bare": 63,
+      "1324_c5_zeta3": 63,
+      "1324_c5_zeta5": 63,
+      "1324_c5_zeta3_squared": 63,
+      "1324_c5_zeta7": 63
+    },
+    "method": "Rational power-log series on full transported words (all 8 letters)"
+  },
+  "refits": [
+    {
+      "prime": 1000033,
+      "coordinates": 1951,
+      "passed": true,
+      "free": 0,
+      "angular": [
+        24,
+        18,
+        8
+      ]
+    },
+    {
+      "prime": 1000037,
+      "coordinates": 1951,
+      "passed": true,
+      "free": 0,
+      "angular": [
+        24,
+        18,
+        8
+      ]
+    }
+  ],
+  "bare_check": {
+    "rows": 1151,
+    "degrees": [
+      66,
+      42,
+      20
+    ],
+    "free": 0,
+    "passed": true
+  },
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7,
+    6,
+    5
+  ],
+  "symmetries": {
+    "S": "v",
+    "C": "u",
+    "W": "1"
+  },
+  "sectors": [
+    [
+      6,
+      "d**(-2)"
+    ],
+    [
+      6,
+      "v/d**2"
+    ],
+    [
+      6,
+      "u/d**2"
+    ],
+    [
+      6,
+      "v/(u**2 - 2*u*v + v**2)"
+    ],
+    [
+      6,
+      "1/(u**2 - 2*u + 1)"
+    ],
+    [
+      6,
+      "v/(v**2 - 2*v + 1)"
+    ],
+    [
+      6,
+      "u/(u**2 - 2*u + 1)"
+    ],
+    [
+      6,
+      "1/(v**2 - 2*v + 1)"
+    ],
+    [
+      6,
+      "u/(u**2 - 2*u*v + v**2)"
+    ],
+    [
+      6,
+      "u/(d*u - d*v)"
+    ],
+    [
+      6,
+      "-u/(d*u - d)"
+    ],
+    [
+      6,
+      "1/(d*v - d)"
+    ],
+    [
+      6,
+      "-1/(d*u - d)"
+    ],
+    [
+      6,
+      "v/(d*u**2 - 2*d*u*v + d*v**2)"
+    ],
+    [
+      6,
+      "-v/(d*u**2 - 2*d*u + d)"
+    ],
+    [
+      6,
+      "-u*v/(d*v**2 - 2*d*v + d)"
+    ],
+    [
+      6,
+      "u*v/(d*u**2 - 2*d*u + d)"
+    ],
+    [
+      6,
+      "u/(d*v**2 - 2*d*v + d)"
+    ],
+    [
+      6,
+      "-u/(d*u**2 - 2*d*u*v + d*v**2)"
+    ],
+    [
+      7,
+      "d**(-2)"
+    ],
+    [
+      7,
+      "v/d**2"
+    ],
+    [
+      7,
+      "u/d**2"
+    ],
+    [
+      7,
+      "1"
+    ],
+    [
+      7,
+      "1/v"
+    ],
+    [
+      7,
+      "1/u"
+    ],
+    [
+      7,
+      "v/(u**2 - 2*u*v + v**2)"
+    ],
+    [
+      7,
+      "1/(u**2 - 2*u + 1)"
+    ],
+    [
+      7,
+      "v/(v**2 - 2*v + 1)"
+    ],
+    [
+      7,
+      "u/(u**2 - 2*u + 1)"
+    ],
+    [
+      7,
+      "1/(v**2 - 2*v + 1)"
+    ],
+    [
+      7,
+      "u/(u**2 - 2*u*v + v**2)"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      7,
+      "v/(d*u**2 - 2*d*u*v + d*v**2)"
+    ],
+    [
+      7,
+      "-v/(d*u**2 - 2*d*u + d)"
+    ],
+    [
+      7,
+      "-u*v/(d*v**2 - 2*d*v + d)"
+    ],
+    [
+      7,
+      "u*v/(d*u**2 - 2*d*u + d)"
+    ],
+    [
+      7,
+      "u/(d*v**2 - 2*d*v + d)"
+    ],
+    [
+      7,
+      "-u/(d*u**2 - 2*d*u*v + d*v**2)"
+    ],
+    [
+      7,
+      "(u - v + 1)/(d*u)"
+    ],
+    [
+      7,
+      "(-u + v - 1)/d"
+    ],
+    [
+      7,
+      "(u + v - 1)/(d*v)"
+    ],
+    [
+      8,
+      "u*v/(d*u**3 - 3*d*u**2*v + 3*d*u*v**2 - d*v**3)"
+    ],
+    [
+      8,
+      "-u*v/(d*u**3 - 3*d*u**2 + 3*d*u - d)"
+    ],
+    [
+      8,
+      "u*v/(d*v**3 - 3*d*v**2 + 3*d*v - d)"
+    ],
+    [
+      5,
+      "1/d"
+    ]
+  ],
+  "prefactors": [
+    "d**(-2)",
+    "v/d**2",
+    "u/d**2",
+    "v/(u**2 - 2*u*v + v**2)",
+    "1/(u**2 - 2*u + 1)",
+    "v/(v**2 - 2*v + 1)",
+    "u/(u**2 - 2*u + 1)",
+    "1/(v**2 - 2*v + 1)",
+    "u/(u**2 - 2*u*v + v**2)",
+    "u/(d*u - d*v)",
+    "-u/(d*u - d)",
+    "1/(d*v - d)",
+    "-1/(d*u - d)",
+    "v/(d*u**2 - 2*d*u*v + d*v**2)",
+    "-v/(d*u**2 - 2*d*u + d)",
+    "-u*v/(d*v**2 - 2*d*v + d)",
+    "u*v/(d*u**2 - 2*d*u + d)",
+    "u/(d*v**2 - 2*d*v + d)",
+    "-u/(d*u**2 - 2*d*u*v + d*v**2)",
+    "1",
+    "1/v",
+    "1/u",
+    "1/d",
+    "(u - v + 1)/(d*u)",
+    "(-u + v - 1)/d",
+    "(u + v - 1)/(d*v)",
+    "u*v/(d*u**3 - 3*d*u**2*v + 3*d*u*v**2 - d*v**3)",
+    "-u*v/(d*u**3 - 3*d*u**2 + 3*d*u - d)",
+    "u*v/(d*v**3 - 3*d*v**2 + 3*d*v - d)"
+  ],
+  "status": "SOLVED",
+  "qualification": "Unique in the indicated bootstrap space with the recorded constraints. The function space and subtraction are ansatz assumptions.",
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "third_prime": 1000037,
+    "mism": 0,
+    "n_nz": 1951,
+    "max_den": 4096,
+    "max_abs_num": 315
+  },
+  "period_report": {
+    "smw_raw": {
+      "zeta3": {
+        "mixed_full_tail": 0
+      },
+      "zeta3_squared": {
+        "mixed_full_tail": 0
+      },
+      "zeta5": {
+        "1": 0
+      },
+      "zeta7": {
+        "1": 0
+      }
+    },
+    "grades": {
+      "bare": {
+        "active": 44,
+        "total_words": 79560,
+        "max_den": 4096,
+        "non_pow2": 0
+      },
+      "zeta3": {
+        "active": 45,
+        "total_words": 4158,
+        "max_den": 128,
+        "non_pow2": 0
+      },
+      "zeta3_squared": {
+        "active": 1,
+        "total_words": 2,
+        "max_den": 2,
+        "non_pow2": 0
+      },
+      "zeta5": {
+        "active": 15,
+        "total_words": 108,
+        "max_den": 8,
+        "non_pow2": 0
+      },
+      "zeta7": {
+        "active": 0,
+        "total_words": 0,
+        "max_den": 1,
+        "non_pow2": 0
+      }
+    }
+  },
+  "word_counts": {
+    "bare": [
+      20,
+      30,
+      30,
+      30,
+      21,
+      21,
+      21,
+      21,
+      30,
+      32,
+      38,
+      6,
+      32,
+      28,
+      30,
+      30,
+      30,
+      30,
+      28,
+      118,
+      159,
+      159,
+      200,
+      64,
+      64,
+      52,
+      27,
+      27,
+      27,
+      27,
+      52,
+      147,
+      52,
+      56,
+      56,
+      56,
+      56,
+      52,
+      126,
+      232,
+      126,
+      64,
+      72,
+      72,
+      0
+    ],
+    "zeta3": [
+      2,
+      2,
+      2,
+      5,
+      4,
+      4,
+      4,
+      4,
+      5,
+      4,
+      6,
+      2,
+      5,
+      5,
+      6,
+      2,
+      6,
+      2,
+      5,
+      11,
+      11,
+      12,
+      12,
+      5,
+      7,
+      10,
+      7,
+      6,
+      7,
+      6,
+      10,
+      13,
+      10,
+      9,
+      9,
+      9,
+      9,
+      10,
+      12,
+      18,
+      9,
+      12,
+      14,
+      14,
+      2
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta5": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "p2_5grade_verify": {
+    "prime": 1000037,
+    "n_ray": 8,
+    "slopes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "grades": {
+      "bare": {
+        "poly_lc_all3": true,
+        "ope_checks": 750,
+        "ope_bad": 0,
+        "passed": true
+      },
+      "zeta3": {
+        "pole_bad": 0,
+        "ope_checks": 900,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta5": {
+        "pole_bad": 0,
+        "ope_checks": 600,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta3_squared": {
+        "pole_bad": 0,
+        "ope_checks": 450,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta7": {
+        "pole_bad": 0,
+        "ope_checks": 300,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      }
+    }
+  },
+  "third_prime_5grade_verify": true,
+  "maple_3frame_exact": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "target_r_ords": [
+      5,
+      5,
+      7
+    ],
+    "series_orders": {
+      "d**(-2)": {
+        "r_orders": [
+          -2,
+          -2,
+          2
+        ],
+        "series_orders": [
+          6,
+          6,
+          5
+        ]
+      },
+      "v/d**2": {
+        "r_orders": [
+          -2,
+          0,
+          0
+        ],
+        "series_orders": [
+          6,
+          5,
+          6
+        ]
+      },
+      "u/d**2": {
+        "r_orders": [
+          0,
+          -2,
+          0
+        ],
+        "series_orders": [
+          5,
+          6,
+          6
+        ]
+      },
+      "v/(u**2 - 2*u*v + v**2)": {
+        "r_orders": [
+          0,
+          2,
+          0
+        ],
+        "series_orders": [
+          5,
+          5,
+          6
+        ]
+      },
+      "1/(u**2 - 2*u + 1)": {
+        "r_orders": [
+          0,
+          -2,
+          4
+        ],
+        "series_orders": [
+          5,
+          6,
+          5
+        ]
+      },
+      "v/(v**2 - 2*v + 1)": {
+        "r_orders": [
+          -2,
+          2,
+          2
+        ],
+        "series_orders": [
+          6,
+          5,
+          5
+        ]
+      },
+      "u/(u**2 - 2*u + 1)": {
+        "r_orders": [
+          2,
+          -2,
+          2
+        ],
+        "series_orders": [
+          5,
+          6,
+          5
+        ]
+      },
+      "1/(v**2 - 2*v + 1)": {
+        "r_orders": [
+          -2,
+          0,
+          4
+        ],
+        "series_orders": [
+          6,
+          5,
+          5
+        ]
+      },
+      "u/(u**2 - 2*u*v + v**2)": {
+        "r_orders": [
+          2,
+          0,
+          0
+        ],
+        "series_orders": [
+          5,
+          5,
+          6
+        ]
+      },
+      "u/(d*u - d*v)": {
+        "r_orders": [
+          1,
+          -1,
+          0
+        ],
+        "series_orders": [
+          5,
+          5,
+          6
+        ]
+      },
+      "-u/(d*u - d)": {
+        "r_orders": [
+          1,
+          -2,
+          1
+        ],
+        "series_orders": [
+          5,
+          6,
+          5
+        ]
+      },
+      "1/(d*v - d)": {
+        "r_orders": [
+          -2,
+          -1,
+          3
+        ],
+        "series_orders": [
+          6,
+          5,
+          5
+        ]
+      },
+      "-1/(d*u - d)": {
+        "r_orders": [
+          -1,
+          -2,
+          3
+        ],
+        "series_orders": [
+          5,
+          6,
+          5
+        ]
+      },
+      "v/(d*u**2 - 2*d*u*v + d*v**2)": {
+        "r_orders": [
+          -1,
+          1,
+          1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "-v/(d*u**2 - 2*d*u + d)": {
+        "r_orders": [
+          -1,
+          -1,
+          3
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "-u*v/(d*v**2 - 2*d*v + d)": {
+        "r_orders": [
+          -1,
+          1,
+          1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "u*v/(d*u**2 - 2*d*u + d)": {
+        "r_orders": [
+          1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "u/(d*v**2 - 2*d*v + d)": {
+        "r_orders": [
+          -1,
+          -1,
+          3
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "-u/(d*u**2 - 2*d*u*v + d*v**2)": {
+        "r_orders": [
+          1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "1": {
+        "r_orders": [
+          0,
+          0,
+          0
+        ],
+        "series_orders": [
+          5,
+          5,
+          6
+        ]
+      },
+      "1/v": {
+        "r_orders": [
+          0,
+          -2,
+          2
+        ],
+        "series_orders": [
+          5,
+          6,
+          5
+        ]
+      },
+      "1/u": {
+        "r_orders": [
+          -2,
+          0,
+          2
+        ],
+        "series_orders": [
+          6,
+          5,
+          5
+        ]
+      },
+      "1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          5,
+          5,
+          5
+        ]
+      },
+      "(u - v + 1)/(d*u)": {
+        "r_orders": [
+          -2,
+          -1,
+          2
+        ],
+        "series_orders": [
+          6,
+          5,
+          5
+        ]
+      },
+      "(-u + v - 1)/d": {
+        "r_orders": [
+          0,
+          -1,
+          0
+        ],
+        "series_orders": [
+          5,
+          5,
+          6
+        ]
+      },
+      "(u + v - 1)/(d*v)": {
+        "r_orders": [
+          0,
+          -2,
+          1
+        ],
+        "series_orders": [
+          5,
+          6,
+          5
+        ]
+      },
+      "u*v/(d*u**3 - 3*d*u**2*v + 3*d*u*v**2 - d*v**3)": {
+        "r_orders": [
+          1,
+          1,
+          0
+        ],
+        "series_orders": [
+          5,
+          5,
+          6
+        ]
+      },
+      "-u*v/(d*u**3 - 3*d*u**2 + 3*d*u - d)": {
+        "r_orders": [
+          1,
+          -2,
+          3
+        ],
+        "series_orders": [
+          5,
+          6,
+          5
+        ]
+      },
+      "u*v/(d*v**3 - 3*d*v**2 + 3*d*v - d)": {
+        "r_orders": [
+          -2,
+          1,
+          3
+        ],
+        "series_orders": [
+          6,
+          5,
+          5
+        ]
+      }
+    },
+    "inverse_comparison_power_of_x": 0,
+    "inverse_comparison_r_order": 7,
+    "diffs": {
+      "2": {
+        "1234_terms": "0",
+        "1234_ord": "5",
+        "1432_terms": "0",
+        "1432_ord": "5",
+        "1324_terms": "0",
+        "1324_ord": "7"
+      },
+      "3": {
+        "1234_terms": "0",
+        "1234_ord": "5",
+        "1432_terms": "0",
+        "1432_ord": "5",
+        "1324_terms": "0",
+        "1324_ord": "7"
+      },
+      "5": {
+        "1234_terms": "0",
+        "1234_ord": "5",
+        "1432_terms": "0",
+        "1432_ord": "5",
+        "1324_terms": "0",
+        "1324_ord": "7"
+      }
+    },
+    "elapsed_s": 564.3
+  },
+  "holdout": {
+    "checks": [
+      [
+        1000033,
+        294
+      ],
+      [
+        1000037,
+        294
+      ]
+    ],
+    "independent_graph_rows": [
+      {
+        "depths": [
+          24,
+          18,
+          8
+        ],
+        "passed": {
+          "1234": 294,
+          "1432": 294,
+          "1324": 294
+        }
+      },
+      {
+        "depths": [
+          24,
+          18,
+          8
+        ],
+        "passed": {
+          "1234": 294,
+          "1432": 294,
+          "1324": 294
+        }
+      }
+    ],
+    "description": "Distinct graph tests in each additional prime before refitting in the selected support. Crossed and inverse are symmetry controls."
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": 142.6397352300695,
+      "imag": -1.2465672668808258e-09,
+      "maple_real": 142.6397352314292,
+      "maple_imag": 4.26701808091004e-17,
+      "maple_rel_diff": 9.532368921916878e-12,
+      "I34_values": [
+        32.39438020131037,
+        28.343326572019883,
+        18.77337391506257
+      ],
+      "H34": 127.18109048200677,
+      "I191_total": 126.74209892117835,
+      "trillo": 125.99687186334806,
+      "trillo_err": 0.26078080260685854,
+      "z_score": 2.8576760650352107,
+      "previous_z_score": -0.24735369315800268
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": 126.21025112157903,
+      "imag": -7.905346563332355e-12,
+      "maple_real": 126.21025112162118,
+      "maple_imag": -1.1444536386321492e-19,
+      "maple_rel_diff": 3.339617401178635e-13,
+      "I34_values": [
+        25.28289699662228,
+        34.835801116225795,
+        20.114954668252082
+      ],
+      "H34": 123.2960205949123,
+      "I191_total": 110.79824854725715,
+      "trillo": 110.46348754034486,
+      "trillo_err": 0.3520704215477434,
+      "z_score": 0.9508353625409337,
+      "previous_z_score": -0.5345347578425547
+    }
+  ],
+  "maple_max_rel_diff": 9.532368921916878e-12,
+  "maple_max_imag": 4.26701808091004e-17,
+  "verified_4way": true,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/F191_svmpl.mpl",
+  "audit_directory": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/standalone27"
+}

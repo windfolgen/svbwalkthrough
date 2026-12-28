@@ -1,0 +1,179 @@
+{
+  "index": 90,
+  "status": "SOLVED",
+  "kind": "algebraic_subtraction",
+  "decomposition": "I90(u, v) = (u*(1+v)/(1-v)^2) * I34(u, v) + R90(u, v)",
+  "algebraic_primitive": "I34",
+  "algebraic_primitive_file": "I34_onefold.mpl",
+  "remainder_name": "R90",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7
+  ],
+  "symmetries": {},
+  "sectors": [
+    [
+      7,
+      "(u + v - 1)/(d*v - d)"
+    ],
+    [
+      7,
+      "1/(v - 1)"
+    ],
+    [
+      7,
+      "(u - v + 1)/(d*v - d)"
+    ],
+    [
+      8,
+      "u*v/(d*v**2 - 2*d*v + d)"
+    ]
+  ],
+  "prefactors": [
+    "(u + v - 1)/(d*v - d)",
+    "1/(v - 1)",
+    "(u - v + 1)/(d*v - d)",
+    "u*v/(d*v**2 - 2*d*v + d)"
+  ],
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "rem1": 2,
+    "mism": 0,
+    "max_den": 1024
+  },
+  "period_report": {
+    "zeta3": {
+      "mode": "exact_2g",
+      "rem_p0": 0,
+      "rem_p1": 0,
+      "max_den": 64,
+      "nz_words": [
+        136,
+        128,
+        99,
+        968
+      ]
+    },
+    "zeta5": {
+      "mode": "exact_2g",
+      "rem_p0": 0,
+      "rem_p1": 0,
+      "max_den": 1,
+      "nz_words": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "zeta3_squared": {
+      "mode": "exact_2g",
+      "rem_p0": 0,
+      "rem_p1": 0,
+      "max_den": 1,
+      "nz_words": [
+        2,
+        2,
+        2,
+        8
+      ]
+    },
+    "zeta7": {
+      "mode": "exact_2g",
+      "rem_p0": 0,
+      "rem_p1": 0,
+      "max_den": 1,
+      "nz_words": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "word_counts": {
+    "bare": [
+      125,
+      82,
+      85,
+      426
+    ],
+    "zeta3": [
+      11,
+      3,
+      8,
+      23
+    ],
+    "zeta5": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta3_squared": [
+      1,
+      1,
+      1,
+      3
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 1.1315965236349754e-12,
+    "max_imag": 5.861914971598275e-23,
+    "S_crossed_pt_075_25": {
+      "real": -10.449680605995997,
+      "imag": -5.092021134841548e-24
+    },
+    "elapsed_s": 447.0
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "R90_real": 9.459490278238732,
+      "R90_imag": -6.2911909310618446e-12,
+      "trillo": 47.1642583555091,
+      "trillo_err": 0.053605793703104476,
+      "R90_maple_real": 9.459490278249437,
+      "R90_maple_imag": 2.1259961826086223e-23,
+      "R90_maple_rel_diff": 1.1315965236349754e-12,
+      "alg_part_GL12": 37.793457919614795,
+      "alg_part_GL22": 37.79345126797122,
+      "alg_part_imag": -7.381172373699357e-14,
+      "alg_conv_rel": 1.7599989814519967e-07,
+      "I90_total": 47.252941546220654,
+      "z_score": 1.6543583181088217
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "R90_real": 17.067663083639914,
+      "R90_imag": -9.395937448212277e-13,
+      "trillo": 57.1046869918376,
+      "trillo_err": 0.11407309502898819,
+      "R90_maple_real": 17.067663083644568,
+      "R90_maple_imag": -5.861914971598275e-23,
+      "R90_maple_rel_diff": 2.726826101745879e-13,
+      "alg_part_GL12": 40.24625872117898,
+      "alg_part_GL22": 40.246252676576944,
+      "alg_part_imag": 3.651608643914765e-14,
+      "alg_conv_rel": 1.5019043107025437e-07,
+      "I90_total": 57.31391576022151,
+      "z_score": 1.83416403605723
+    }
+  ],
+  "maple_max_rel_diff": 1.1315965236349754e-12,
+  "maple_max_imag": 5.861914971598275e-23,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/R90_svmpl.mpl"
+}

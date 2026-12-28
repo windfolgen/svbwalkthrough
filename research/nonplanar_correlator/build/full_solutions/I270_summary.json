@@ -1,0 +1,119 @@
+{
+  "index": 270,
+  "space": "easy_all",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7,
+    6,
+    5
+  ],
+  "sectors": [
+    [
+      6,
+      "1/d"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "u/(d*(v - 1))"
+    ],
+    [
+      5,
+      "1/d"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "u/(d*(v - 1))"
+  ],
+  "period_report": {
+    "zeta3": {
+      "1": 99,
+      "2": 5,
+      "3": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      8,
+      22,
+      114,
+      320,
+      0
+    ],
+    "zeta3": [
+      4,
+      5,
+      13,
+      31,
+      2
+    ],
+    "zeta5": [
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": 156.55459423252188,
+      "imag": -3.3795239947611336e-12,
+      "trillo": 156.2653860363276,
+      "trillo_err": 0.12152860320724537,
+      "z_score": 2.3797541365720587,
+      "maple_real": 156.5545942325268,
+      "maple_imag": 9.082560001803457e-20,
+      "maple_rel_diff": 3.1407291210865755e-14
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": 154.5200479609084,
+      "imag": -4.329002950191027e-13,
+      "trillo": 154.38391135116598,
+      "trillo_err": 0.17916379347777547,
+      "z_score": 0.7598444255944143,
+      "maple_real": 154.52004796091,
+      "maple_imag": 2.490222389277276e-19,
+      "maple_rel_diff": 1.0300383342524372e-14
+    }
+  ],
+  "maple_max_rel_diff": 3.1407291210865755e-14,
+  "maple_max_imag": 2.490222389277276e-19,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/I270_svmpl.mpl"
+}

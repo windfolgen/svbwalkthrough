@@ -1,0 +1,179 @@
+{
+  "index": 283,
+  "space": "2g",
+  "status": "SOLVED",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7,
+    6,
+    5
+  ],
+  "sectors": [
+    [
+      6,
+      "1/d"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      8,
+      "u/(d*u - d*v)"
+    ],
+    [
+      8,
+      "v/(d*u - d*v)"
+    ],
+    [
+      8,
+      "(-u - v + 1)/d**2"
+    ],
+    [
+      8,
+      "u/(d*u - d)"
+    ],
+    [
+      8,
+      "(-u + v - 1)/d**2"
+    ],
+    [
+      8,
+      "v/(d*v - d)"
+    ],
+    [
+      8,
+      "(u - v - 1)/d**2"
+    ],
+    [
+      5,
+      "1/d"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "u/(d*u - d*v)",
+    "v/(d*u - d*v)",
+    "(-u - v + 1)/d**2",
+    "u/(d*u - d)",
+    "(-u + v - 1)/d**2",
+    "v/(d*v - d)",
+    "(u - v - 1)/d**2"
+  ],
+  "period_report": {
+    "zeta3": {
+      "1": 257,
+      "2": 31,
+      "joint_box2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      8,
+      22,
+      845,
+      761,
+      885,
+      514,
+      816,
+      385,
+      869,
+      0
+    ],
+    "zeta3": [
+      4,
+      5,
+      74,
+      65,
+      66,
+      45,
+      61,
+      33,
+      64,
+      2
+    ],
+    "zeta5": [
+      1,
+      0,
+      4,
+      2,
+      4,
+      4,
+      4,
+      2,
+      4,
+      0
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": 208.13859198716617,
+      "imag": -6.052488228792403e-11,
+      "trillo": 207.94688218393287,
+      "trillo_err": 0.5994295325900605,
+      "z_score": 0.3198204172639613,
+      "maple_real": 208.1385919871687,
+      "maple_imag": 1.888869167350549e-17,
+      "maple_rel_diff": 1.2153114495277729e-14
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": 166.48839065962596,
+      "imag": 1.1810123847018612e-10,
+      "trillo": 165.7553905880905,
+      "trillo_err": 0.29618243181152665,
+      "z_score": 2.474826298954477,
+      "maple_real": 166.4883906595323,
+      "maple_imag": 5.566070435599212e-18,
+      "maple_rel_diff": 5.624988757606162e-13
+    }
+  ],
+  "maple_max_rel_diff": 5.624988757606162e-13,
+  "maple_max_imag": 1.888869167350549e-17,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/I283_svmpl.mpl",
+  "scope": "Conditional on the tested ansatz and period slot restrictions. See bootstrap/frontier/README.md.",
+  "second_prime_support_from_first": true,
+  "conditions": [
+    "HPL lower symbols",
+    "Early zeta3 and zeta5 box=2",
+    "P1 uses P0 support",
+    "Shared W5 period, also derived from restricted period letters"
+  ]
+}

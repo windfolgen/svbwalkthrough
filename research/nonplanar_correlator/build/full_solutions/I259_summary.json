@@ -1,0 +1,315 @@
+{
+  "index": 259,
+  "status": "SOLVED",
+  "kind": "algebraic_subtraction_split",
+  "decomposition": "I259(u, v) = R259_pure(u, v) + u*I118(u, v) + I91(1/u, v/u) + (u/v^2)*I33(u/v, 1/v) + (1/v^2)*I33(1/v, u/v)",
+  "algebraic_primitive": "I33",
+  "algebraic_primitive_file": "I33_onefold.mpl",
+  "remainder_name": "R259",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7,
+    6
+  ],
+  "symmetries": {},
+  "sectors": [
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "d**(-2)"
+    ],
+    [
+      8,
+      "u/d**2"
+    ],
+    [
+      8,
+      "v/d**2"
+    ],
+    [
+      8,
+      "1/(d*u - d)"
+    ],
+    [
+      8,
+      "1/(d*v - d)"
+    ],
+    [
+      8,
+      "v/(d**2*u - d**2)"
+    ],
+    [
+      8,
+      "v/(d*u + d*v - d)"
+    ],
+    [
+      8,
+      "1/(d*u - d*v + d)"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      6,
+      "1/d"
+    ],
+    [
+      6,
+      "d**(-2)"
+    ],
+    [
+      6,
+      "(u - v)/d**2"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "d**(-2)",
+    "u/d**2",
+    "v/d**2",
+    "1/(d*u - d)",
+    "1/(d*v - d)",
+    "v/(d**2*u - d**2)",
+    "v/(d*u + d*v - d)",
+    "1/(d*u - d*v + d)",
+    "(u - v)/d**2"
+  ],
+  "gate1_verification": {
+    "lock_at": "cached_or_p5",
+    "unseen_blk": 0,
+    "unseen_haar": 24,
+    "zh_nz": 24,
+    "diag": {
+      "fixed_zero": 1824,
+      "fixed_nz": 1213,
+      "dyadic_nz": 1213,
+      "dyadic_frac": 1.0,
+      "verdict": "DYADIC_LOCKED"
+    },
+    "rad288_ray43": true
+  },
+  "gate2_holdouts": [
+    {
+      "frame": "1234",
+      "key": "16_4",
+      "clean_ok": true,
+      "perturbed_ok": false,
+      "fail_at": "1234_24_4"
+    },
+    {
+      "frame": "1234",
+      "key": "16_3",
+      "clean_ok": true,
+      "perturbed_ok": false,
+      "fail_at": "1234_24_4"
+    },
+    {
+      "frame": "1432",
+      "key": "16_4",
+      "clean_ok": true,
+      "perturbed_ok": false,
+      "fail_at": "1234_24_4"
+    },
+    {
+      "frame": "1432",
+      "key": "16_3",
+      "clean_ok": true,
+      "perturbed_ok": false,
+      "fail_at": "1234_24_4"
+    },
+    {
+      "frame": "1324",
+      "key": "16_4",
+      "clean_ok": true,
+      "perturbed_ok": false,
+      "fail_at": "1234_24_4"
+    },
+    {
+      "frame": "1324",
+      "key": "16_3",
+      "clean_ok": true,
+      "perturbed_ok": false,
+      "fail_at": "1234_24_4"
+    }
+  ],
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "rem1": 237,
+    "mism": 0,
+    "known_coords": 3029,
+    "total_coords": 3037,
+    "max_den": 8192
+  },
+  "period_report": {
+    "zeta3": {
+      "1": 487,
+      "2": 42,
+      "3": "inconsistent",
+      "4": "inconsistent",
+      "5": "inconsistent",
+      "w3_box3": 41,
+      "adapt_box3": 33,
+      "joint_adapt_box3_b2_2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      1069,
+      293,
+      292,
+      494,
+      711,
+      696,
+      146,
+      934,
+      573,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta3": [
+      88,
+      33,
+      38,
+      51,
+      65,
+      52,
+      18,
+      71,
+      38,
+      2,
+      0,
+      0,
+      0
+    ],
+    "zeta5": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta3_squared": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 6.337440323135084e-13,
+    "max_imag": 4.7332830068902974e-15,
+    "i33_bench0_rel_err": 1.0260446821636955e-07,
+    "i33_bench1_rel_err": 3.670997122902744e-07,
+    "i33_B0_GL6_12_conv": 4.2756116707906634e-08,
+    "elapsed_sv_s": 342.5
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "R259_pure_real": -207.76521367677267,
+      "R259_pure_imag": 1.4020917024273597e-11,
+      "trillo": 100.62284519749502,
+      "trillo_err": 0.3374707677731429,
+      "R259_pure_maple_real": -207.7652136767855,
+      "R259_pure_maple_imag": -1.6295918420746933e-18,
+      "R259_pure_maple_rel_diff": 6.16955587813324e-14,
+      "uI118_maple_real": 45.8472242550374,
+      "uI118_maple_imag": 2.5314181278304692e-18,
+      "I91_inv_maple_real": 64.8602729705117,
+      "I91_inv_maple_imag": 1.9855891071830805e-18,
+      "R259_total_rat_maple_real": -97.05771645123637,
+      "alg_A_GL22": 28.61982641227944,
+      "alg_A_conv": 4.350026929542068e-07,
+      "alg_B_GL22": 169.74097847487334,
+      "alg_B_conv": 4.2756116707906634e-08,
+      "alg_part_GL12": 198.36082459431944,
+      "alg_part_GL22": 198.3608048871528,
+      "alg_part_imag": -4.7332830068902974e-15,
+      "alg_conv_rel": 9.935010424397154e-08,
+      "I259_total": 101.30308843591642,
+      "z_score": 2.0157101099751413
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "R259_pure_real": -209.25750688028108,
+      "R259_pure_imag": 1.5230849337497326e-11,
+      "trillo": 113.56742291682077,
+      "trillo_err": 0.5833294216130528,
+      "R259_pure_maple_real": -209.2575068804137,
+      "R259_pure_maple_imag": -8.633341890256042e-19,
+      "R259_pure_maple_rel_diff": 6.337440323135084e-13,
+      "uI118_maple_real": 62.38675035262473,
+      "uI118_maple_imag": 1.5290914485217895e-17,
+      "I91_inv_maple_real": 68.98296482073681,
+      "I91_inv_maple_imag": 1.0629178358857165e-18,
+      "R259_total_rat_maple_real": -77.88779170705214,
+      "alg_A_GL22": 61.23489619087286,
+      "alg_A_conv": 7.449465524109199e-07,
+      "alg_B_GL22": 130.6567612942411,
+      "alg_B_conv": 2.9709578036480682e-06,
+      "alg_part_GL12": 191.89209127756334,
+      "alg_part_GL22": 191.89165748511397,
+      "alg_part_imag": -1.855919545848091e-15,
+      "alg_conv_rel": 2.2606113004406735e-06,
+      "I259_total": 114.00386577806182,
+      "z_score": 0.7481927793632857
+    }
+  ],
+  "maple_max_rel_diff": 6.337440323135084e-13,
+  "maple_max_imag": 4.7332830068902974e-15,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/R259_svmpl.mpl"
+}

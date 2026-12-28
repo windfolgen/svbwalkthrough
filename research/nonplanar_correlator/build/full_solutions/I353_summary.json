@@ -1,0 +1,198 @@
+{
+  "index": 353,
+  "status": "SOLVED",
+  "kind": "pure_rational_numerator_split",
+  "decomposition": "I353(u, v) = I353_clean(u, v) + (1/u)*I248(v/u, 1/u) + I87(v, u)",
+  "remainder_name": "I353_clean",
+  "space": "2g",
+  "mixed_weight": false,
+  "weights": [
+    8
+  ],
+  "symmetries": {},
+  "sectors": [
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "1/(d*u - d)"
+    ],
+    [
+      8,
+      "(u - v + 1)/d**2"
+    ],
+    [
+      8,
+      "u/d**2"
+    ],
+    [
+      8,
+      "v/(d*u - d*v)"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "1/(d*u - d)",
+    "(u - v + 1)/d**2",
+    "u/d**2",
+    "v/(d*u - d*v)"
+  ],
+  "gate1": {
+    "free": 0,
+    "cols": 1671,
+    "unseen_haar": 48,
+    "rad288_ray43": true,
+    "dyadic": {
+      "fixed_zero": 1162,
+      "fixed_nz": 509,
+      "dyadic_nz": 509,
+      "dyadic_frac": 1.0,
+      "verdict": "DYADIC_LOCKED"
+    },
+    "bitwise_match": true
+  },
+  "gate2": {
+    "holdouts": [
+      {
+        "frame": "1234",
+        "key": "14_4",
+        "fail_at": "1324_21_4"
+      },
+      {
+        "frame": "1234",
+        "key": "14_3",
+        "fail_at": "p5_lift_zeta3"
+      },
+      {
+        "frame": "1432",
+        "key": "14_4",
+        "fail_at": "1324_21_4"
+      },
+      {
+        "frame": "1432",
+        "key": "14_3",
+        "fail_at": "p5_lift_zeta3"
+      },
+      {
+        "frame": "1324",
+        "key": "14_4",
+        "fail_at": "1324_21_4"
+      },
+      {
+        "frame": "1324",
+        "key": "14_3",
+        "fail_at": "p5_lift_zeta3"
+      }
+    ]
+  },
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "rem1": 287,
+    "mism": 0,
+    "max_den": 8192,
+    "known_coords": 1671,
+    "total_coords": 1671
+  },
+  "period_report": {
+    "zeta3": {
+      "1": 320,
+      "2": 17,
+      "joint_box2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      372,
+      320,
+      8,
+      116,
+      64
+    ],
+    "zeta3": [
+      45,
+      43,
+      4,
+      0,
+      12
+    ],
+    "zeta5": [
+      3,
+      0,
+      2,
+      0,
+      0
+    ],
+    "zeta3_squared": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 7.58823113929558e-13,
+    "max_imag": 1.2250807135513693e-18,
+    "elapsed_s": 68.0
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "I353_clean_real": -38.19472240578455,
+      "I353_clean_imag": 8.247854826877397e-12,
+      "trillo": 132.97746516934367,
+      "trillo_err": 0.1695231598649726,
+      "I353_clean_maple_real": -38.194722405813536,
+      "I353_clean_maple_imag": -3.0517169659671195e-19,
+      "I353_clean_maple_rel_diff": 7.58823113929558e-13,
+      "P248_maple_real": 96.90630449063812,
+      "P248_maple_imag": -3.380094652125908e-19,
+      "P87_maple_real": 74.30425701242575,
+      "P87_maple_imag": 0.0,
+      "I353_total": 133.01583909725034,
+      "z_score": 0.2263639253611545
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "I353_clean_real": -38.56921465964777,
+      "I353_clean_imag": -5.051151145042992e-12,
+      "trillo": 135.50281066606462,
+      "trillo_err": 0.28521467677066525,
+      "I353_clean_maple_real": -38.56921465966406,
+      "I353_clean_maple_imag": 1.5998464686036072e-19,
+      "I353_clean_maple_rel_diff": 4.2242874465416993e-13,
+      "P248_maple_real": 94.09810033647476,
+      "P248_maple_imag": 1.2250807135513693e-18,
+      "P87_maple_real": 79.89668116446742,
+      "P87_maple_imag": 0.0,
+      "I353_total": 135.4255668412781,
+      "z_score": -0.2708269632583349
+    }
+  ],
+  "maple_max_rel_diff": 7.58823113929558e-13,
+  "maple_max_imag": 1.2250807135513693e-18,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/I353_svmpl.mpl"
+}

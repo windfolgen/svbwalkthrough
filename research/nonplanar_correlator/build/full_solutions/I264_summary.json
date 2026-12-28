@@ -1,0 +1,129 @@
+{
+  "index": 264,
+  "space": "3",
+  "status": "SOLVED",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7
+  ],
+  "sectors": [
+    [
+      7,
+      "1/v"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      7,
+      "1/(d*v)"
+    ],
+    [
+      7,
+      "u/(d*v)"
+    ],
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "v/(d*u + d*v - d)"
+    ]
+  ],
+  "prefactors": [
+    "1/v",
+    "1/d",
+    "1/(d*v)",
+    "u/(d*v)",
+    "v/(d*u + d*v - d)"
+  ],
+  "period_report": {
+    "zeta3": {
+      "1": 204,
+      "2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      181,
+      74,
+      150,
+      150,
+      680,
+      934
+    ],
+    "zeta3": [
+      11,
+      5,
+      11,
+      11,
+      55,
+      71
+    ],
+    "zeta5": [
+      1,
+      2,
+      1,
+      1,
+      4,
+      0
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": 190.75150245371967,
+      "imag": 8.294644907038829e-13,
+      "trillo": 191.0269262844335,
+      "trillo_err": 0.3297078450355333,
+      "z_score": -0.8353572256800583,
+      "maple_real": 190.7515024537485,
+      "maple_imag": 2.506050560652309e-18,
+      "maple_rel_diff": 1.5108459431095467e-13
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": 140.52479065852233,
+      "imag": -1.7684293721298654e-11,
+      "trillo": 140.80078255865067,
+      "trillo_err": 0.3085247302588122,
+      "z_score": -0.8945535740256892,
+      "maple_real": 140.5247906584918,
+      "maple_imag": 2.859260858570368e-18,
+      "maple_rel_diff": 2.1722086035649473e-13
+    }
+  ],
+  "maple_max_rel_diff": 2.1722086035649473e-13,
+  "maple_max_imag": 2.859260858570368e-18,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/I264_svmpl.mpl"
+}

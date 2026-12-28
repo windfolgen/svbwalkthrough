@@ -1,0 +1,1305 @@
+{
+  "index": 312,
+  "status": "SOLVED",
+  "kind": "algebraic_subtraction_split",
+  "decomposition": "I312(u, v) = F312(u, v) + (1/u)*R132(1/u, v/u) + (1/u)*R132(v/u, 1/u) + v*I33(u, v) + (1/v^2)*I33(u/v, 1/v) + u*I33(v, u) + (u/v^2)*I33(1/v, u/v)",
+  "algebraic_primitive": "I33",
+  "algebraic_term": "v*I33(u, v) + (1/v^2)*I33(u/v, 1/v) + u*I33(v, u) + (u/v^2)*I33(1/v, u/v)",
+  "algebraic_primitive_file": "I33_onefold.mpl",
+  "remainder_name": "F312",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "symmetries": {
+    "S": "v"
+  },
+  "sectors": [
+    [
+      5,
+      "1/d"
+    ],
+    [
+      5,
+      "(u - v)/d"
+    ],
+    [
+      5,
+      "(1 - u)/(d*v)"
+    ],
+    [
+      5,
+      "1"
+    ],
+    [
+      5,
+      "1/v"
+    ],
+    [
+      6,
+      "1/d"
+    ],
+    [
+      6,
+      "(u - v)/d"
+    ],
+    [
+      6,
+      "(1 - u)/(d*v)"
+    ],
+    [
+      6,
+      "1"
+    ],
+    [
+      6,
+      "1/v"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      7,
+      "(u + v - 1)/(d*v)"
+    ],
+    [
+      7,
+      "(-u + v - 1)/d"
+    ],
+    [
+      7,
+      "1"
+    ],
+    [
+      7,
+      "1/v"
+    ],
+    [
+      7,
+      "(u + v - 1)/d**2"
+    ],
+    [
+      7,
+      "(u - v + 1)/d**2"
+    ],
+    [
+      7,
+      "(-u + v + 1)/d**2"
+    ],
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "u/d"
+    ],
+    [
+      8,
+      "u/(d*v)"
+    ],
+    [
+      8,
+      "v/d"
+    ],
+    [
+      8,
+      "1/(d*v)"
+    ],
+    [
+      8,
+      "d**(-2)"
+    ],
+    [
+      8,
+      "v/d**2"
+    ],
+    [
+      8,
+      "u/d**2"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "(u - v)/d",
+    "(1 - u)/(d*v)",
+    "1",
+    "1/v",
+    "1/d",
+    "(u - v)/d",
+    "(1 - u)/(d*v)",
+    "1",
+    "1/v",
+    "1/d",
+    "(u + v - 1)/(d*v)",
+    "(-u + v - 1)/d",
+    "1",
+    "1/v",
+    "(u + v - 1)/d**2",
+    "(u - v + 1)/d**2",
+    "(-u + v + 1)/d**2",
+    "1/d",
+    "u/d",
+    "u/(d*v)",
+    "v/d",
+    "1/(d*v)",
+    "d**(-2)",
+    "v/d**2",
+    "u/d**2"
+  ],
+  "sector_collapse": {
+    "ref_sectors": 33,
+    "collapsed_sectors": 26,
+    "ref_dim": 4407,
+    "collapsed_dim": 3894,
+    "n_exact_relations": 7,
+    "relations": [
+      "W=5 even: vec[5]==vec[3] -> pf[3]+pf[5]=-1",
+      "W=5 even: vec[6]==vec[4] -> pf[4]+pf[6]=-1/v",
+      "W=6 even: vec[12]==vec[10] -> pf[10]+pf[12]=-1",
+      "W=6 even: vec[13]==vec[11] -> pf[11]+pf[13]=-1/v",
+      "W=7 even: vec[18]==-vec[17] -> pf[17]-pf[18]=2*(1-1/v)",
+      "W=7 even: vec[20]==0 (sym_forced (u+v-1)/u becomes redundant)",
+      "W=7 even: vec[21]==vec[19] -> pf[19]+pf[21]=2/v; span{2*(1-1/v), 2/v} = span{1, 1/v}"
+    ],
+    "bitwise_match_ref33": true,
+    "mod_p0_rank_by_W": {
+      "5": 5,
+      "6": 5,
+      "7": 8,
+      "8": 8
+    },
+    "mod_p1_rank_by_W": {
+      "5": 5,
+      "6": 5,
+      "7": 8,
+      "8": 8
+    },
+    "q_rank": 26,
+    "q_rank_by_W": {
+      "5": 5,
+      "6": 5,
+      "7": 8,
+      "8": 8
+    },
+    "nullspace_dim": 0
+  },
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "mism": 0,
+    "n_nz": 1814,
+    "max_den": 8192,
+    "max_abs_num": 737
+  },
+  "period_report": {
+    "smw_raw": {
+      "zeta3": {
+        "1": 420,
+        "2": 36,
+        "joint_box2": 0
+      },
+      "zeta5": {
+        "1": 0
+      },
+      "zeta3_squared": {
+        "1": 0
+      },
+      "zeta7": {
+        "1": 0
+      }
+    },
+    "grades": {
+      "bare": {
+        "active": 26,
+        "total_words": 146801,
+        "max_den": 8192,
+        "max_abs_num": 2201,
+        "non_pow2": 0,
+        "word_counts": [
+          140,
+          120,
+          50,
+          130,
+          60,
+          653,
+          560,
+          288,
+          699,
+          338,
+          2984,
+          1382,
+          2714,
+          3354,
+          1674,
+          1424,
+          818,
+          1981,
+          21987,
+          8684,
+          14421,
+          24038,
+          14421,
+          14614,
+          14622,
+          14645
+        ]
+      },
+      "zeta3": {
+        "active": 25,
+        "total_words": 6981,
+        "max_den": 256,
+        "max_abs_num": 409,
+        "non_pow2": 0,
+        "word_counts": [
+          8,
+          8,
+          4,
+          8,
+          4,
+          32,
+          32,
+          26,
+          36,
+          30,
+          136,
+          122,
+          132,
+          164,
+          146,
+          60,
+          34,
+          0,
+          1113,
+          523,
+          588,
+          1120,
+          672,
+          657,
+          666,
+          660
+        ]
+      },
+      "zeta5": {
+        "active": 20,
+        "total_words": 193,
+        "max_den": 16,
+        "max_abs_num": 115,
+        "non_pow2": 0,
+        "word_counts": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          8,
+          8,
+          8,
+          8,
+          8,
+          0,
+          0,
+          0,
+          26,
+          16,
+          16,
+          32,
+          16,
+          12,
+          12,
+          12
+        ]
+      },
+      "zeta3_squared": {
+        "active": 9,
+        "total_words": 24,
+        "max_den": 4,
+        "max_abs_num": 12,
+        "non_pow2": 0,
+        "word_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          4,
+          0,
+          0,
+          0
+        ]
+      },
+      "zeta7": {
+        "active": 2,
+        "total_words": 2,
+        "max_den": 8,
+        "max_abs_num": 441,
+        "non_pow2": 0,
+        "word_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "lift_config": {
+    "spec": "mw_W5678_26sec_Sv_smw_all5",
+    "n_bare_sectors": 26,
+    "zero_period_only_sectors": true,
+    "active_counts": {
+      "bare": 26,
+      "zeta3": 25,
+      "zeta5": 20,
+      "zeta3_squared": 9,
+      "zeta7": 2
+    }
+  },
+  "word_counts": {
+    "bare": [
+      140,
+      120,
+      50,
+      130,
+      60,
+      653,
+      560,
+      288,
+      699,
+      338,
+      2984,
+      1382,
+      2714,
+      3354,
+      1674,
+      1424,
+      818,
+      1981,
+      21987,
+      8684,
+      14421,
+      24038,
+      14421,
+      14614,
+      14622,
+      14645
+    ],
+    "zeta3": [
+      8,
+      8,
+      4,
+      8,
+      4,
+      32,
+      32,
+      26,
+      36,
+      30,
+      136,
+      122,
+      132,
+      164,
+      146,
+      60,
+      34,
+      0,
+      1113,
+      523,
+      588,
+      1120,
+      672,
+      657,
+      666,
+      660
+    ],
+    "zeta5": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      8,
+      8,
+      8,
+      8,
+      8,
+      0,
+      0,
+      0,
+      26,
+      16,
+      16,
+      32,
+      16,
+      12,
+      12,
+      12
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      4,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "p2_5grade_verify": {
+    "prime": 1000037,
+    "n_ray": 10,
+    "grades": {
+      "bare": {
+        "ok": true,
+        "poly_lc_all3": true,
+        "ope_n4_rows": 750,
+        "by_frame": {
+          "1234_N4": 250,
+          "1432_N4": 250,
+          "1324_N4": 250
+        },
+        "unseen_haar_holdouts": 6,
+        "used_vals_q_matches_sol_bare": true
+      },
+      "zeta3": {
+        "ok": true,
+        "frames_checked": [
+          "1234",
+          "1432",
+          "1324"
+        ],
+        "ope_checks": 900,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      },
+      "zeta5": {
+        "ok": true,
+        "frames_checked": [
+          "1234",
+          "1432",
+          "1324"
+        ],
+        "ope_checks": 600,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      },
+      "zeta3_squared": {
+        "ok": true,
+        "frames_checked": [
+          "1234",
+          "1432",
+          "1324"
+        ],
+        "ope_checks": 450,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      },
+      "zeta7": {
+        "ok": true,
+        "frames_checked": [
+          "1234",
+          "1432",
+          "1324"
+        ],
+        "ope_checks": 300,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      }
+    },
+    "total_ope_checks": 3000,
+    "unseen_haar_holdouts": {
+      "prime": 1000037,
+      "n_holdouts_passed": 6,
+      "holdouts": [
+        {
+          "log": 4,
+          "frame": "1234",
+          "deg": 42,
+          "k": 2,
+          "s": 38,
+          "val": 101151,
+          "ok": true
+        },
+        {
+          "log": 4,
+          "frame": "1432",
+          "deg": 41,
+          "k": 1,
+          "s": 39,
+          "val": 258153,
+          "ok": true
+        },
+        {
+          "log": 4,
+          "frame": "1324",
+          "deg": 41,
+          "k": 1,
+          "s": 39,
+          "val": 761648,
+          "ok": true
+        },
+        {
+          "log": 3,
+          "frame": "1234",
+          "deg": 36,
+          "k": 2,
+          "s": 32,
+          "val": 468661,
+          "ok": true
+        },
+        {
+          "log": 3,
+          "frame": "1432",
+          "deg": 35,
+          "k": 1,
+          "s": 33,
+          "val": 559576,
+          "ok": true
+        },
+        {
+          "log": 3,
+          "frame": "1324",
+          "deg": 35,
+          "k": 1,
+          "s": 33,
+          "val": 74879,
+          "ok": true
+        }
+      ]
+    },
+    "ok": true
+  },
+  "third_prime_5grade_verify": {
+    "prime": 1000037,
+    "n_ray": 10,
+    "grades": {
+      "bare": {
+        "ok": true,
+        "poly_lc_all3": true,
+        "ope_n4_rows": 750,
+        "by_frame": {
+          "1234_N4": 250,
+          "1432_N4": 250,
+          "1324_N4": 250
+        },
+        "unseen_haar_holdouts": 6,
+        "used_vals_q_matches_sol_bare": true
+      },
+      "zeta3": {
+        "ok": true,
+        "frames_checked": [
+          "1234",
+          "1432",
+          "1324"
+        ],
+        "ope_checks": 900,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      },
+      "zeta5": {
+        "ok": true,
+        "frames_checked": [
+          "1234",
+          "1432",
+          "1324"
+        ],
+        "ope_checks": 600,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      },
+      "zeta3_squared": {
+        "ok": true,
+        "frames_checked": [
+          "1234",
+          "1432",
+          "1324"
+        ],
+        "ope_checks": 450,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      },
+      "zeta7": {
+        "ok": true,
+        "frames_checked": [
+          "1234",
+          "1432",
+          "1324"
+        ],
+        "ope_checks": 300,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      }
+    },
+    "total_ope_checks": 3000,
+    "unseen_haar_holdouts": {
+      "prime": 1000037,
+      "n_holdouts_passed": 6,
+      "holdouts": [
+        {
+          "log": 4,
+          "frame": "1234",
+          "deg": 42,
+          "k": 2,
+          "s": 38,
+          "val": 101151,
+          "ok": true
+        },
+        {
+          "log": 4,
+          "frame": "1432",
+          "deg": 41,
+          "k": 1,
+          "s": 39,
+          "val": 258153,
+          "ok": true
+        },
+        {
+          "log": 4,
+          "frame": "1324",
+          "deg": 41,
+          "k": 1,
+          "s": 39,
+          "val": 761648,
+          "ok": true
+        },
+        {
+          "log": 3,
+          "frame": "1234",
+          "deg": 36,
+          "k": 2,
+          "s": 32,
+          "val": 468661,
+          "ok": true
+        },
+        {
+          "log": 3,
+          "frame": "1432",
+          "deg": 35,
+          "k": 1,
+          "s": 33,
+          "val": 559576,
+          "ok": true
+        },
+        {
+          "log": 3,
+          "frame": "1324",
+          "deg": 35,
+          "k": 1,
+          "s": 33,
+          "val": 74879,
+          "ok": true
+        }
+      ]
+    },
+    "ok": true
+  },
+  "maple_3frame_exact": {
+    "ok": true,
+    "target_r_ords": {
+      "1234": 5,
+      "1432": 5,
+      "1324": 7
+    },
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "parsed": {
+      "1234": {
+        "slopes": {
+          "2": {
+            "diff": "0",
+            "ord": "5"
+          },
+          "3": {
+            "diff": "0",
+            "ord": "5"
+          },
+          "5": {
+            "diff": "0",
+            "ord": "5"
+          }
+        },
+        "elapsed_s": 305.55
+      },
+      "1432": {
+        "slopes": {
+          "2": {
+            "diff": "0",
+            "ord": "5"
+          },
+          "3": {
+            "diff": "0",
+            "ord": "5"
+          },
+          "5": {
+            "diff": "0",
+            "ord": "5"
+          }
+        },
+        "elapsed_s": 620.24
+      },
+      "1324": {
+        "slopes": {
+          "2": {
+            "diff": "0",
+            "ord": "7"
+          },
+          "3": {
+            "diff": "0",
+            "ord": "7"
+          },
+          "5": {
+            "diff": "0",
+            "ord": "7"
+          }
+        },
+        "elapsed_s": 713.8
+      }
+    },
+    "order_table": {
+      "W5:1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          6,
+          6,
+          6
+        ]
+      },
+      "W5:(u - v)/d": {
+        "r_orders": [
+          -1,
+          -1,
+          0
+        ],
+        "series_orders": [
+          6,
+          6,
+          7
+        ]
+      },
+      "W5:(1 - u)/(d*v)": {
+        "r_orders": [
+          -1,
+          -2,
+          1
+        ],
+        "series_orders": [
+          6,
+          7,
+          6
+        ]
+      },
+      "W5:1": {
+        "r_orders": [
+          0,
+          0,
+          0
+        ],
+        "series_orders": [
+          5,
+          5,
+          7
+        ]
+      },
+      "W5:1/v": {
+        "r_orders": [
+          0,
+          -2,
+          2
+        ],
+        "series_orders": [
+          5,
+          7,
+          5
+        ]
+      },
+      "W6:1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          6,
+          6,
+          6
+        ]
+      },
+      "W6:(u - v)/d": {
+        "r_orders": [
+          -1,
+          -1,
+          0
+        ],
+        "series_orders": [
+          6,
+          6,
+          7
+        ]
+      },
+      "W6:(1 - u)/(d*v)": {
+        "r_orders": [
+          -1,
+          -2,
+          1
+        ],
+        "series_orders": [
+          6,
+          7,
+          6
+        ]
+      },
+      "W6:1": {
+        "r_orders": [
+          0,
+          0,
+          0
+        ],
+        "series_orders": [
+          5,
+          5,
+          7
+        ]
+      },
+      "W6:1/v": {
+        "r_orders": [
+          0,
+          -2,
+          2
+        ],
+        "series_orders": [
+          5,
+          7,
+          5
+        ]
+      },
+      "W7:1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          6,
+          6,
+          6
+        ]
+      },
+      "W7:(u + v - 1)/(d*v)": {
+        "r_orders": [
+          0,
+          -2,
+          1
+        ],
+        "series_orders": [
+          5,
+          7,
+          6
+        ]
+      },
+      "W7:(-u + v - 1)/d": {
+        "r_orders": [
+          0,
+          -1,
+          0
+        ],
+        "series_orders": [
+          5,
+          6,
+          7
+        ]
+      },
+      "W7:1": {
+        "r_orders": [
+          0,
+          0,
+          0
+        ],
+        "series_orders": [
+          5,
+          5,
+          7
+        ]
+      },
+      "W7:1/v": {
+        "r_orders": [
+          0,
+          -2,
+          2
+        ],
+        "series_orders": [
+          5,
+          7,
+          5
+        ]
+      },
+      "W7:(u + v - 1)/d**2": {
+        "r_orders": [
+          -1,
+          -1,
+          0
+        ],
+        "series_orders": [
+          6,
+          6,
+          7
+        ]
+      },
+      "W7:(u - v + 1)/d**2": {
+        "r_orders": [
+          -1,
+          -2,
+          1
+        ],
+        "series_orders": [
+          6,
+          7,
+          6
+        ]
+      },
+      "W7:(-u + v + 1)/d**2": {
+        "r_orders": [
+          -2,
+          -1,
+          1
+        ],
+        "series_orders": [
+          7,
+          6,
+          6
+        ]
+      },
+      "W8:1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          6,
+          6,
+          6
+        ]
+      },
+      "W8:u/d": {
+        "r_orders": [
+          1,
+          -1,
+          -1
+        ],
+        "series_orders": [
+          4,
+          6,
+          8
+        ]
+      },
+      "W8:u/(d*v)": {
+        "r_orders": [
+          1,
+          -3,
+          1
+        ],
+        "series_orders": [
+          4,
+          8,
+          6
+        ]
+      },
+      "W8:v/d": {
+        "r_orders": [
+          -1,
+          1,
+          -1
+        ],
+        "series_orders": [
+          6,
+          4,
+          8
+        ]
+      },
+      "W8:1/(d*v)": {
+        "r_orders": [
+          -1,
+          -3,
+          3
+        ],
+        "series_orders": [
+          6,
+          8,
+          4
+        ]
+      },
+      "W8:d**(-2)": {
+        "r_orders": [
+          -2,
+          -2,
+          2
+        ],
+        "series_orders": [
+          7,
+          7,
+          5
+        ]
+      },
+      "W8:v/d**2": {
+        "r_orders": [
+          -2,
+          0,
+          0
+        ],
+        "series_orders": [
+          7,
+          5,
+          7
+        ]
+      },
+      "W8:u/d**2": {
+        "r_orders": [
+          0,
+          -2,
+          0
+        ],
+        "series_orders": [
+          5,
+          7,
+          7
+        ]
+      }
+    },
+    "elapsed_s": 1019.36
+  },
+  "maple_verify": {
+    "max_rel_diff": 8.521599476574377e-12,
+    "max_imag": 8.281711754827222e-17,
+    "s_sym_max_rel_diff": 1.1830132684428496e-15,
+    "s_sym_checks": {
+      "A_vs_A_S": {
+        "base_uv": [
+          0.3,
+          0.4
+        ],
+        "dual_uv": [
+          0.75,
+          2.5
+        ],
+        "v_factor": 0.4,
+        "base_real": 26.696712929368104,
+        "v_times_base": 10.678685171747242,
+        "dual_real": 10.678685171747237,
+        "dual_imag": -2.9918744497260244e-19,
+        "rel_diff": 4.990380774872878e-16
+      },
+      "B_vs_B_S": {
+        "base_uv": [
+          0.6,
+          0.3
+        ],
+        "dual_uv": [
+          2.0,
+          3.3333333333333335
+        ],
+        "v_factor": 0.3,
+        "base_real": -20.020703478537698,
+        "v_times_base": -6.006211043561309,
+        "dual_real": -6.006211043561302,
+        "dual_imag": -4.253715151032289e-19,
+        "rel_diff": 1.1830132684428496e-15
+      }
+    },
+    "calibrations": {
+      "A": {
+        "R132_uv_val": -28.106224758565816,
+        "R132_uv_ref": -28.10622475856582,
+        "R132_uv_rel_diff": 1.264030907501284e-16,
+        "I33_uv_GL12": 80.99209881886362,
+        "I33_uv_GL22": 80.99190700430577,
+        "I33_uv_ref": 80.99189869638683,
+        "I33_uv_GL22_rel_diff": 1.0257715994181662e-07
+      },
+      "B": {
+        "R132_uv_val": 1.5453735164175957,
+        "R132_uv_ref": 1.545373516417596,
+        "R132_uv_rel_diff": 1.436834542368524e-16,
+        "I33_uv_GL12": 83.20413659641186,
+        "I33_uv_GL22": 83.20345811273852,
+        "I33_uv_ref": 83.2034275740616,
+        "I33_uv_GL22_rel_diff": 3.6703628444583114e-07
+      }
+    },
+    "elapsed_s": 2621.47
+  },
+  "s_sym_maple_rel_diff": 1.1830132684428496e-15,
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "F312_real": 26.69671292935014,
+      "F312_imag": 2.2030178660227024e-11,
+      "trillo": 130.74586828265208,
+      "trillo_err": 0.5870170685496647,
+      "F312_maple_real": 26.696712929368104,
+      "F312_maple_imag": 2.950798952941721e-18,
+      "F312_maple_rel_diff": 6.728364052735273e-13,
+      "R132_crossed_sum_over_u": -102.38962836075464,
+      "R132_crossed_imag": 1.0003915029190559e-16,
+      "R132_1u_vu": 2.7896471618203558,
+      "R132_vu_1u": -33.506535670046745,
+      "alg_part_lo": 206.50859118256324,
+      "alg_part_hi": 206.50832778646628,
+      "alg_part_imag": -4.185433982621786e-17,
+      "alg_conv_rel": 1.2754744555728046e-06,
+      "I33_uv_hi": 80.99190700430577,
+      "I33_uvS_hi": 15.26390741982158,
+      "I33_vu_hi": 92.63283356047477,
+      "I33_vuS_hi": 27.15855655611555,
+      "I312_total": 130.81541235507973,
+      "z_score": 0.11847027310375866
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "F312_real": -20.02070347836709,
+      "F312_imag": 1.1486196635352531e-10,
+      "trillo": 128.02094354107922,
+      "trillo_err": 0.6835642406872341,
+      "F312_maple_real": -20.020703478537698,
+      "F312_maple_imag": 1.1384861070332293e-18,
+      "F312_maple_rel_diff": 8.521599476574377e-12,
+      "R132_crossed_sum_over_u": -93.7609136886332,
+      "R132_crossed_imag": 2.1314478383160847e-16,
+      "R132_1u_vu": 6.2186221665692205,
+      "R132_vu_1u": -62.47517037974913,
+      "alg_part_lo": 241.4849827639452,
+      "alg_part_hi": 241.48442531910223,
+      "alg_part_imag": -1.0182893784543319e-17,
+      "alg_conv_rel": 2.308409091939413e-06,
+      "I33_uv_hi": 83.20345811273852,
+      "I33_uvS_hi": 9.18523442860709,
+      "I33_vu_hi": 60.11861797451208,
+      "I33_vuS_hi": 11.759108517407528,
+      "I312_total": 127.70280815193134,
+      "z_score": -0.46540671704540915
+    }
+  ],
+  "maple_max_rel_diff": 8.521599476574377e-12,
+  "maple_max_imag": 8.281711754827222e-17,
+  "verified_4way": true,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/F312_svmpl.mpl"
+}

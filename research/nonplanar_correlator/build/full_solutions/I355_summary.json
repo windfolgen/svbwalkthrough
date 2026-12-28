@@ -1,0 +1,341 @@
+{
+  "index": 355,
+  "status": "SOLVED",
+  "kind": "bridge_plus_banked_algebraic",
+  "decomposition": "I355(u, v) = B_direct_3457(u, v) - E_3457(u, v) + (1/v)*I231(1/v, u/v) + I90(1/v, u/v), where E_3457(u, v) = -(1/u)*I349(1/u, v/u) - (1/u)*I228(u/v, 1/v) + (v/u)*R331(v/u, 1/u) + I243(u/v, 1/v) + (1/u)*I228(v/u, 1/u) + I89(1/v, u/v) and I90(u', v') = (u'*(1+v')/(1-v')^2)*I34(u', v') + R90(u', v')",
+  "algebraic_primitives": [
+    "I34"
+  ],
+  "bridge_name": "B_direct_3457",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    7,
+    8
+  ],
+  "sectors": [
+    [
+      7,
+      "v/d"
+    ],
+    [
+      8,
+      "v/d**2"
+    ],
+    [
+      8,
+      "u*v/d**2"
+    ],
+    [
+      8,
+      "v**2/d**2"
+    ],
+    [
+      8,
+      "(u**2*v - 2*u*v**2 - u*v + v**3 - v**2)/(d**2*u - d**2*v)"
+    ],
+    [
+      8,
+      "v/d"
+    ],
+    [
+      8,
+      "v/(d*u - d)"
+    ],
+    [
+      8,
+      "v/(d*v - d)"
+    ],
+    [
+      8,
+      "v/(d*u - d*v)"
+    ],
+    [
+      8,
+      "v/(d*u - d*v - d)"
+    ]
+  ],
+  "prefactors": [
+    "v/d",
+    "v/d**2",
+    "u*v/d**2",
+    "v**2/d**2",
+    "(u**2*v - 2*u*v**2 - u*v + v**3 - v**2)/(d**2*u - d**2*v)",
+    "v/d",
+    "v/(d*u - d)",
+    "v/(d*v - d)",
+    "v/(d*u - d*v)",
+    "v/(d*u - d*v - d)"
+  ],
+  "b_direct_3457_summary": {
+    "name": "B_direct_3457",
+    "status": "VERIFIED_4_GATES",
+    "space": "2g",
+    "mixed_weight": true,
+    "weights": [
+      7,
+      8
+    ],
+    "sectors": [
+      [
+        7,
+        "v/d"
+      ],
+      [
+        8,
+        "v/d**2"
+      ],
+      [
+        8,
+        "u*v/d**2"
+      ],
+      [
+        8,
+        "v**2/d**2"
+      ],
+      [
+        8,
+        "(u**2*v - 2*u*v**2 - u*v + v**3 - v**2)/(d**2*u - d**2*v)"
+      ],
+      [
+        8,
+        "v/d"
+      ],
+      [
+        8,
+        "v/(d*u - d)"
+      ],
+      [
+        8,
+        "v/(d*v - d)"
+      ],
+      [
+        8,
+        "v/(d*u - d*v)"
+      ],
+      [
+        8,
+        "v/(d*u - d*v - d)"
+      ]
+    ],
+    "prefactors": [
+      "v/d",
+      "v/d**2",
+      "u*v/d**2",
+      "v**2/d**2",
+      "(u**2*v - 2*u*v**2 - u*v + v**3 - v**2)/(d**2*u - d**2*v)",
+      "v/d",
+      "v/(d*u - d)",
+      "v/(d*v - d)",
+      "v/(d*u - d*v)",
+      "v/(d*u - d*v - d)"
+    ],
+    "gate1": {
+      "standalone_rem": 0,
+      "dyadic_locked": true,
+      "dyadic_frac": 0.9987,
+      "fake": false,
+      "unseen_full10": 30,
+      "rad288_ray43": true
+    },
+    "gate2": {
+      "holdouts": {
+        "1234_14_4": "1324_25_4",
+        "1234_14_3": "1432_25_3",
+        "1432_14_4": "1324_25_4",
+        "1432_14_3": "1432_25_3",
+        "1324_14_4": "1324_25_4",
+        "1324_14_3": "1432_25_3"
+      }
+    },
+    "gate3": {
+      "primes": [
+        1000003,
+        1000033
+      ],
+      "rem1": 712,
+      "mism": 0,
+      "unseen_p1": 9,
+      "max_den": 8192
+    },
+    "period_report": {
+      "zeta3": {
+        "1": 527,
+        "2": 50,
+        "3": "inconsistent",
+        "4": "inconsistent",
+        "5": "inconsistent",
+        "adapt_box3": 34,
+        "joint_adapt_box3": 0
+      },
+      "zeta5": {
+        "1": 0
+      },
+      "zeta3_squared": {
+        "1": 0
+      },
+      "zeta7": {
+        "1": 0
+      }
+    },
+    "word_counts": {
+      "bare": [
+        16,
+        654,
+        504,
+        504,
+        166,
+        1155,
+        578,
+        72,
+        552,
+        573
+      ],
+      "zeta3": [
+        10,
+        50,
+        43,
+        43,
+        14,
+        94,
+        50,
+        14,
+        42,
+        39
+      ],
+      "zeta5": [
+        2,
+        4,
+        3,
+        3,
+        0,
+        6,
+        4,
+        2,
+        2,
+        1
+      ],
+      "zeta3_squared": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "zeta7": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "maple_verify": {
+      "max_rel_diff": 2.9024463533906492e-12,
+      "max_imag": 6.519288582164945e-16,
+      "elapsed_s": 336.9
+    },
+    "evals": [
+      {
+        "u": 0.3,
+        "v": 0.4,
+        "B_direct_py_real": 130.61255093707592,
+        "B_direct_py_imag": 2.376820299941134e-10,
+        "B_direct_maple_real": 130.61255093744865,
+        "B_direct_maple_imag": 5.926058343806043e-16,
+        "B_direct_maple_rel_diff": 2.8536484035811972e-12,
+        "K6_real": 154.3560293658355,
+        "K6_imag": -4.1514181510735904e-10,
+        "B_bridge_real": -23.74347842838685
+      },
+      {
+        "u": 0.6,
+        "v": 0.3,
+        "B_direct_py_real": 68.21336341336063,
+        "B_direct_py_imag": -4.84177010654298e-11,
+        "B_direct_maple_real": 68.21336341355861,
+        "B_direct_maple_imag": 1.0872896910347373e-16,
+        "B_direct_maple_rel_diff": 2.9024463533906492e-12,
+        "K6_real": 86.43038100369908,
+        "K6_imag": -1.9087605996525817e-10,
+        "B_bridge_real": -18.217017590140472
+      },
+      {
+        "u": 0.4,
+        "v": 0.3,
+        "B_direct_py_real": 90.81519245182827,
+        "B_direct_py_imag": -4.891719642234824e-10,
+        "B_direct_maple_real": 90.81519245175258,
+        "B_direct_maple_imag": 1.383524583733209e-16,
+        "B_direct_maple_rel_diff": 8.334179576107394e-13,
+        "K6_real": 110.72680361052451,
+        "K6_imag": 3.527752286713257e-10,
+        "B_bridge_real": -19.911611158771933
+      }
+    ],
+    "implied_B_odd_03_04": 2.8053364499757265,
+    "b_odd_2634_ref": 2.8053364485150563,
+    "b_odd_2634_rel_diff": 5.206756045934452e-10,
+    "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/gg22_priority/results/B_direct_3457_svmpl.mpl"
+  },
+  "b_odd_2634_crosscheck": {
+    "implied": 2.805336449735286,
+    "ref": 2.8053364485150563,
+    "rel_diff": 4.349673265431842e-10
+  },
+  "known_pieces_calibration": {
+    "I349_0304": 3.1236579231331507e-13,
+    "I228_0304": 6.774099762535296e-15,
+    "I243_0304": 1.1965959224073674e-13,
+    "R331_0304": 7.735868243641759e-14,
+    "R90_0304_py_vs_maple": 1.3101807078329282e-12,
+    "R90_0304_vs_summary": 1.8778568264768926e-16,
+    "I34_0304_GL12_vs_summary": 4.386825502004234e-16,
+    "I89_0304_vs_known8": 0.0
+  },
+  "i231_maple_eval_s": 137.5,
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "B_direct_3457_maple": 130.61255093744865,
+      "E_3457_real": 154.3560293659931,
+      "I231_1vuv_maple": 23.79808870970722,
+      "I231_1vuv_imag": 2.5972607566043785e-16,
+      "invv_I231_1vuv": 59.495221774268046,
+      "I90_1vuv_total": 45.994968364235774,
+      "I355_total": 81.74671170995937,
+      "trillo": 82.3343582777782,
+      "trillo_err": 0.5349372779429467,
+      "z_score": -1.0985335889818049
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "B_direct_3457_maple": 68.21336341355861,
+      "E_3457_real": 86.4303810036991,
+      "I231_1vuv_maple": 13.252825176620187,
+      "I231_1vuv_imag": 2.0615930645999834e-17,
+      "invv_I231_1vuv": 44.17608392206729,
+      "I90_1vuv_total": 33.595479141983645,
+      "I355_total": 59.55454547391045,
+      "trillo": 59.592148536154845,
+      "trillo_err": 0.4337214190581368,
+      "z_score": -0.0866986516968697
+    }
+  ],
+  "maple_max_rel_diff": 2.9024463533906492e-12,
+  "maple_max_imag": 6.519288582164945e-16,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/I355_svmpl.mpl",
+  "elapsed_s": 288.9
+}

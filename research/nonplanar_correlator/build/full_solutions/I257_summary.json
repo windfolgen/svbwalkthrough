@@ -1,0 +1,240 @@
+{
+ "index": 257,
+ "tier": "Pure-scalar elliptic I26 subtraction + 12-LS space-2 svMPL + weight-7 6*zeta3*Phi^(2)",
+ "status": "SOLVED",
+ "space": "2",
+ "mixed_weight": false,
+ "exact_decomposition": "I257(u, v) = v*I26(u, v) + (1/(2*v^2))*I26(u/v, 1/v) + (u/2)*I26(v, u) + R257_w8(u, v) + 6*zeta3*Phi^(2)(u, v)",
+ "symmetry": {
+  "C": "u"
+ },
+ "prefactors": [
+  "1/d",
+  "1/(d*v - d)",
+  "u/(d*u + d*v - d)",
+  "u/(d*u - d*v + d)",
+  "u/(d*u - d*v - d)",
+  "v/d**2",
+  "d**(-2)",
+  "u/(d*u - d*v)",
+  "1/(d*u - d*v - d)",
+  "-1/(d*u - d*v + d)",
+  "1/(d*u + d*v - d)",
+  "u/d**2"
+ ],
+ "weight7": {
+  "phi2_12": "6",
+  "maple_formula": "6*f[3]*(I[z,0,0,1,0,0]-I[z,0,1,0,0,0])/(z-zz)"
+ },
+ "symbol_word_counts": {
+  "bare": [
+   12229,
+   22790,
+   21094,
+   7558,
+   21094,
+   4524,
+   1800,
+   22790,
+   21094,
+   7558,
+   21094,
+   1800
+  ],
+  "zeta3": [
+   1129,
+   1054,
+   1088,
+   703,
+   1070,
+   334,
+   170,
+   1062,
+   1070,
+   703,
+   1088,
+   170
+  ],
+  "zeta5": [
+   32,
+   32,
+   0,
+   0,
+   8,
+   10,
+   10,
+   32,
+   8,
+   0,
+   0,
+   10
+  ],
+  "zeta3_squared": [
+   8,
+   0,
+   0,
+   0,
+   0,
+   4,
+   4,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "zeta7": [
+   2,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0
+  ]
+ },
+ "svmpl_word_counts": {
+  "bare": [
+   1007,
+   726,
+   934,
+   573,
+   573,
+   167,
+   108,
+   680,
+   573,
+   573,
+   934,
+   108
+  ],
+  "zeta3": [
+   78,
+   51,
+   71,
+   38,
+   39,
+   18,
+   4,
+   47,
+   39,
+   38,
+   71,
+   4
+  ],
+  "zeta5": [
+   5,
+   2,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2,
+   1,
+   0,
+   0,
+   2
+  ],
+  "zeta3_squared": [
+   2,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "zeta7": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ "crt_verification": {
+  "primes": [
+   1000003,
+   1000033
+  ],
+  "bare_bad": 0,
+  "bare_max_denom": 8192,
+  "zeta3_bad": 0,
+  "zeta3_max_denom": 512,
+  "zeta5_bad": 0,
+  "zeta5_max_denom": 32,
+  "zeta3_squared_bad": 0,
+  "zeta3_squared_max_denom": 4,
+  "zeta7_bad": 0,
+  "zeta7_max_denom": 16,
+  "w7_phi2_12": "6",
+  "litered2_N2_all3frames_mismatches": 0
+ },
+ "maple_verify": {
+  "max_rel_diff": 6.035e-11,
+  "max_imag": 1.593e-15,
+  "passed": true
+ },
+ "evals": [
+  {
+   "u": 0.3,
+   "v": 0.4,
+   "real": 121.75897385049409,
+   "r257_real": -0.605465617328349,
+   "r257_w8_real": -82.91241495344656,
+   "r257_w7_real": 82.30694933611821,
+   "elliptic_i26_combo_real": 122.36443946782244,
+   "imag": -5.075864307032011e-11,
+   "maple_r257_real": -0.60546561736501,
+   "maple_r257_w8_real": -82.91241495348322,
+   "maple_r257_w7_real": 82.30694933611822,
+   "maple_r257_imag": -8.713e-16,
+   "maple_rel_diff": 6.035e-11,
+   "elliptic_rel_12_20": 5.853452719963505e-13,
+   "trillo": 121.5662179868198,
+   "trillo_err": 0.5117266511807422,
+   "z_score": 0.37667739843045905
+  },
+  {
+   "u": 0.6,
+   "v": 0.3,
+   "real": 88.34108443132146,
+   "r257_real": -7.812620254075853,
+   "r257_w8_real": -70.07042515982096,
+   "r257_w7_real": 62.257804905745104,
+   "elliptic_i26_combo_real": 96.15370468539732,
+   "imag": 7.143422330155274e-11,
+   "maple_r257_real": -7.8126202540963,
+   "maple_r257_w8_real": -70.0704251598414,
+   "maple_r257_w7_real": 62.2578049057451,
+   "maple_r257_imag": 1.593e-15,
+   "maple_rel_diff": 2.607e-12,
+   "elliptic_rel_12_20": 2.6747483619867227e-13,
+   "trillo": 88.18870674133683,
+   "trillo_err": 0.2958009031091739,
+   "z_score": 0.5151359863441428
+  }
+ ],
+ "artifacts": {
+  "svmpl_mpl": "build/full_solutions/R257_svmpl.mpl",
+  "grades_json_gz": "build/full_solutions/R257_grades.json.gz"
+ }
+}

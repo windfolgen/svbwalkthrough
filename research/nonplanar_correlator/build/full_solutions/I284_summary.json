@@ -1,0 +1,249 @@
+{
+  "index": 284,
+  "status": "SOLVED",
+  "kind": "nuclear_double_split_elliptic",
+  "decomposition": "I284(u, v) = R284_dbl(u, v) + 2*I158(u, v) + (2/(u*v))*I260(1/v, u/v) - (2*v/u)*I49(u, v) - (2/(u*v))*I49(u/v, 1/v) + 2*u*I26(v, u)",
+  "elliptic_primitive": "I26",
+  "remainder_name": "R284_dbl",
+  "space": "2g",
+  "mixed_weight": false,
+  "weights": [
+    8
+  ],
+  "symmetries": {
+    "S": "v"
+  },
+  "sectors": [
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "d**(-2)"
+    ],
+    [
+      8,
+      "v/d**2"
+    ],
+    [
+      8,
+      "u/d**2"
+    ],
+    [
+      8,
+      "1/(d*v - d)"
+    ],
+    [
+      8,
+      "u/(d*u - d)"
+    ],
+    [
+      8,
+      "-u/(d*u - d*v)"
+    ],
+    [
+      8,
+      "1/(d*u - d*v - d)"
+    ],
+    [
+      8,
+      "-v/(d*u - d*v - d)"
+    ],
+    [
+      8,
+      "1/(d*u + d*v - d)"
+    ],
+    [
+      8,
+      "-v/(d*u - d*v + d)"
+    ],
+    [
+      8,
+      "(u*v + u - v**2 + 2*v - 1)/(d**2*v - d**2)"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "d**(-2)",
+    "v/d**2",
+    "u/d**2",
+    "1/(d*v - d)",
+    "u/(d*u - d)",
+    "-u/(d*u - d*v)",
+    "1/(d*u - d*v - d)",
+    "-v/(d*u - d*v - d)",
+    "1/(d*u + d*v - d)",
+    "-v/(d*u - d*v + d)",
+    "(u*v + u - v**2 + 2*v - 1)/(d**2*v - d**2)"
+  ],
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "rem1": 208,
+    "mism": 0,
+    "max_den": 4096
+  },
+  "period_report": {
+    "zeta7": {
+      "method": "box1_2prime_crt",
+      "rem": 0,
+      "max_den": 2
+    },
+    "zeta5": {
+      "method": "box1_2prime_crt",
+      "rem": 0,
+      "max_den": 8
+    },
+    "zeta3": {
+      "method": "exact_2g_3prime_fmpq_rref",
+      "post_div_dim": 27,
+      "n2_rank": 21,
+      "max_den": 128
+    },
+    "zeta3_squared": {
+      "method": "1234_S_v_plus_clean_sector_transport_2prime_crt",
+      "n_clean_sectors": 10,
+      "rem_before_transport": 8,
+      "rem_final": 0,
+      "b_coeffs": [
+        "-27",
+        "9",
+        "0",
+        "-6",
+        "-18",
+        "0",
+        "0",
+        "0"
+      ],
+      "max_den": 1
+    }
+  },
+  "word_counts": {
+    "bare": [
+      1165,
+      727,
+      765,
+      572,
+      631,
+      726,
+      680,
+      573,
+      573,
+      934,
+      573,
+      146
+    ],
+    "zeta3": [
+      93,
+      56,
+      60,
+      44,
+      44,
+      60,
+      47,
+      39,
+      39,
+      71,
+      38,
+      10
+    ],
+    "zeta5": [
+      6,
+      5,
+      5,
+      4,
+      2,
+      4,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "zeta3_squared": [
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 5.4828112512269394e-11,
+    "max_imag": 1.1378138015939383e-16,
+    "s_sym_rel_diff": 4.898909654532151e-18,
+    "elapsed_s": 525.9
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "R284_dbl_real": 12.123607309575334,
+      "R284_dbl_imag": 6.360600388345165e-11,
+      "trillo": 232.6927403344393,
+      "trillo_err": 1.9282539545531368,
+      "R284_dbl_maple_real": 12.123607310240049,
+      "R284_dbl_maple_imag": 2.664433185047116e-17,
+      "R284_dbl_maple_rel_diff": 5.4828112512269394e-11,
+      "I158_maple_real": 137.06923454298428,
+      "I49_uv_maple_real": 97.67461748205145,
+      "I49_s_maple_real": 12.808368658362532,
+      "I260_vu_real": 137.7214450344652,
+      "I260_two_path_diff": 1.688249540165998e-11,
+      "I26_vu_deg16": 94.10828587847932,
+      "I26_vu_deg24": 94.10828587847931,
+      "I26_vu_conv_rel": 1.5100535072493274e-16,
+      "I284_total": 236.04577709035732,
+      "z_score": 1.7388979019078823
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "R284_dbl_real": -75.65089688339964,
+      "R284_dbl_imag": 2.1355105120706166e-11,
+      "trillo": 160.95515762968796,
+      "trillo_err": 1.2373645127648807,
+      "R284_dbl_maple_real": -75.65089688319405,
+      "R284_dbl_maple_imag": 1.1378138015939383e-16,
+      "R284_dbl_maple_rel_diff": 2.7175941546636062e-12,
+      "I158_maple_real": 92.81685192449031,
+      "I49_uv_maple_real": 149.02703110680207,
+      "I49_s_maple_real": 9.929149092452635,
+      "I260_vu_real": 209.29694773030158,
+      "I260_two_path_diff": 6.0822458181064576e-12,
+      "I26_vu_deg16": 85.12743350798841,
+      "I26_vu_deg24": 85.12743350798843,
+      "I26_vu_conv_rel": 1.6693625227017382e-16,
+      "I284_total": 162.08176499384297,
+      "z_score": 0.9104894738233698
+    }
+  ],
+  "maple_max_rel_diff": 5.4828112512269394e-11,
+  "maple_max_imag": 1.1378138015939383e-16,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/I284_svmpl.mpl"
+}

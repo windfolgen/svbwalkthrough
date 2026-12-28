@@ -1,0 +1,485 @@
+{
+  "index": 318,
+  "status": "SOLVED",
+  "kind": "pure_rational",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7,
+    6,
+    5
+  ],
+  "symmetries": {},
+  "sectors": [
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "v/(d*(u + v - 1))"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      7,
+      "1/u"
+    ],
+    [
+      7,
+      "1/v"
+    ],
+    [
+      7,
+      "(1 - v)/(d*u)"
+    ],
+    [
+      7,
+      "(u - v - 1)/(d*v)"
+    ],
+    [
+      6,
+      "1/d"
+    ],
+    [
+      6,
+      "1/u"
+    ],
+    [
+      6,
+      "(1 - v)/(d*u)"
+    ],
+    [
+      5,
+      "1/d"
+    ],
+    [
+      5,
+      "1/u"
+    ],
+    [
+      5,
+      "(1 - v)/(d*u)"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "v/(d*(u + v - 1))",
+    "1/u",
+    "1/v",
+    "(1 - v)/(d*u)",
+    "(u - v - 1)/(d*v)"
+  ],
+  "sector_collapse": {
+    "from_monomial_sectors": 15,
+    "to_physical_sectors": 13,
+    "exact_q_words_verified": 32399,
+    "by_weight": {
+      "8": {
+        "from_sectors": 2,
+        "to_sectors": 2,
+        "words_checked": 23251,
+        "prefactors": [
+          "1/d",
+          "v/(d*(u + v - 1))"
+        ]
+      },
+      "7": {
+        "from_sectors": 5,
+        "to_sectors": 5,
+        "words_checked": 7625,
+        "basis_change": "(1/d)*f0 + ((u+v-1)/(d*u))*f1 == (1/d)*(f0+f1) + ((1-v)/(d*u))*(-f1)",
+        "prefactors": [
+          "1/d",
+          "1/u",
+          "1/v",
+          "(1 - v)/(d*u)",
+          "(u - v - 1)/(d*v)"
+        ]
+      },
+      "6": {
+        "from_sectors": 4,
+        "to_sectors": 3,
+        "words_checked": 1273,
+        "identity": "(1/(d*u))*f + (v/(d*u))*(-f) == ((1 - v)/(d*u))*f",
+        "prefactors": [
+          "1/d",
+          "1/u",
+          "(1 - v)/(d*u)"
+        ]
+      },
+      "5": {
+        "from_sectors": 4,
+        "to_sectors": 3,
+        "words_checked": 250,
+        "identity": "(1/(d*u))*f + (v/(d*u))*(-f) == ((1 - v)/(d*u))*f",
+        "prefactors": [
+          "1/d",
+          "1/u",
+          "(1 - v)/(d*u)"
+        ]
+      }
+    },
+    "minimal_physical_sectors": [
+      [
+        8,
+        "1/d"
+      ],
+      [
+        8,
+        "v/(d*(u + v - 1))"
+      ],
+      [
+        7,
+        "1/d"
+      ],
+      [
+        7,
+        "1/u"
+      ],
+      [
+        7,
+        "1/v"
+      ],
+      [
+        7,
+        "(1 - v)/(d*u)"
+      ],
+      [
+        7,
+        "(u - v - 1)/(d*v)"
+      ],
+      [
+        6,
+        "1/d"
+      ],
+      [
+        6,
+        "1/u"
+      ],
+      [
+        6,
+        "(1 - v)/(d*u)"
+      ],
+      [
+        5,
+        "1/d"
+      ],
+      [
+        5,
+        "1/u"
+      ],
+      [
+        5,
+        "(1 - v)/(d*u)"
+      ]
+    ]
+  },
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "third_prime": 1000037,
+    "rem1": 0,
+    "mism": 0,
+    "max_den": 4096
+  },
+  "period_report": {
+    "zeta3": {
+      "1": 265,
+      "2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "third_prime_5grade_verify": {
+    "prime": 1000037,
+    "n_ray": 8,
+    "slopes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "grades": {
+      "bare": {
+        "poly_lc_all3": true,
+        "ope_checks": 900,
+        "ope_bad": 0,
+        "passed": true
+      },
+      "zeta3": {
+        "pole_bad": 0,
+        "ope_checks": 1080,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta5": {
+        "pole_bad": 0,
+        "ope_checks": 720,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta3_squared": {
+        "pole_bad": 0,
+        "ope_checks": 540,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      },
+      "zeta7": {
+        "pole_bad": 0,
+        "ope_checks": 360,
+        "ope_bad": 0,
+        "poly_bad": 0,
+        "passed": true
+      }
+    }
+  },
+  "maple_3frame_exact": {
+    "passed": true,
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "target_r_ords": [
+      6,
+      6,
+      8
+    ],
+    "series_orders": {
+      "1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          6,
+          6,
+          6
+        ]
+      },
+      "v/(d*(u + v - 1))": {
+        "r_orders": [
+          -2,
+          0,
+          1
+        ],
+        "series_orders": [
+          7,
+          5,
+          6
+        ]
+      },
+      "1/u": {
+        "r_orders": [
+          -2,
+          0,
+          2
+        ],
+        "series_orders": [
+          7,
+          5,
+          5
+        ]
+      },
+      "1/v": {
+        "r_orders": [
+          0,
+          -2,
+          2
+        ],
+        "series_orders": [
+          5,
+          7,
+          5
+        ]
+      },
+      "(1 - v)/(d*u)": {
+        "r_orders": [
+          -2,
+          -1,
+          1
+        ],
+        "series_orders": [
+          7,
+          6,
+          6
+        ]
+      },
+      "(u - v - 1)/(d*v)": {
+        "r_orders": [
+          -1,
+          -2,
+          2
+        ],
+        "series_orders": [
+          6,
+          7,
+          5
+        ]
+      }
+    },
+    "diffs": {
+      "2": {
+        "1234_N5": "0",
+        "1234_ord": "6",
+        "1432_N5": "0",
+        "1432_ord": "6",
+        "1324_N5": "0",
+        "1324_ord": "8"
+      },
+      "3": {
+        "1234_N5": "0",
+        "1234_ord": "6",
+        "1432_N5": "0",
+        "1432_ord": "6",
+        "1324_N5": "0",
+        "1324_ord": "8"
+      },
+      "5": {
+        "1234_N5": "0",
+        "1234_ord": "6",
+        "1432_N5": "0",
+        "1432_ord": "6",
+        "1324_N5": "0",
+        "1324_ord": "8"
+      }
+    },
+    "elapsed_s": 604.2
+  },
+  "word_counts": {
+    "bare": [
+      504,
+      934,
+      196,
+      222,
+      59,
+      192,
+      97,
+      50,
+      71,
+      48,
+      10,
+      12,
+      8
+    ],
+    "zeta3": [
+      51,
+      71,
+      19,
+      17,
+      8,
+      14,
+      12,
+      5,
+      5,
+      4,
+      2,
+      1,
+      1
+    ],
+    "zeta5": [
+      4,
+      0,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 7.343519337957232e-14,
+    "max_imag": 2.885640940959968e-18,
+    "py_max_imag": 8.094200491685316e-12,
+    "elapsed_s": 121.5
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": 239.95933061369186,
+      "imag": -8.094200491685316e-12,
+      "trillo": 239.9970635179589,
+      "trillo_err": 0.39357629769922,
+      "maple_real": 239.95933061370948,
+      "maple_imag": -6.414882018100277e-19,
+      "maple_rel_diff": 7.343519337957232e-14,
+      "z_score": -0.09587189185427074
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": 182.26554295292675,
+      "imag": -6.097324387155756e-13,
+      "trillo": 182.29996523158172,
+      "trillo_err": 0.27653009191681543,
+      "maple_real": 182.26554295292067,
+      "maple_imag": 2.885640940959968e-18,
+      "maple_rel_diff": 3.337024497097351e-14,
+      "z_score": -0.12447932310892648
+    }
+  ],
+  "maple_max_rel_diff": 7.343519337957232e-14,
+  "maple_max_imag": 2.885640940959968e-18,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/I318_svmpl.mpl",
+  "verified_4way": true
+}

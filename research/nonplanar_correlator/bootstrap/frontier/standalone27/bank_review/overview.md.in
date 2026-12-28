@@ -1,0 +1,42 @@
+# Nonplanar four-loop integral bank
+
+Every index in the [122-integral survey](../../bootstrap/all_122_ls_v3_complete.json) has a formula package here. Three additional integrals support the decompositions. The survey supplies the list of indices. Its progress counts are historical.
+
+Use the **integral number** to open the graph summary and the **expression name** to open the Maple source. The [machine-readable catalogue](catalogue.json) includes both graph and kernel coordinates, numerical replays, per-archive checks and SHA-256 hashes. The [verification guide](../../bootstrap/frontier/standalone27/bank_review/README.md) explains the checks and how to export Maple files with local import paths.
+
+## Reading a package
+
+| Role | How to get the graph |
+|---|---|
+| Direct or factorized | Evaluate the expression at the indicated ratios. I269 uses a two-loop tensor factorization. |
+| Remainder | Apply the subtraction or recombination in the summary, including the prescribed changes of variables. |
+| Onefold | Integrate along the Euclidean ray in the I33 or I34 formula. |
+| Kernel | Use the I58 or I145 quadrature with its boundary term. |
+| Coupled | I302 uses A302. I337 uses A302 and R302. |
+| Bridge | I355 combines the direct bridge with the algebraic term and crossed I231 and I90 contributions. |
+
+I234 exchanges the two graph ratios. I297, I302 and I337 use the graph point `(u/v,1/v)` for a formula evaluated at `(u,v)`. I231 has a separate [evaluation helper](I231_eval_helpers.mpl). A dash in the archive column marks the three special representations without a graded file.
+
+## Checks and limits
+
+The review covered 125 summaries, 126 Maple sources and 122 compressed grade archives. The exact checks cover 7,301,066 native word coefficients in 121 archives and all 840 graded Maple numerator groups. I146 has only the projected data. I257 has native words without the generating differential systems.
+
+All 251 stored benchmark rows were checked. The largest scaled formula difference was 2.11 × 10⁻⁷ for I34, an absolute quadrature difference of 0.00000660. Every other case was below 2.1 × 10⁻¹⁰ on that scale. Assembly checks reuse recorded subintegral values. I58 and I145 also have fresh quadratures with the I145 finite-endpoint data retained. These checks support the formulas within their stated bootstrap assumptions. Completeness of each ansatz and an integral-level derivation remain separate questions.
+
+The original files are preserved, including seven summaries without an explicit status field (I171, I177, I239, I270, I272, I295 and I336).
+
+### Direct graph repeats
+
+Deviations are the assembled value minus the Trillo mean, divided by its quoted error. Six stored benchmark rows had absolute deviations of at least three. Two further checks cover prior discrepancies for [I346](I346_summary.json) and [I361](I361_summary.json) in separate runs. Each fresh estimate uses 400,000 samples with a new seed. The catalogue keeps each result separately. The quoted errors describe statistical estimates.
+
+{{REPEATS}}
+
+## Survey in numerical order
+
+The last column gives the largest absolute deviation in the stored benchmark rows. Bold values identify the original outliers.
+
+{{INVENTORY}}
+
+## Additional integrals
+
+{{AUXILIARY}}

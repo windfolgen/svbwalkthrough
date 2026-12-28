@@ -1,0 +1,187 @@
+{
+  "index": 301,
+  "status": "SOLVED",
+  "kind": "algebraic_subtraction",
+  "decomposition": "I301(u, v) = R301(u, v) - ((1 + u - v)/u) * I34(v, u)",
+  "algebraic_primitive": "I34",
+  "algebraic_primitive_file": "I34_onefold.mpl",
+  "remainder_name": "R301",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7
+  ],
+  "symmetries": {
+    "C": "u"
+  },
+  "sectors": [
+    [
+      7,
+      "u/d"
+    ],
+    [
+      7,
+      "-1/(d*u)"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      7,
+      "v/d"
+    ],
+    [
+      7,
+      "-v/(d*u)"
+    ],
+    [
+      7,
+      "1"
+    ],
+    [
+      7,
+      "1/u"
+    ],
+    [
+      8,
+      "1/d"
+    ]
+  ],
+  "prefactors": [
+    "u/d",
+    "-1/(d*u)",
+    "1/d",
+    "v/d",
+    "-v/(d*u)",
+    "1",
+    "1/u"
+  ],
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "rem1": 0,
+    "mism": 0,
+    "max_den": 1024
+  },
+  "period_report": {
+    "zeta3": {
+      "1": 136,
+      "2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      156,
+      119,
+      117,
+      156,
+      119,
+      172,
+      91,
+      307
+    ],
+    "zeta3": [
+      8,
+      11,
+      13,
+      8,
+      11,
+      6,
+      11,
+      33
+    ],
+    "zeta5": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 5.94381782405453e-14,
+    "max_imag": 1.4055595098860187e-18,
+    "c_sym_abs_diff": 1.2370855682015378e-18,
+    "c_sym_rel_diff": 2.1845419934106365e-20,
+    "elapsed_s": 1323.0
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "R301_real": 188.76352906513702,
+      "R301_imag": 1.658575378513531e-11,
+      "trillo": 103.76395420461833,
+      "trillo_err": 0.1201744959326601,
+      "R301_maple_real": 188.76352906513623,
+      "R301_maple_imag": 1.4055595098860187e-18,
+      "R301_maple_rel_diff": 4.2158984205932305e-15,
+      "I34_vu_GL12": 28.343336239073132,
+      "I34_vu_GL22": 28.34333114789844,
+      "alg_part_GL12": -85.0300087172194,
+      "alg_part_GL22": -85.02999344369532,
+      "alg_part_imag": 1.7488705937040473e-13,
+      "alg_conv_rel": 1.7962513539066786e-07,
+      "I301_total": 103.73353562144091,
+      "z_score": -0.2531201228792093
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "R301_real": 146.7989944076298,
+      "R301_imag": -2.5518222638904866e-12,
+      "trillo": 71.47102309055558,
+      "trillo_err": 0.16149326935315164,
+      "R301_maple_real": 146.79899440763853,
+      "R301_maple_imag": -2.7947347949601177e-19,
+      "R301_maple_rel_diff": 5.94381782405453e-14,
+      "I34_vu_GL12": 34.8358175537232,
+      "I34_vu_GL22": 34.835813152664834,
+      "alg_part_GL12": -75.47760469973362,
+      "alg_part_GL22": -75.47759516410714,
+      "alg_part_imag": 3.28224847546254e-14,
+      "alg_conv_rel": 1.2633717932276653e-07,
+      "I301_total": 71.32139924353139,
+      "z_score": -0.9265020618103409
+    }
+  ],
+  "maple_max_rel_diff": 5.94381782405453e-14,
+  "maple_max_imag": 1.4055595098860187e-18,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/R301_svmpl.mpl"
+}

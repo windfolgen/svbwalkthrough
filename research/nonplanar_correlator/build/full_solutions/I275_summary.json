@@ -1,0 +1,207 @@
+{
+  "index": 275,
+  "status": "SOLVED",
+  "kind": "algebraic_subtraction_split",
+  "decomposition": "I275(u, v) = R275_clean(u, v) + I137(u, v) + I136(u, v) - (1/u^2)*I33(1/u, v/u) - (v/u^2)*I33(v/u, 1/u)",
+  "algebraic_primitive": "I33",
+  "algebraic_primitive_file": "I33_onefold.mpl",
+  "remainder_name": "R275",
+  "space": "2g",
+  "mixed_weight": false,
+  "weights": [
+    8
+  ],
+  "symmetries": {
+    "S": "v"
+  },
+  "sectors": [
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "(u - v + 1)/d**2"
+    ],
+    [
+      8,
+      "(u + v - 1)/d**2"
+    ],
+    [
+      8,
+      "(-u + v + 1)/d**2"
+    ],
+    [
+      8,
+      "v/(d*v - d)"
+    ],
+    [
+      8,
+      "u/(d*u - d)"
+    ],
+    [
+      8,
+      "-u/(d*u - d*v)"
+    ],
+    [
+      8,
+      "(u*v + u - v**2 + 2*v - 1)/(d**2*v - d**2)"
+    ],
+    [
+      8,
+      "1/(d*u + d*v - d)"
+    ],
+    [
+      8,
+      "-v/(d*u - d*v + d)"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "(u - v + 1)/d**2",
+    "(u + v - 1)/d**2",
+    "(-u + v + 1)/d**2",
+    "v/(d*v - d)",
+    "u/(d*u - d)",
+    "-u/(d*u - d*v)",
+    "(u*v + u - v**2 + 2*v - 1)/(d**2*v - d**2)",
+    "1/(d*u + d*v - d)",
+    "-v/(d*u - d*v + d)"
+  ],
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "rem1": 339,
+    "mism": 0,
+    "max_den": 8192
+  },
+  "period_report": {
+    "zeta3": {
+      "1": 294,
+      "2": 26,
+      "joint_box2": 0
+    },
+    "zeta5": {
+      "1": 0
+    },
+    "zeta3_squared": {
+      "1": 0
+    },
+    "zeta7": {
+      "1": 0
+    }
+  },
+  "word_counts": {
+    "bare": [
+      1218,
+      616,
+      529,
+      635,
+      679,
+      753,
+      629,
+      146,
+      934,
+      573
+    ],
+    "zeta3": [
+      93,
+      48,
+      41,
+      53,
+      52,
+      62,
+      48,
+      10,
+      71,
+      38
+    ],
+    "zeta5": [
+      0,
+      4,
+      4,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta3_squared": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "maple_verify": {
+    "max_rel_diff": 1.6289921001503648e-12,
+    "max_imag": 9.006814249422831e-13,
+    "s_sym_rel_diff": 4.427731141502784e-20,
+    "elapsed_s": 1101.4
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "R275_clean_real": 188.1485111721938,
+      "R275_clean_imag": 1.293073937708415e-10,
+      "trillo": 189.55702678952312,
+      "trillo_err": 0.6664474821254736,
+      "R275_clean_maple_real": 188.14851117202815,
+      "R275_clean_maple_imag": -3.788822946206356e-18,
+      "R275_clean_maple_rel_diff": 8.803775354296843e-13,
+      "I137_maple_real": 105.69210085912631,
+      "I136_maple_real": 119.85039429614065,
+      "R275_maple_real": 413.6910063272951,
+      "alg_part_GL12": -223.32461511792133,
+      "alg_part_GL22": -223.3256168321936,
+      "alg_conv_rel": 4.485442765017994e-06,
+      "I275_total": 190.3653894951015,
+      "z_score": 1.2129428458493254
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "R275_clean_real": 110.33748439970414,
+      "R275_clean_imag": 1.9204969191526703e-11,
+      "trillo": 160.31767900394655,
+      "trillo_err": 1.454298379974204,
+      "R275_clean_maple_real": 110.33748439988388,
+      "R275_clean_maple_imag": -6.308159570868966e-18,
+      "R275_clean_maple_rel_diff": 1.6289921001503648e-12,
+      "I137_maple_real": 93.11913714321817,
+      "I136_maple_real": 93.1203082626765,
+      "R275_maple_real": 296.57692980577855,
+      "alg_part_GL12": -136.6722696712062,
+      "alg_part_GL22": -136.6701590730997,
+      "alg_conv_rel": 1.5443006145685683e-05,
+      "I275_total": 159.90677073267884,
+      "z_score": -0.28254743106775904
+    }
+  ],
+  "maple_max_rel_diff": 1.6289921001503648e-12,
+  "maple_max_imag": 9.006814249422831e-13,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/full_solutions/R275_svmpl.mpl"
+}

@@ -1,0 +1,65 @@
+{
+  "index": 269,
+  "status": "SOLVED",
+  "kind": "factorized_2loop_pv_svmpl",
+  "mixed_weight": true,
+  "space": "0",
+  "weights": [
+    8,
+    7,
+    6
+  ],
+  "max_d_pole_order": 6,
+  "symmetries": {
+    "W": "1",
+    "C": "u",
+    "S": "v"
+  },
+  "method": "Exact 2-loop Passarino-Veltman tensor factorization of D(5,7)*D(6,8) with cross-numerator x_58^2*x_67^2 + HyperlogProcedures 0.8",
+  "unique_svmpl_words": {
+    "total": 230,
+    "bare_w8": 200,
+    "zeta3_w4_w5": 28,
+    "zeta3_squared_w0_w1_w2": 2
+  },
+  "verification": {
+    "litered2_N4_mismatches": "0/15 monomials (all 45 exact rational/log/zeta terms)",
+    "angular_p0_N28_mismatches": "0/348 (deg 0..28, log^4 & log^3, 6 slopes)",
+    "angular_p1_N23_mismatches": "0/288 (deg 0..23, log^4 & log^3, 6 slopes)",
+    "s3_symmetry": "exact W=1, C=u, S=v"
+  },
+  "maple_max_rel_diff": 0.0,
+  "maple_max_imag": 1.9713733211817346e-27,
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "real": 143.7701028344817,
+      "imag": 0.0,
+      "maple_real": 143.7701028344817,
+      "maple_imag": 0.0,
+      "maple_rel_diff": 0.0,
+      "direct_4d_mc": 141.85181,
+      "direct_4d_mc_err": 1.91249,
+      "direct_4d_mc_z_score": 1.003,
+      "trillo": 139.61444149368947,
+      "trillo_err": 1.2733572387594727,
+      "z_score": 3.2635471133306946
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "real": 127.45335293632293,
+      "imag": 0.0,
+      "maple_real": 127.45335293632293,
+      "maple_imag": 1.9713733211817346e-27,
+      "maple_rel_diff": 0.0,
+      "direct_4d_mc": 124.48733,
+      "direct_4d_mc_err": 2.26381,
+      "direct_4d_mc_z_score": 1.31,
+      "trillo": 123.71680281117547,
+      "trillo_err": 1.2276393268630856,
+      "z_score": 3.0436872160940345
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+ "index": 57,
+ "status": "SOLVED",
+ "kind": "elliptic_subtraction",
+ "decomposition": "I57(u, v) = (v / 2) * I26(u, v) + R57(u, v)",
+ "elliptic_primitive": "I26",
+ "elliptic_prefactor": "v / 2",
+ "remainder_name": "R57",
+ "remainder_space": "2",
+ "remainder_mpl": "R57_svmpl.mpl",
+ "prefactors": [
+  "1/d"
+ ],
+ "weight7": {},
+ "symbol_ranks": {
+  "divisors": [
+   0,
+   0
+  ],
+  "1234": [
+   116,
+   116
+  ],
+  "1432": [
+   189,
+   189
+  ],
+  "1324": [
+   230,
+   230
+  ]
+ },
+ "z3_coupled_box": null,
+ "period_report": {
+  "zeta3": {
+   "w8_b1": 66,
+   "w8_b2": 0
+  },
+  "zeta5": {
+   "w8_b1": 0
+  },
+  "zeta3_squared": {
+   "w8_b1": 0
+  },
+  "zeta7": {
+   "w8_b1": 0
+  }
+ },
+ "svmpl_word_counts": {
+  "bare": [
+   319
+  ],
+  "zeta3": [
+   27
+  ],
+  "zeta5": [
+   2
+  ],
+  "zeta3_squared": [
+   0
+  ],
+  "zeta7": [
+   1
+  ]
+ },
+ "maple_verify": {
+  "max_rel_diff": 1.2987921529607834e-14,
+  "max_imag": 1.255635283505734e-19,
+  "passed": true
+ },
+ "evals": [
+  {
+   "u": 0.3,
+   "v": 0.4,
+   "I26_deg16": 102.19373668758672,
+   "I26_deg20": 102.19373668758672,
+   "I26_conv_rel": 0.0,
+   "elliptic_part": 20.438747337517345,
+   "R57_real": 73.30867096386523,
+   "R57_imag": -3.6793479250022995e-12,
+   "R57_maple_real": 73.30867096386618,
+   "R57_maple_imag": -1.255635283505734e-19,
+   "R57_maple_rel_diff": 1.2987921529607834e-14,
+   "I57_total": 93.74741830138257,
+   "trillo": 93.62564164887186,
+   "trillo_err": 0.04921002724718884,
+   "z_score": 2.474630869416159,
+   "trillo_samples": 600000
+  },
+  {
+   "u": 0.6,
+   "v": 0.3,
+   "I26_deg16": 69.7061512451703,
+   "I26_deg20": 69.70615124517029,
+   "I26_conv_rel": 2.038680153953648e-16,
+   "elliptic_part": 10.455922686775542,
+   "R57_real": 54.87676240237555,
+   "R57_imag": 7.646618098709154e-13,
+   "R57_maple_real": 54.87676240237593,
+   "R57_maple_imag": 8.327840135560943e-20,
+   "R57_maple_rel_diff": 6.9919044147881765e-15,
+   "I57_total": 65.33268508915108,
+   "trillo": 65.28780950447886,
+   "trillo_err": 0.01783443972139035,
+   "z_score": 2.5162318173866334,
+   "trillo_samples": 600000
+  }
+ ]
+}
