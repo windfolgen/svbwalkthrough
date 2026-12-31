@@ -1,0 +1,239 @@
+{
+  "index": 343,
+  "status": "SOLVED",
+  "verified_4way": true,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/wave_upgrade/independent_bank/I343_R_clean_svmpl.mpl",
+  "remainder_name": "F_343",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    6,
+    7,
+    8
+  ],
+  "symmetry": {
+    "S": "v"
+  },
+  "symmetries": {
+    "S": "v"
+  },
+  "mus": {
+    "1234": 0,
+    "1432": 0,
+    "1324": 1
+  },
+  "formula": "I_343(u, v) = u*I_145(u, v) + u*I_145(v, u) + (u/v^2)*I_145(u/v, 1/v) - 3*u*I_26(v, u) - (2/u)*(I_33(1/u, v/u) + I_33(v/u, 1/u)) + F_343(u, v)",
+  "pure_i26_i33_formula": "I_343(u, v) = u*E_tilde_145[I_26](u, v) + u*E_tilde_145[I_26](v, u) + (u/v^2)*E_tilde_145[I_26](u/v, 1/v) - 3*u*I_26(v, u) - (2/u)*(I_33(1/u, v/u) + I_33(v/u, 1/u)) + F_343(u, v) + U_145(u, v) + (u/v)*U_145(v, u) + (1/v)*U_145(u/v, 1/v)",
+  "sectors": [
+    [
+      6,
+      "1/d"
+    ],
+    [
+      6,
+      "(1 - v)/(d*u)"
+    ],
+    [
+      6,
+      "1/u"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      7,
+      "(1 - v)/(d*u)"
+    ],
+    [
+      7,
+      "1/u"
+    ],
+    [
+      7,
+      "1/(d*v - d)"
+    ],
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "u/d"
+    ],
+    [
+      8,
+      "-u/(d*v)"
+    ],
+    [
+      8,
+      "1/(d*u - d)"
+    ],
+    [
+      8,
+      "-v/(d*u - d*v)"
+    ],
+    [
+      8,
+      "u/(d*v - d)"
+    ]
+  ],
+  "prefactors": [
+    "1/d",
+    "(1 - v)/(d*u)",
+    "1/u",
+    "1/d",
+    "(1 - v)/(d*u)",
+    "1/u",
+    "1/(d*v - d)",
+    "1/d",
+    "u/d",
+    "-u/(d*v)",
+    "1/(d*u - d)",
+    "-v/(d*u - d*v)",
+    "u/(d*v - d)"
+  ],
+  "prefactors_grouped": [
+    "1/d",
+    "(1 - v)/(d*u)",
+    "1/u",
+    "1/(d*v - d)",
+    "u/d",
+    "-u/(d*v)",
+    "1/(d*u - d)",
+    "-v/(d*u - d*v)",
+    "u/(d*v - d)"
+  ],
+  "n_sectors": 13,
+  "n_grouped_prefactors": 9,
+  "q_rank_by_weight": {
+    "6": 3,
+    "7": 4,
+    "8": 6
+  },
+  "period_only_sectors": 0,
+  "grades": {
+    "bare": {
+      "ok": true,
+      "active": 13,
+      "total_words": 108772,
+      "dens": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        8192
+      ],
+      "all_pow2": true
+    },
+    "zeta3": {
+      "ok": true,
+      "active": 13,
+      "total_words": 5826,
+      "dens": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "all_pow2": true
+    },
+    "zeta5": {
+      "ok": true,
+      "active": 7,
+      "total_words": 134,
+      "dens": [
+        1,
+        2,
+        4
+      ],
+      "all_pow2": true
+    },
+    "zeta3_squared": {
+      "ok": true,
+      "active": 3,
+      "total_words": 14,
+      "dens": [
+        1,
+        2
+      ],
+      "all_pow2": true
+    },
+    "zeta7": {
+      "ok": true,
+      "active": 0,
+      "total_words": 0,
+      "dens": [],
+      "all_pow2": true
+    }
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "F_343_real": 277.42755557879116,
+      "F_343_imag": -2.1549800537164928e-11,
+      "F_343_maple_real": 277.4275555787476,
+      "F_343_maple_imag": 5.403844614152614e-16,
+      "maple_vs_gpl_rel": 1.5694929350671353e-13,
+      "T145_GL64": 139.65670837191936,
+      "T145_GL48_vs_64_rel": 5.37269664815854e-13,
+      "T145_form1_vs_2_rel": 1.1803651727014833e-14,
+      "T26_GL64": -84.69745729062767,
+      "I26_vu_GL48_vs_64_rel": 4.530160521748181e-16,
+      "I33_1u_vu_GL64": 15.987281771821648,
+      "I33_vu_1u_GL64": 10.280037461628131,
+      "I33_GL48_vs_64_rel": 5.67246741936457e-09,
+      "T33_total": -175.11546155633187,
+      "I343_total": 157.27134510370746,
+      "trillo_value": 156.6824586934639,
+      "trillo_error": 0.3884488213483794,
+      "trillo_z_score": 1.5159948437980177
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "F_343_real": 306.0459143660586,
+      "F_343_imag": -9.838021330598396e-12,
+      "F_343_maple_real": 306.0459143660188,
+      "F_343_maple_imag": -3.868414856311575e-16,
+      "maple_vs_gpl_rel": 1.3001445644191112e-13,
+      "T145_GL64": 213.72852505685162,
+      "T145_GL48_vs_64_rel": 1.170227712566799e-13,
+      "T145_form1_vs_2_rel": 3.626376104739566e-13,
+      "T26_GL64": -153.2293803143757,
+      "I26_vu_GL48_vs_64_rel": 3.3387250454035514e-16,
+      "I33_1u_vu_GL64": 42.07941951341629,
+      "I33_vu_1u_GL64": 23.73929914833589,
+      "I33_GL48_vs_64_rel": 1.0677285383497094e-08,
+      "T33_total": -219.39572887250725,
+      "I343_total": 147.14933023598746,
+      "trillo_value": 146.14331113230142,
+      "trillo_error": 0.6279897788071676,
+      "trillo_z_score": 1.601967321183032
+    }
+  ],
+  "maple_numeric": {
+    "max_rel_vs_gpl": 1.5694929350671353e-13,
+    "max_imag": 5.403844614152614e-16,
+    "s_eq_v_rel_err": 1.770438580036424e-16,
+    "elapsed_s": 413.64
+  },
+  "trillo_verified": true,
+  "total_elapsed_s": 1145.21,
+  "peak_rss_gib": 4.01
+}

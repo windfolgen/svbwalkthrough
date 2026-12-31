@@ -1,0 +1,759 @@
+{
+  "index": 238,
+  "status": "SOLVED",
+  "kind": "elliptic_2nd_kind_differential_operator_split",
+  "curve": "E_{I26}(u/v^2)",
+  "formula": "I238(u, v) = (1/2)*E_tilde_145[I26](u, v) - I26(u, v) + R_238_clean(u, v)",
+  "diff_formula": "2*F238_tilde(u, v) = 2*u*I238(u, v) - u*I145(u, v) + 2*u*I26(u, v) = 2*u*R_238_clean(u, v) - U_145(u, v)",
+  "E_tilde_uv": "((1 - u)*(2 + 2*u - 3*v)/2)*d_u I26 - (v*(2*u^2 - 3*u*v + 16*u - v^2 + 3*v - 2)/(4*u))*d_v I26 - ((6*u^2 - 7*u*v + 4*u - 2*v^2 + 5*v - 2)/(4*u))*I26",
+  "elliptic_primitive": "I26",
+  "remainder_name": "R_238_clean",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "symmetries": {},
+  "sectors": [
+    [
+      5,
+      "(1 - v)/(d*u)"
+    ],
+    [
+      5,
+      "1/d"
+    ],
+    [
+      5,
+      "1/u"
+    ],
+    [
+      6,
+      "(1 - v)/(d*u)"
+    ],
+    [
+      6,
+      "1/d"
+    ],
+    [
+      6,
+      "1/u"
+    ],
+    [
+      7,
+      "1/(d*u)"
+    ],
+    [
+      7,
+      "v/(d*u)"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      7,
+      "(u - v - 1)/(d*v)"
+    ],
+    [
+      7,
+      "1/u"
+    ],
+    [
+      7,
+      "1/v"
+    ],
+    [
+      8,
+      "1/(d*u)"
+    ],
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "(u - v + 1)/(d*u)"
+    ]
+  ],
+  "prefactors": [
+    "(1 - v)/(d*u)",
+    "1/d",
+    "1/u",
+    "(1 - v)/(d*u)",
+    "1/d",
+    "1/u",
+    "1/(d*u)",
+    "v/(d*u)",
+    "1/d",
+    "(u - v - 1)/(d*v)",
+    "1/u",
+    "1/v",
+    "1/(d*u)",
+    "1/d",
+    "(u - v + 1)/(d*u)"
+  ],
+  "prefactors_grouped": [
+    "1/u",
+    "1/v",
+    "1/d",
+    "1/(d*u)",
+    "v/(d*u)",
+    "(u - v - 1)/(d*v)"
+  ],
+  "crt_verification": {
+    "mism": 0,
+    "n_nz_crt": 875,
+    "max_den": 4096,
+    "max_abs_num": 1177,
+    "all_pow2": true,
+    "q_rank": 14,
+    "q_rank_by_W": {
+      "5": 3,
+      "6": 3,
+      "7": 5,
+      "8": 3
+    }
+  },
+  "r238_q_rank": 15,
+  "r238_q_rank_by_W": {
+    "5": 3,
+    "6": 3,
+    "7": 6,
+    "8": 3
+  },
+  "period_report": {
+    "bare": {
+      "ok": true,
+      "total_words": 73970,
+      "per_sector_words": [
+        120,
+        120,
+        130,
+        607,
+        606,
+        680,
+        3666,
+        3598,
+        4314,
+        2505,
+        3487,
+        1109,
+        24330,
+        4660,
+        24038
+      ],
+      "dens": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        8192
+      ],
+      "all_pow2": true
+    },
+    "zeta3": {
+      "ok": true,
+      "total_words": 3751,
+      "per_sector_words": [
+        8,
+        8,
+        8,
+        32,
+        32,
+        33,
+        209,
+        198,
+        207,
+        128,
+        163,
+        64,
+        1221,
+        320,
+        1120
+      ],
+      "dens": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "all_pow2": true
+    },
+    "zeta5": {
+      "ok": true,
+      "total_words": 16,
+      "per_sector_words": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      "dens": [
+        16
+      ],
+      "all_pow2": true
+    },
+    "zeta3_squared": {
+      "ok": true,
+      "total_words": 0,
+      "per_sector_words": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dens": [],
+      "all_pow2": true
+    },
+    "zeta7": {
+      "ok": true,
+      "total_words": 0,
+      "per_sector_words": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dens": [],
+      "all_pow2": true
+    }
+  },
+  "word_counts": {
+    "bare": [
+      120,
+      120,
+      130,
+      607,
+      606,
+      680,
+      3666,
+      3598,
+      4314,
+      2505,
+      3487,
+      1109,
+      24330,
+      4660,
+      24038
+    ],
+    "zeta3": [
+      8,
+      8,
+      8,
+      32,
+      32,
+      33,
+      209,
+      198,
+      207,
+      128,
+      163,
+      64,
+      1221,
+      320,
+      1120
+    ],
+    "zeta5": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      16,
+      0
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "p2_5grade_verify": {
+    "f238_clean": {
+      "prime": 1000037,
+      "label": "F238",
+      "grades": {
+        "bare": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 300,
+          "ope_bad": 0,
+          "pole_bad": 0,
+          "poly_bad": 0
+        },
+        "zeta3": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 300,
+          "ope_bad": 0,
+          "pole_bad": 0,
+          "poly_bad": 0
+        },
+        "zeta5": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 240,
+          "ope_bad": 0,
+          "pole_bad": 0,
+          "poly_bad": 0
+        },
+        "zeta3_squared": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 180,
+          "ope_bad": 0,
+          "pole_bad": 0,
+          "poly_bad": 0
+        },
+        "zeta7": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 120,
+          "ope_bad": 0,
+          "pole_bad": 0,
+          "poly_bad": 0
+        }
+      },
+      "total_ope_checks": 1140,
+      "ok": true
+    },
+    "tilde": {
+      "prime": 1000037,
+      "label": "T238",
+      "grades": {
+        "bare": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 270,
+          "ope_bad": 0,
+          "pole_bad": 0,
+          "poly_bad": 0
+        },
+        "zeta3": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 270,
+          "ope_bad": 0,
+          "pole_bad": 0,
+          "poly_bad": 0
+        },
+        "zeta5": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 216,
+          "ope_bad": 0,
+          "pole_bad": 0,
+          "poly_bad": 0
+        },
+        "zeta3_squared": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 162,
+          "ope_bad": 0,
+          "pole_bad": 0,
+          "poly_bad": 0
+        },
+        "zeta7": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 108,
+          "ope_bad": 0,
+          "pole_bad": 0,
+          "poly_bad": 0
+        }
+      },
+      "total_ope_checks": 1026,
+      "ok": true
+    },
+    "unseen_holdouts_p2": {
+      "ok": true,
+      "prime": 1000037,
+      "tilde_unseen_ang_eq": 0,
+      "tilde_unseen_ang_nz": 0,
+      "rad288_ray43_ok": null,
+      "tilde_cold_haar_nz": 24,
+      "u145_cold_1432_nz": 6,
+      "total_nonzero_passed": 30
+    },
+    "ok": true
+  },
+  "maple_3frame_exact": {
+    "ok": true,
+    "target_r_ords": {
+      "1234": 4,
+      "1432": 3,
+      "1324": 3
+    },
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "parsed": {
+      "1234": {
+        "2": {
+          "diff": "0",
+          "ord": "4"
+        },
+        "3": {
+          "diff": "0",
+          "ord": "4"
+        },
+        "5": {
+          "diff": "0",
+          "ord": "4"
+        }
+      },
+      "1432": {
+        "2": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "3": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "5": {
+          "diff": "0",
+          "ord": "3"
+        }
+      },
+      "1324": {
+        "2": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "3": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "5": {
+          "diff": "0",
+          "ord": "3"
+        }
+      }
+    },
+    "order_table": {
+      "1": {
+        "min_r_ord": [
+          0,
+          0,
+          0
+        ],
+        "series_ord": [
+          4,
+          4,
+          4
+        ]
+      },
+      "u/v": {
+        "min_r_ord": [
+          2,
+          -2,
+          0
+        ],
+        "series_ord": [
+          4,
+          5,
+          4
+        ]
+      },
+      "u/d": {
+        "min_r_ord": [
+          1,
+          -1,
+          -1
+        ],
+        "series_ord": [
+          4,
+          4,
+          4
+        ]
+      },
+      "1/d": {
+        "min_r_ord": [
+          -1,
+          -1,
+          1
+        ],
+        "series_ord": [
+          5,
+          4,
+          4
+        ]
+      },
+      "v/d": {
+        "min_r_ord": [
+          -1,
+          1,
+          -1
+        ],
+        "series_ord": [
+          5,
+          4,
+          4
+        ]
+      },
+      "(u**2 - u*v - u)/(d*v)": {
+        "min_r_ord": [
+          1,
+          -2,
+          0
+        ],
+        "series_ord": [
+          4,
+          5,
+          4
+        ]
+      }
+    },
+    "elapsed_s": 251.12
+  },
+  "maple_verify": {
+    "max_rel_diff": 6.816153447733956e-14,
+    "max_imag": 1.7307852962956947e-14,
+    "elapsed_s": 425.96
+  },
+  "i26_gl_and_trillo": {
+    "p7_ref_047_093": -24.5451304654663,
+    "i26_ref_03_04": 102.19373668758354,
+    "points": [
+      {
+        "u": 0.3,
+        "v": 0.4,
+        "I26_GL64": 102.19373668758354,
+        "I26_GL48_vs_64_rel": 1.3905798120139207e-16,
+        "E_tilde_form1": -28.456072180917147,
+        "E_tilde_form2": -28.456072180886558,
+        "E_tilde_GL48_vs_64_rel": 9.66231795033585e-12,
+        "E_tilde_form1_vs_2_rel": 1.0749503508435122e-12,
+        "I238_total": 132.40015085944222,
+        "trillo_z_score": 1.0477876355399551
+      },
+      {
+        "u": 0.6,
+        "v": 0.3,
+        "I26_GL64": 69.70615124516716,
+        "I26_GL48_vs_64_rel": 2.0386801539537394e-16,
+        "E_tilde_form1": -22.302126873231998,
+        "E_tilde_form2": -22.30212687323357,
+        "E_tilde_GL48_vs_64_rel": 1.4923160437647347e-12,
+        "E_tilde_form1_vs_2_rel": 7.041030010076993e-14,
+        "I238_total": 123.87789636486964,
+        "trillo_z_score": 1.4047165338635772
+      }
+    ],
+    "wrong_coeff_controls": {
+      "0.0_-1.0": {
+        "z_scores": [
+          95.59178323895033,
+          59.38332229691362
+        ],
+        "max_abs_z": 95.59178323895033,
+        "rejected": true
+      },
+      "0.25_-1.0": {
+        "z_scores": [
+          48.31978543724524,
+          30.394019415388563
+        ],
+        "max_abs_z": 48.31978543724524,
+        "rejected": true
+      },
+      "1.0_-1.0": {
+        "z_scores": [
+          -93.49620796787042,
+          -56.57388922918639
+        ],
+        "max_abs_z": 93.49620796787042,
+        "rejected": true
+      },
+      "0.5_0.0": {
+        "z_scores": [
+          680.11580030148,
+          363.83341988357216
+        ],
+        "max_abs_z": 680.11580030148,
+        "rejected": true
+      },
+      "0.5_1.0": {
+        "z_scores": [
+          1359.1838129674204,
+          726.2621232332808
+        ],
+        "max_abs_z": 1359.1838129674204,
+        "rejected": true
+      }
+    }
+  },
+  "i26_trillo_elapsed_s": 3.54,
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "R_clean_real": 248.82192363747765,
+      "R_clean_imag": 6.237241100224074e-13,
+      "R_clean_maple_real": 248.82192363748433,
+      "R_clean_maple_imag": 1.7307852962956947e-14,
+      "R_clean_maple_rel_diff": 2.6842898802904173e-14,
+      "I26_GL64": 102.19373668758354,
+      "E_tilde_GL64_form1": -28.456072180917147,
+      "E_tilde_GL64_form2": -28.456072180886558,
+      "E_tilde_GL48_vs_64_rel": 9.66231795033585e-12,
+      "E_tilde_form1_vs_2_rel": 1.0749503508435122e-12,
+      "I238_total": 132.40015085944222,
+      "trillo_value": 132.24246807696142,
+      "trillo_error": 0.15049116551136477,
+      "trillo_z_score": 1.0477876355399551
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "R_clean_real": 204.73511104663885,
+      "R_clean_imag": 2.5355990147762904e-12,
+      "R_clean_maple_real": 204.7351110466528,
+      "R_clean_maple_imag": 2.086494060575724e-15,
+      "R_clean_maple_rel_diff": 6.816153447733956e-14,
+      "I26_GL64": 69.70615124516716,
+      "E_tilde_GL64_form1": -22.302126873231998,
+      "E_tilde_GL64_form2": -22.30212687323357,
+      "E_tilde_GL48_vs_64_rel": 1.4923160437647347e-12,
+      "E_tilde_form1_vs_2_rel": 7.041030010076993e-14,
+      "I238_total": 123.87789636486964,
+      "trillo_value": 123.60772630863212,
+      "trillo_error": 0.19233065869484262,
+      "trillo_z_score": 1.4047165338635772
+    }
+  ],
+  "maple_max_rel_diff": 6.816153447733956e-14,
+  "maple_max_imag": 1.7307852962956947e-14,
+  "verified_4way": true,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/wave_upgrade/independent_bank/I238_R_clean_svmpl.mpl"
+}

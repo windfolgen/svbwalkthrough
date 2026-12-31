@@ -1,0 +1,672 @@
+{
+  "frozen_utc": "2026-12-31T08:45:53Z",
+  "n_targets": 27,
+  "integrals": {
+    "I58": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "R_58_clean",
+      "formula": "I58(u, v) = (1/2) * E_tilde_145[I26](u, v) + R_58_clean(u, v)",
+      "mpl_file": "I58_R_clean_svmpl.mpl",
+      "files": {
+        "I58_R_clean_svmpl.mpl": {
+          "bytes": 18697,
+          "mtime": 1798572990,
+          "sha256": "27ba6eacebcf79bfdef38132104e7497ba34e710a9ba936bfec40a580f346311"
+        },
+        "I58_grades.json.gz": {
+          "bytes": 55629,
+          "mtime": 1798572990,
+          "sha256": "574f5172741b484156a95b3463a5d9d589aad673b5237407c98a3290b5443a4a"
+        },
+        "I58_summary.json": {
+          "bytes": 15023,
+          "mtime": 1798572990,
+          "sha256": "049644a0dea4259251a8cbebb372563d8d845354f84057b15c66d642d761068a"
+        }
+      }
+    },
+    "I63": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "R63_clean",
+      "formula": "I63(u, v) = E63[I29](u, v) + R63_clean(u, v)",
+      "mpl_file": "I63_R_clean_svmpl.mpl",
+      "files": {
+        "I63_R_clean_svmpl.mpl": {
+          "bytes": 11583,
+          "mtime": 1798577712,
+          "sha256": "84592f2c6ed0eb41c33022f46a9fa27291afcd0f2becf2d89ff4a8924cebeb4f"
+        },
+        "I63_grades.json.gz": {
+          "bytes": 34918,
+          "mtime": 1798577712,
+          "sha256": "32fb00f151b16fab0ffa96d69853b0cd827edc3e2e2eb9b1bf12ad6b3089dd20"
+        },
+        "I63_summary.json": {
+          "bytes": 14535,
+          "mtime": 1798577712,
+          "sha256": "b5d4d706b3512d0e9d2c33126850743adcd64fff3c3c448ff46092f3747226f9"
+        }
+      }
+    },
+    "I145": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "R_145_clean",
+      "formula": "I145(u, v) = E_tilde_145[I26](u, v) + R_145_clean(u, v)",
+      "mpl_file": "I145_R_clean_svmpl.mpl",
+      "files": {
+        "I145_R_clean_svmpl.mpl": {
+          "bytes": 20527,
+          "mtime": 1798572873,
+          "sha256": "4d2a1aecccd36023c90d63dbffdbb5afc577b1b2e6d1d2733f8fee3e84854c30"
+        },
+        "I145_grades.json.gz": {
+          "bytes": 38051,
+          "mtime": 1798572873,
+          "sha256": "af38e4eb87def11546fe83e663e99310b5bb58261e0e924e483bb73b9de1115a"
+        },
+        "I145_summary.json": {
+          "bytes": 9975,
+          "mtime": 1798572873,
+          "sha256": "bb2ba32035d4832044993ef5fb49a69abe2a27f31bc0e83ac31df81a45f3fdda"
+        }
+      }
+    },
+    "I148": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "F148",
+      "formula": null,
+      "mpl_file": "F148_svmpl.mpl",
+      "files": {
+        "F148_svmpl.mpl": {
+          "bytes": 17835,
+          "mtime": 1798568729,
+          "sha256": "14da259de87d5686a6d3d5924b865bbdbcd433c3375612e7a8a36a5073da2bb4"
+        },
+        "I148_grades.json.gz": {
+          "bytes": 49014,
+          "mtime": 1798568729,
+          "sha256": "0af236bdafa1ad3f50c3e4128674e49a8f64772ab9894dddac92ae52c7332882"
+        },
+        "I148_summary.json": {
+          "bytes": 13349,
+          "mtime": 1798568729,
+          "sha256": "ae35f7b3253f7919bb8605aa7bbd06f18a0b7512163128c3d4c064131dc74ca4"
+        }
+      }
+    },
+    "I156": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": null,
+      "formula": null,
+      "mpl_file": "I156_svmpl.mpl",
+      "files": {
+        "I156_svmpl.mpl": {
+          "bytes": 23932,
+          "mtime": 1798565887,
+          "sha256": "d93ab045a194aa62866504e0ef5c7b0a952aa7b8039c36bfc06a18f56fc62ef0"
+        },
+        "I156_grades.json.gz": {
+          "bytes": 68347,
+          "mtime": 1798565887,
+          "sha256": "008560a116877c06a1bbba82a4a948a5b3bcb9b817068fba7c3e95b1d4d1d7e8"
+        },
+        "I156_summary.json": {
+          "bytes": 13323,
+          "mtime": 1798565887,
+          "sha256": "68232c6205601ef57fbe482c8a248b38df4a12732cc823fdc0e3a11e6a24f1cd"
+        }
+      }
+    },
+    "I170": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "R_clean_170",
+      "formula": "I170(u, v) = E_tilde[I29](u, v) + R_clean(u, v)",
+      "mpl_file": "I170_R_clean_svmpl.mpl",
+      "files": {
+        "I170_R_clean_svmpl.mpl": {
+          "bytes": 3548,
+          "mtime": 1798570151,
+          "sha256": "471e265fa43dd1c5ae09a1ef725b4a2dd83f07d8f1a276dee7bb28f3209ec146"
+        },
+        "I170_grades.json.gz": {
+          "bytes": 10377,
+          "mtime": 1798570151,
+          "sha256": "e47c4481492483dc9602092847a943a632bb1c3da03d84b95ac7043c1026d0b2"
+        },
+        "I170_summary.json": {
+          "bytes": 12598,
+          "mtime": 1798570151,
+          "sha256": "a228e7f0b0d7dfc332ddc3b530e5aa77ae7507eeda18a939b7eb848b89c930ca"
+        }
+      }
+    },
+    "I191": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "R_0",
+      "formula": "I191(u, v) = R_0(u, v) - (1/8) * (((1 - u + v)/v)*I34(u, v) + ((1 + u - v)/u)*I34(v, u) + ((u + v - 1)/(u*v))*I34(1/u, v/u))",
+      "mpl_file": "I191_R0_svmpl.mpl",
+      "files": {
+        "I191_R0_svmpl.mpl": {
+          "bytes": 92091,
+          "mtime": 1798678245,
+          "sha256": "d98bae5b01b8017448328b393a8e8f95d3cc209760a98861b80e1438f67ae40a"
+        },
+        "I191_grades.json.gz": {
+          "bytes": 418125,
+          "mtime": 1798678246,
+          "sha256": "569fb2f8bf6efdfcf37b0b1bf16d317b889f2f68a7b6d6046adecfd6cd430a99"
+        },
+        "I191_summary.json": {
+          "bytes": 20326,
+          "mtime": 1798678246,
+          "sha256": "f6d380e162d375c01a8775961c42f59650831bed90bfb824a6b9e06e60d658e5"
+        }
+      }
+    },
+    "I229": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "Delta_229",
+      "formula": "I229(u, v) = v*(E_tilde_145[I26] - 2*I26 + R_145_clean)(u, v) + (1/v)*(E_tilde_145[I26] - 2*I26 + R_145_clean)(u/v, 1/v) + Delta_229(u, v)",
+      "mpl_file": "I229_Delta_svmpl.mpl",
+      "files": {
+        "I229_Delta_svmpl.mpl": {
+          "bytes": 24214,
+          "mtime": 1798596958,
+          "sha256": "d5460143756ff4ff873be48de33b5c83d63e7fb9ddda89b9f7527e7ee138531a"
+        },
+        "I229_grades.json.gz": {
+          "bytes": 173621,
+          "mtime": 1798596959,
+          "sha256": "b6fe76f84f786512cfaed8202b4d79049c880f6491fd59f62fdd10a5145a1567"
+        },
+        "I229_summary.json": {
+          "bytes": 11777,
+          "mtime": 1798596959,
+          "sha256": "d59dd7bf6d44ab89729408eea613a606c85179bb4507434ef81d0a8a621ab8b7"
+        }
+      }
+    },
+    "I234": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": null,
+      "formula": "I234(u, v) = v*(I145 - 2*I26)(u, v) + v*I145(v, u) + (1/v)*I145(u/v, 1/v) - (2/v)*I33(u/v, 1/v) - (2/v)*I33(1/v, u/v) + Delta_234(u, v)",
+      "mpl_file": "I234_Delta_svmpl.mpl",
+      "files": {
+        "I234_Delta_svmpl.mpl": {
+          "bytes": 80958,
+          "mtime": 1798619148,
+          "sha256": "f3208f43478e2f77df8b2a4859a784d3dc4188200b016d09b6c4668cf935247f"
+        },
+        "I234_grades.json.gz": {
+          "bytes": 275156,
+          "mtime": 1798619148,
+          "sha256": "4b92c3786f540316260c575bbf4b1cc1be92492ab560b70985b8761b07e575ed"
+        },
+        "I234_summary.json": {
+          "bytes": 15702,
+          "mtime": 1798619148,
+          "sha256": "7a18e23c03cafe8640c093f8c9cded6f53d71b2b6ba8679793278e7e7e253908"
+        }
+      }
+    },
+    "I238": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "R_238_clean",
+      "formula": "I238(u, v) = (1/2)*E_tilde_145[I26](u, v) - I26(u, v) + R_238_clean(u, v)",
+      "mpl_file": "I238_R_clean_svmpl.mpl",
+      "files": {
+        "I238_R_clean_svmpl.mpl": {
+          "bytes": 78334,
+          "mtime": 1798589994,
+          "sha256": "9e191812e98b09f3fc11887d487a1b3e102a79c6ea1cb02a1794033de203f760"
+        },
+        "I238_grades.json.gz": {
+          "bytes": 382480,
+          "mtime": 1798589995,
+          "sha256": "3546d248c469974df21973b0bf14bc2166758ca9842bb23c21343620b8899a77"
+        },
+        "I238_summary.json": {
+          "bytes": 13680,
+          "mtime": 1798589995,
+          "sha256": "6511d9a69c48353773cde0b377f949a33b56297517eed44b8589e90a3597229e"
+        }
+      }
+    },
+    "I253": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "R_253",
+      "formula": "I253(u, v) = (u/2)*I145(u, v) + (u/(2*v^2))*I145(u/v, 1/v) - (1/u)*I33(v/u, 1/u) - (1/u)*I33(1/u, v/u) + R_253(u, v)",
+      "mpl_file": "I253_R_svmpl.mpl",
+      "files": {
+        "I253_R_svmpl.mpl": {
+          "bytes": 204250,
+          "mtime": 1798659679,
+          "sha256": "cbeda51f364288b95d97069e47bec09e4346d24e03c5419821fd5897e8c9ac6f"
+        },
+        "I253_grades.json.gz": {
+          "bytes": 1002396,
+          "mtime": 1798659682,
+          "sha256": "8b83fbce93d331af1db05f28cca5f83cf9dc0a222b225a1aba723468d5477670"
+        },
+        "I253_summary.json": {
+          "bytes": 14803,
+          "mtime": 1798659682,
+          "sha256": "cc600a3b767c10947fbbafdb2d847b8d4f5d9dad6e44712f1b79a9f0c504d30c"
+        }
+      }
+    },
+    "I254": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "F254",
+      "formula": null,
+      "mpl_file": "F254_svmpl.mpl",
+      "files": {
+        "F254_svmpl.mpl": {
+          "bytes": 188486,
+          "mtime": 1798564777,
+          "sha256": "94925a60b21e8e318c2f05120e9a130c65b018c61b2705a1a84b7d5c40ad2da3"
+        },
+        "I254_grades.json.gz": {
+          "bytes": 666223,
+          "mtime": 1798564779,
+          "sha256": "839bcbd98adc2d50a75aca8b5724dd1f403f86e0e69a8f1ab56e8ec3ab76cec3"
+        },
+        "I254_summary.json": {
+          "bytes": 21528,
+          "mtime": 1798564779,
+          "sha256": "6ab34960303d5bbb51318d38c2d079c2fe2a91e0da86e52a06a3c793438e497a"
+        }
+      }
+    },
+    "I258": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": null,
+      "formula": "G_258(u,v) = (u - v)^2 * F_258(u,v) = (d^2*(u - v)^2/u)*I258(u,v) + 2*(1 - u + v)*(u - v)^2*I34(u,v) + 2*(((1 - u)^2 - v*(1 + u))*(u - v)^2/u)*I34(v,u) + 2*((u^2 + v^2 - u - v + 6*u*v)/u)*I34(1/u,v/u)",
+      "mpl_file": "I258_G_svmpl.mpl",
+      "files": {
+        "I258_G_svmpl.mpl": {
+          "bytes": 99391,
+          "mtime": 1798640161,
+          "sha256": "1ea87f2e8aa0c305527a4eedbf2a53a17cb46a7e0fe8109df257a10c43a27ba5"
+        },
+        "I258_grades.json.gz": {
+          "bytes": 501487,
+          "mtime": 1798640162,
+          "sha256": "9221dbe9e48efac7ee55b9075ceb136da28497551b4f7a45e96a647f5333f23f"
+        },
+        "I258_summary.json": {
+          "bytes": 18608,
+          "mtime": 1798640162,
+          "sha256": "1778e46fe1bc14cd18f7856a4a5c045e9322d907a1e7d14588f2a08aee7b83c9"
+        }
+      }
+    },
+    "I286": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "Delta_286",
+      "formula": "I286(u, v) = E_tilde[I29](u, v) + 4*I29(u, v) + R_170^clean(u, v) + Delta_286(u, v)",
+      "mpl_file": "I286_Delta_svmpl.mpl",
+      "files": {
+        "I286_Delta_svmpl.mpl": {
+          "bytes": 52082,
+          "mtime": 1798589409,
+          "sha256": "6cc43dc48f670151fe5d9fa8372d304d1fbcf4c0b3b47ce7457f3d2ee852f536"
+        },
+        "I286_grades.json.gz": {
+          "bytes": 188090,
+          "mtime": 1798589409,
+          "sha256": "fe164ecf816af6179a273e7cf6a9b1009f807df3f796cada880df1775ae6f550"
+        },
+        "I286_summary.json": {
+          "bytes": 13741,
+          "mtime": 1798589409,
+          "sha256": "aa16e1742e8585564d5b59cdb8396c37eba369a4d51de189236b60a45742c32b"
+        }
+      }
+    },
+    "I288": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "F_288",
+      "formula": "I288(u, v) = 2*I191(u, v) + F_288(u, v)",
+      "mpl_file": "I288_F_svmpl.mpl",
+      "files": {
+        "I288_F_svmpl.mpl": {
+          "bytes": 161940,
+          "mtime": 1798629090,
+          "sha256": "bbda8713cf61c6ce798530368bd3fa93790012faff78b0790659b0f4edd43ee7"
+        },
+        "I288_grades.json.gz": {
+          "bytes": 527533,
+          "mtime": 1798629092,
+          "sha256": "1cbf33dae36e16393cab0b5d8c7ef3904675bcd6a06646451367d140208fcbac"
+        },
+        "I288_summary.json": {
+          "bytes": 13926,
+          "mtime": 1798629092,
+          "sha256": "e7b0034b31471299f97c16e040f860bb168f40ce9366daf3416d8c80f6cd6f34"
+        }
+      }
+    },
+    "I292": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "F_292",
+      "formula": "I292(u, v) = H_reg(u, v) + F_292(u, v)",
+      "mpl_file": "I292_F_svmpl.mpl",
+      "files": {
+        "I292_F_svmpl.mpl": {
+          "bytes": 55752,
+          "mtime": 1798594293,
+          "sha256": "2018ab1045687eae8b63910a4332785b3e29394c502a96d820f400c49ec6a048"
+        },
+        "I292_grades.json.gz": {
+          "bytes": 256402,
+          "mtime": 1798594294,
+          "sha256": "9388c74ab3080ffacda3b908cb22ae2bfe640445b0b1bbf3512303a290b214fa"
+        },
+        "I292_summary.json": {
+          "bytes": 12310,
+          "mtime": 1798594294,
+          "sha256": "bb24a4b1a64acc915a3b7f90f75ba6f8e58cc688c3f40955bcc446c3c22cca62"
+        }
+      }
+    },
+    "I294": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "R_294_clean",
+      "formula": "I294(u, v) = (u/2)*E_tilde_145[I26](u, v) - u*I26(u, v) + R_294_clean(u, v)",
+      "mpl_file": "I294_R_clean_svmpl.mpl",
+      "files": {
+        "I294_R_clean_svmpl.mpl": {
+          "bytes": 42896,
+          "mtime": 1798586422,
+          "sha256": "74e773d67b0c2d9cd63c4d256a742bff7b45b11c95ebb45d5d9224e99ae7ee18"
+        },
+        "I294_grades.json.gz": {
+          "bytes": 220331,
+          "mtime": 1798586422,
+          "sha256": "11837e048f799a384417eb73349fbc75ee683e4dba50018334be951493d1fc27"
+        },
+        "I294_summary.json": {
+          "bytes": 12899,
+          "mtime": 1798586422,
+          "sha256": "69342d32c75a52dc1c606380b9857bdce88ec33a60d9de61cf06da4c7a349c82"
+        }
+      }
+    },
+    "I297": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "R_297",
+      "formula": "I297(u, v) = -(1/u)*I33(1/u, v/u) + (u/v^2)*I145(u/v, 1/v) + (2*I63(u, v) - (1/u)*I29(u, v)) + R_297(u, v)",
+      "mpl_file": "I297_R_svmpl.mpl",
+      "files": {
+        "I297_R_svmpl.mpl": {
+          "bytes": 45329,
+          "mtime": 1798619826,
+          "sha256": "7d9b08728e555f97f25a3b358b0144042e3e41163718c2ed2457b11587e81493"
+        },
+        "I297_grades.json.gz": {
+          "bytes": 176614,
+          "mtime": 1798619827,
+          "sha256": "3ba2bc1120f95ca95511d18ca4d36e404d32f308225db96659451b4d4b18960b"
+        },
+        "I297_summary.json": {
+          "bytes": 11407,
+          "mtime": 1798619827,
+          "sha256": "e12f64bb981122d5f0bc809bd872c6771ef45b9e3e620c7423a2fda74b17fa11"
+        }
+      }
+    },
+    "I302": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "V_302_clean",
+      "formula": "I302(u, v) = (1/v) * (E_302[I26^(S)](u, v) + V_302_clean(u, v))",
+      "mpl_file": "I302_V_clean_svmpl.mpl",
+      "files": {
+        "I302_V_clean_svmpl.mpl": {
+          "bytes": 68682,
+          "mtime": 1798610085,
+          "sha256": "ad7a6e821fd692983eed19f3905959c564e956f91619e854647393febad8bde8"
+        },
+        "I302_grades.json.gz": {
+          "bytes": 283134,
+          "mtime": 1798610086,
+          "sha256": "c81873130f616208bd4c761c02c357722b4c61a531f3a94bfd41b992109acfbf"
+        },
+        "I302_summary.json": {
+          "bytes": 18264,
+          "mtime": 1798610086,
+          "sha256": "fc953128355edd3b1a070aea6d8d0663d4f6de76ae4051bff06255b7fad08ffe"
+        }
+      }
+    },
+    "I308": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "F_308",
+      "formula": "I308(u, v) = 2*u*I145(u, v) - (2/u)*I33(v/u, 1/u) + F_308(u, v)",
+      "mpl_file": "I308_F_svmpl.mpl",
+      "files": {
+        "I308_F_svmpl.mpl": {
+          "bytes": 51406,
+          "mtime": 1798634753,
+          "sha256": "ef5970c0b177a3bf99ec96a8d06154b49e0a954bd78914f05918e194e271752e"
+        },
+        "I308_grades.json.gz": {
+          "bytes": 159201,
+          "mtime": 1798634754,
+          "sha256": "a6b88392be71d5964b1510e2bff2588ab29c4e80b728b9707bbfa1afb381cb3f"
+        },
+        "I308_summary.json": {
+          "bytes": 14785,
+          "mtime": 1798634754,
+          "sha256": "26b963c29800264fca5435cddd5ed9a7eeb454900ae9a6654d83c934811af34c"
+        }
+      }
+    },
+    "I324": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "F324_diff",
+      "formula": "I324(u, v) = I253(u, v) + I63(u, v) + F324_diff(u, v)",
+      "mpl_file": "I324_Fdiff_svmpl.mpl",
+      "files": {
+        "I324_Fdiff_svmpl.mpl": {
+          "bytes": 42285,
+          "mtime": 1798603188,
+          "sha256": "73f836335daad13f0e02da8a851046074146ec0b9391c4c9d1592b736ec31cb3"
+        },
+        "I324_grades.json.gz": {
+          "bytes": 171877,
+          "mtime": 1798603189,
+          "sha256": "6db858bbf08885d8799aabb137d0ebf1dcedee89f780df8c55536a260faa03ff"
+        },
+        "I324_summary.json": {
+          "bytes": 16247,
+          "mtime": 1798603189,
+          "sha256": "b9f63c86d2ecd432e9bbf817186ee3ff065435af3f57e76c74a7477ee85d34fc"
+        }
+      }
+    },
+    "I337": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "F_337",
+      "formula": "I337(u, v) = 2*I302(u, v) + F_337(u, v)",
+      "mpl_file": "I337_F_svmpl.mpl",
+      "files": {
+        "I337_F_svmpl.mpl": {
+          "bytes": 119129,
+          "mtime": 1798609634,
+          "sha256": "a8b88d04c70ca84f9e73de3d75d85361b84a16190c285a1aa09214b6f6a0e784"
+        },
+        "I337_grades.json.gz": {
+          "bytes": 403800,
+          "mtime": 1798609636,
+          "sha256": "e554bd77357de73eff862f07c4f8b0b914bd9716ebd2578e6d54d0a118452626"
+        },
+        "I337_summary.json": {
+          "bytes": 11276,
+          "mtime": 1798609636,
+          "sha256": "7933673cc9fa6c70324adef0bae301d279235b456cec55e2a29f1bc896dbfb1e"
+        }
+      }
+    },
+    "I343": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "F_343",
+      "formula": "I_343(u, v) = u*I_145(u, v) + u*I_145(v, u) + (u/v^2)*I_145(u/v, 1/v) - 3*u*I_26(v, u) - (2/u)*(I_33(1/u, v/u) + I_33(v/u, 1/u)) + F_343(u, v)",
+      "mpl_file": "I343_R_clean_svmpl.mpl",
+      "files": {
+        "I343_R_clean_svmpl.mpl": {
+          "bytes": 123502,
+          "mtime": 1798667079,
+          "sha256": "55947b55b59ed75da5cf044f400f6a422ff610729acc575075c9a06dbc561f92"
+        },
+        "I343_grades.json.gz": {
+          "bytes": 449322,
+          "mtime": 1798667080,
+          "sha256": "9d3a5dbbc29d0f86d562af5ff00e39d978d3142d6b6691479061f6a40447e298"
+        },
+        "I343_summary.json": {
+          "bytes": 4951,
+          "mtime": 1798667080,
+          "sha256": "d9d5f872837c163de39bf6ff89617bf5056c7539ffab14a9c2f05158925d5c6e"
+        }
+      }
+    },
+    "I344": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "F_344",
+      "formula": "I344(u, v) = u*(I145(v, u) - 2*I26(v, u)) + F_344(u, v)",
+      "mpl_file": "I344_F_svmpl.mpl",
+      "files": {
+        "I344_F_svmpl.mpl": {
+          "bytes": 39011,
+          "mtime": 1798594674,
+          "sha256": "7f4eed7833e830ea8c696b699380e0d59d978b402f388a4141475e6a4b3e4967"
+        },
+        "I344_grades.json.gz": {
+          "bytes": 265431,
+          "mtime": 1798594676,
+          "sha256": "c668be087163e554567e1021241694302a1d1145fff720a06c8fcb532c2f6804"
+        },
+        "I344_summary.json": {
+          "bytes": 11435,
+          "mtime": 1798594676,
+          "sha256": "a93adf32d738f74e26da73972741709d6cfdb5a400fb1909335e333a388e54fc"
+        }
+      }
+    },
+    "I346": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "R_346",
+      "formula": "I346(u, v) = (u/2)*I145(u, v) + (1/v)*G_reg(u/v, 1/v) + R_346(u, v)",
+      "mpl_file": "I346_R_svmpl.mpl",
+      "files": {
+        "I346_R_svmpl.mpl": {
+          "bytes": 125878,
+          "mtime": 1798602771,
+          "sha256": "b4906f9f46f91603f26e54695a28f5a5a1372ecd248db1f60644e7a099ed6b47"
+        },
+        "I346_grades.json.gz": {
+          "bytes": 501993,
+          "mtime": 1798602772,
+          "sha256": "35b78b89da9a763660f12319a90439fb3ebb3ac25b75c4ab9fa4f4e746bbed9f"
+        },
+        "I346_summary.json": {
+          "bytes": 12014,
+          "mtime": 1798602772,
+          "sha256": "8c4df3307804f8c12a304511664dd91e48f84698c9b0f92627bf80a7c212dabc"
+        }
+      }
+    },
+    "I359": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": null,
+      "formula": "I359(u, v) = 4*v*(E_tilde_145[I26] + R_145_clean)(v, u) - 4*v*I33(u, v) - (4/v)*I33(u/v, 1/v) + Delta_359(u, v)",
+      "mpl_file": "I359_Delta_svmpl.mpl",
+      "files": {
+        "I359_Delta_svmpl.mpl": {
+          "bytes": 17623,
+          "mtime": 1798606120,
+          "sha256": "60594691f04c043a1aa7a30314783008e93ec29ff7e28cd4ae7be09528a44b03"
+        },
+        "I359_grades.json.gz": {
+          "bytes": 118507,
+          "mtime": 1798606120,
+          "sha256": "a0095669712494272d171b5c1cc1ffd71cc7e15bac6c33f503740f54a6ed7515"
+        },
+        "I359_summary.json": {
+          "bytes": 13443,
+          "mtime": 1798606120,
+          "sha256": "7e54b4cd2792b8e58d9ac2f89f1bce11c405736cd608201c8574f5b6d795fde4"
+        }
+      }
+    },
+    "I361": {
+      "status": "SOLVED",
+      "verified_4way": true,
+      "remainder_name": "F_361",
+      "formula": "I361(u, v) = F_361(u, v) + 2*I269(u, v) - 2*I53(u, v) - 16*T_33(u, v) + 16*T_26(u, v)",
+      "mpl_file": "I361_F361_svmpl.mpl",
+      "files": {
+        "I361_F361_svmpl.mpl": {
+          "bytes": 365834,
+          "mtime": 1798706663,
+          "sha256": "016aeddedad81b0d519cdadd71ce8f25252a438f9975fabfd3d5b05ab50daabd"
+        },
+        "I361_grades.json.gz": {
+          "bytes": 1167078,
+          "mtime": 1798706666,
+          "sha256": "132c85e3a35f8910c39135b310a9a666934725deed6dcce9d864e3e4389c0261"
+        },
+        "I361_summary.json": {
+          "bytes": 14832,
+          "mtime": 1798706666,
+          "sha256": "6b44e9109a99262d0bafaec9e0cf453a7da99067370cde61007bb3cfe2f668cf"
+        }
+      }
+    }
+  },
+  "protected_mtimes": {
+    "build/full_solutions": {
+      "mtime": 1798469000,
+      "mtime_ns": 1798469000390732627
+    },
+    "build/period_cache": {
+      "mtime": 1798562199,
+      "mtime_ns": 1798562199169433946
+    },
+    "build/low_cut/angular": {
+      "mtime": 1797146877,
+      "mtime_ns": 1797146877357199119
+    },
+    "build/native_n2/I191_N4/boundary.m": {
+      "mtime": 1796945877,
+      "mtime_ns": 1796945877919711004
+    }
+  }
+}

@@ -1,0 +1,778 @@
+{
+  "index": 308,
+  "status": "SOLVED",
+  "kind": "elliptic_2nd_kind_plus_algebraic_I33_split",
+  "curve": "E_{I26}(u/v^2) + I33(v/u, 1/u)",
+  "formula": "I308(u, v) = 2*u*I145(u, v) - (2/u)*I33(v/u, 1/u) + F_308(u, v)",
+  "E_tilde_uv": "((1 - u)*(2 + 2*u - 3*v)/2)*d_u I26 - (v*(2*u^2 - 3*u*v + 16*u - v^2 + 3*v - 2)/(4*u))*d_v I26 - ((6*u^2 - 7*u*v + 4*u - 2*v^2 + 5*v - 2)/(4*u))*I26",
+  "elliptic_primitive": "I26",
+  "algebraic_primitive": "I33(v/u, 1/u)",
+  "remainder_name": "F_308",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "symmetries": {},
+  "sectors": [
+    [
+      5,
+      "1"
+    ],
+    [
+      5,
+      "1/d"
+    ],
+    [
+      5,
+      "(u - v)/d"
+    ],
+    [
+      6,
+      "1"
+    ],
+    [
+      6,
+      "1/u"
+    ],
+    [
+      6,
+      "1/d"
+    ],
+    [
+      6,
+      "(u - v)/d"
+    ],
+    [
+      6,
+      "(1 - v)/(d*u)"
+    ],
+    [
+      7,
+      "1"
+    ],
+    [
+      7,
+      "1/u"
+    ],
+    [
+      7,
+      "1/d"
+    ],
+    [
+      7,
+      "(u - v)/d"
+    ],
+    [
+      7,
+      "(1 - v)/(d*u)"
+    ],
+    [
+      7,
+      "1/(d*v - d)"
+    ],
+    [
+      8,
+      "1/d"
+    ]
+  ],
+  "prefactors": [
+    "1",
+    "1/d",
+    "(u - v)/d",
+    "1",
+    "1/u",
+    "1/d",
+    "(u - v)/d",
+    "(1 - v)/(d*u)",
+    "1",
+    "1/u",
+    "1/d",
+    "(u - v)/d",
+    "(1 - v)/(d*u)",
+    "1/(d*v - d)",
+    "1/d"
+  ],
+  "prefactors_grouped": [
+    "1",
+    "1/d",
+    "(u - v)/d",
+    "1/u",
+    "(1 - v)/(d*u)",
+    "1/(d*(v - 1))"
+  ],
+  "period_only_sectors": [],
+  "pre_codex_inputs_verified": 24,
+  "dec29_independent_inputs_verified": 4,
+  "dec29_independent_sources": {
+    "I308_N2": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/native_n2/I308_N2/boundary.m",
+    "I308_1432_N2": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/native_n2/I308_1432_N2/boundary.m",
+    "I308_1324_N2": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/native_n2/I308_1324_N2/boundary.m",
+    "I308_trillo": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/build/trillo/I308_trillo.json"
+  },
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "f308": {
+      "mism": 0,
+      "n_nz": 32071,
+      "n_pow2": 32071,
+      "dyadic_frac": 1.0,
+      "max_den": 256,
+      "max_num": 341,
+      "q_rank_bare": 15,
+      "q_rank_by_W": {
+        "5": 3,
+        "6": 5,
+        "7": 6,
+        "8": 1
+      },
+      "bare_word_counts": [
+        130,
+        120,
+        120,
+        646,
+        629,
+        608,
+        606,
+        561,
+        2553,
+        4185,
+        2464,
+        2362,
+        2624,
+        2564,
+        11899
+      ]
+    },
+    "u145": {
+      "mism": 0,
+      "n_nz": 144,
+      "n_pow2": 144,
+      "dyadic_frac": 1.0,
+      "max_den": 128,
+      "max_num": 11,
+      "q_rank": 4,
+      "q_rank_by_W": {
+        "7": 4
+      }
+    },
+    "period_only_sectors": 0
+  },
+  "period_report": {
+    "f308": {
+      "bare": {
+        "ok": true,
+        "total_words": 32071,
+        "dens": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "all_pow2": true
+      },
+      "zeta3": {
+        "ok": true,
+        "total_words": 1698,
+        "dens": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "all_pow2": true
+      },
+      "zeta5": {
+        "ok": true,
+        "total_words": 55,
+        "dens": [
+          1,
+          2
+        ],
+        "all_pow2": true
+      },
+      "zeta3_squared": {
+        "ok": true,
+        "total_words": 1,
+        "dens": [
+          1
+        ],
+        "all_pow2": true
+      },
+      "zeta7": {
+        "ok": true,
+        "total_words": 0,
+        "dens": [],
+        "all_pow2": true
+      }
+    },
+    "u145": {
+      "bare": {
+        "ok": true,
+        "total_words": 6842,
+        "dens": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "all_pow2": true
+      },
+      "zeta3": {
+        "ok": true,
+        "total_words": 518,
+        "dens": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "all_pow2": true
+      },
+      "zeta5": {
+        "ok": true,
+        "total_words": 32,
+        "dens": [
+          2
+        ],
+        "all_pow2": true
+      },
+      "zeta3_squared": {
+        "ok": true,
+        "total_words": 0,
+        "dens": [],
+        "all_pow2": true
+      },
+      "zeta7": {
+        "ok": true,
+        "total_words": 0,
+        "dens": [],
+        "all_pow2": true
+      }
+    }
+  },
+  "lift_config": {
+    "f308": {
+      "method": "cache_free_2prime_crt_op5_plus_maple_g2g3g4",
+      "z3_maple_tables_s": 76.16,
+      "z3_structural_eqs": {
+        "P0": 20,
+        "P1": 20,
+        "rank": 6
+      },
+      "z3sq_constant_sec3": "-24",
+      "z7_1234_identically_zero": true
+    },
+    "u145": {
+      "zeta3": {
+        "1": 47,
+        "2": 0
+      },
+      "zeta5": {
+        "1": 0
+      },
+      "zeta3_squared": {
+        "1": 0
+      },
+      "zeta7": {
+        "1": 0
+      }
+    }
+  },
+  "word_counts": {
+    "bare": [
+      130,
+      120,
+      120,
+      646,
+      629,
+      608,
+      606,
+      561,
+      2553,
+      4185,
+      2464,
+      2362,
+      2624,
+      2564,
+      11899
+    ],
+    "zeta3": [
+      8,
+      8,
+      8,
+      33,
+      36,
+      31,
+      30,
+      32,
+      153,
+      218,
+      131,
+      134,
+      126,
+      136,
+      614
+    ],
+    "zeta5": [
+      1,
+      0,
+      0,
+      2,
+      0,
+      2,
+      2,
+      0,
+      8,
+      8,
+      0,
+      8,
+      8,
+      0,
+      16
+    ],
+    "zeta3_squared": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zeta7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "p2_5grade_verify": {
+    "f308": {
+      "prime": 1000037,
+      "label": "F_308",
+      "grades": {
+        "bare": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 648
+        },
+        "zeta3": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 432
+        },
+        "zeta5": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 288
+        },
+        "zeta3_squared": {
+          "ok": true,
+          "frames": [
+            "1234"
+          ],
+          "ope_checks": 72
+        },
+        "zeta7": {
+          "ok": true,
+          "frames": [
+            "1234"
+          ],
+          "ope_checks": 48
+        }
+      },
+      "ok": true,
+      "total_ope_checks": 1488
+    },
+    "u145": {
+      "prime": 1000037,
+      "label": "U_145",
+      "grades": {
+        "bare": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 704
+        },
+        "zeta3": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 440
+        },
+        "zeta5": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 264
+        },
+        "zeta3_squared": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 176
+        },
+        "zeta7": {
+          "ok": true,
+          "frames": [
+            "1234",
+            "1432",
+            "1324"
+          ],
+          "ope_checks": 88
+        }
+      },
+      "ok": true,
+      "total_ope_checks": 1672
+    },
+    "unseen_holdouts_p2": {
+      "ok": true,
+      "tag": "G4_P2_1000037",
+      "prime": 1000037,
+      "total_nonzero_passed": 36,
+      "exact_zero_checks_passed": 18,
+      "degs": [
+        22,
+        23,
+        24
+      ]
+    },
+    "ok": true
+  },
+  "maple_3frame_exact": {
+    "ok": true,
+    "target_r_ords": {
+      "1234": 3,
+      "1432": 3,
+      "1324": 5
+    },
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "parsed": {
+      "1234": {
+        "2": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "3": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "5": {
+          "diff": "0",
+          "ord": "3"
+        }
+      },
+      "1432": {
+        "2": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "3": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "5": {
+          "diff": "0",
+          "ord": "3"
+        }
+      },
+      "1324": {
+        "2": {
+          "diff": "0",
+          "ord": "5"
+        },
+        "3": {
+          "diff": "0",
+          "ord": "5"
+        },
+        "5": {
+          "diff": "0",
+          "ord": "5"
+        }
+      }
+    },
+    "order_table": {
+      "1": {
+        "min_r_ord": [
+          0,
+          0,
+          0
+        ],
+        "series_ord": [
+          4,
+          4,
+          6
+        ]
+      },
+      "1/d": {
+        "min_r_ord": [
+          -1,
+          -1,
+          1
+        ],
+        "series_ord": [
+          5,
+          5,
+          5
+        ]
+      },
+      "(u - v)/d": {
+        "min_r_ord": [
+          -1,
+          -1,
+          0
+        ],
+        "series_ord": [
+          5,
+          5,
+          6
+        ]
+      },
+      "1/u": {
+        "min_r_ord": [
+          -2,
+          0,
+          2
+        ],
+        "series_ord": [
+          6,
+          4,
+          4
+        ]
+      },
+      "(1 - v)/(d*u)": {
+        "min_r_ord": [
+          -2,
+          -1,
+          1
+        ],
+        "series_ord": [
+          6,
+          5,
+          5
+        ]
+      },
+      "1/(d*(v - 1))": {
+        "min_r_ord": [
+          -2,
+          -1,
+          3
+        ],
+        "series_ord": [
+          6,
+          5,
+          3
+        ]
+      }
+    },
+    "elapsed_s": 222.72
+  },
+  "maple_verify": {
+    "max_rel_diff": 3.355135903071147e-13,
+    "max_imag": 7.914968924840477e-18,
+    "elapsed_s": 89.61
+  },
+  "i26_i33_gl_and_trillo": {
+    "p7_ref_047_093": -24.5451304654663,
+    "i26_ref_03_04": 102.19373668758354,
+    "i33_benchmarks": {
+      "0.3_0.4": {
+        "got": 80.99190700656362,
+        "ref": 80.99189869638683,
+        "rel_diff": 1.0260503740925722e-07
+      },
+      "0.6_0.3": {
+        "got": 83.20345811812568,
+        "ref": 83.2034275740616,
+        "rel_diff": 3.6710103135169007e-07
+      }
+    },
+    "points": [
+      {
+        "u": 0.3,
+        "v": 0.4,
+        "two_u_I145": 78.93459388291203,
+        "two_u_I145_GL48_vs_64_rel": 2.090006475912129e-12,
+        "two_u_I145_form1_vs_2_rel": 2.3260301204908626e-13,
+        "minus_two_over_u_I33": -68.53358328288685,
+        "I33_GL22_vs_32_rel": 1.99704941723996e-08,
+        "F_308": 90.70883777455899,
+        "I308_total": 101.10984837458416,
+        "trillo_z_score": 0.5699823229660607
+      },
+      {
+        "u": 0.6,
+        "v": 0.3,
+        "two_u_I145": 96.89718133310438,
+        "two_u_I145_GL48_vs_64_rel": 2.2878821706386655e-13,
+        "two_u_I145_form1_vs_2_rel": 1.9359002982327545e-14,
+        "minus_two_over_u_I33": -79.13099737291947,
+        "I33_GL22_vs_32_rel": 1.7931781922323464e-08,
+        "F_308": 63.660356104793195,
+        "I308_total": 81.42654006497811,
+        "trillo_z_score": 0.7438500096282609
+      }
+    ],
+    "wrong_alpha_controls": {
+      "a145=0": {
+        "z_scores": [
+          -176.21628200211694,
+          -1405.5271178896182
+        ],
+        "max_abs_z": 1405.5271178896182,
+        "rejected": true
+      },
+      "a145=0.5": {
+        "z_scores": [
+          -87.82314983957545,
+          -702.391633939995
+        ],
+        "max_abs_z": 702.391633939995,
+        "rejected": true
+      },
+      "a145=2": {
+        "z_scores": [
+          177.3562466480491,
+          1407.0148179088749
+        ],
+        "max_abs_z": 1407.0148179088749,
+        "rejected": true
+      },
+      "a33=0": {
+        "z_scores": [
+          154.0615704011355,
+          1149.1737912676833
+        ],
+        "max_abs_z": 1149.1737912676833,
+        "rejected": true
+      },
+      "a33=0.5": {
+        "z_scores": [
+          77.31577636205076,
+          574.9588206386559
+        ],
+        "max_abs_z": 574.9588206386559,
+        "rejected": true
+      },
+      "a33=-1": {
+        "z_scores": [
+          307.5531584793049,
+          2297.6037325257385
+        ],
+        "max_abs_z": 2297.6037325257385,
+        "rejected": true
+      }
+    }
+  },
+  "i26_i33_trillo_elapsed_s": 13.82,
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "F_308_real": 90.70883777455975,
+      "F_308_imag": -1.7874831229330846e-12,
+      "F_308_maple_real": 90.70883777455899,
+      "F_308_maple_imag": -7.914968924840477e-18,
+      "F_308_maple_rel_diff": 8.459882999803313e-15,
+      "two_u_I145_GL64": 78.93459388291203,
+      "two_u_I145_GL48_vs_64_rel": 2.090006475912129e-12,
+      "two_u_I145_form1_vs_2_rel": 2.3260301204908626e-13,
+      "I33_vu_1u_GL32": 10.280037492433028,
+      "I33_vu_1u_GL32_imag": -6.832323422066988e-14,
+      "I33_GL22_vs_32_rel": 1.99704941723996e-08,
+      "minus_two_over_u_I33": -68.53358328288685,
+      "I308_total": 101.10984837458416,
+      "trillo_value": 100.85535279284014,
+      "trillo_error": 0.4464973236708217,
+      "trillo_z_score": 0.5699823229660607
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "F_308_real": 63.660356104814554,
+      "F_308_imag": -2.891051869812971e-13,
+      "F_308_maple_real": 63.660356104793195,
+      "F_308_maple_imag": -4.828971797134619e-18,
+      "F_308_maple_rel_diff": 3.355135903071147e-13,
+      "two_u_I145_GL64": 96.89718133310438,
+      "two_u_I145_GL48_vs_64_rel": 2.2878821706386655e-13,
+      "two_u_I145_form1_vs_2_rel": 1.9359002982327545e-14,
+      "I33_vu_1u_GL32": 23.73929921187584,
+      "I33_vu_1u_GL32_imag": -8.243145482355508e-14,
+      "I33_GL22_vs_32_rel": 1.7931781922323464e-08,
+      "minus_two_over_u_I33": -79.13099737291947,
+      "I308_total": 81.42654006497811,
+      "trillo_value": 81.37528609549935,
+      "trillo_error": 0.06890363489324816,
+      "trillo_z_score": 0.7438500096282609
+    }
+  ],
+  "verified_4way": true,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/wave_upgrade/independent_bank/I308_F_svmpl.mpl"
+}

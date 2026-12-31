@@ -1,0 +1,669 @@
+{
+  "index": 286,
+  "status": "SOLVED",
+  "kind": "elliptic_E_I29_family_closure_2g_delta",
+  "curve": "E_{I29}(v)",
+  "formula": "I286(u, v) = E_tilde[I29](u, v) + 4*I29(u, v) + R_170^clean(u, v) + Delta_286(u, v)",
+  "E_tilde_uv": "((1 + 3*v - u)/4)*d_u I29 + (v*(v - 1)/(2*u))*d_v I29 + ((u + v - 1)/(4*u))*I29",
+  "E_tilde_zb_H29": "(1/4)*[z*(z - 1)*(zb - 2)*d_z H29 + zb*(zb - 1)*(z - 2)*d_zb H29] + v*H29",
+  "elliptic_primitive": "I29",
+  "i170_bank_ref": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/wave_upgrade/independent_bank/I170_summary.json",
+  "remainder_name": "Delta_286",
+  "space": "2g",
+  "mixed_weight": true,
+  "weights": [
+    8,
+    7,
+    6,
+    5
+  ],
+  "symmetries": {
+    "S": "v"
+  },
+  "sectors": [
+    [
+      8,
+      "1/d"
+    ],
+    [
+      8,
+      "u*(u*v + u - 2*v**2 + 4*v - 2)/(d*(v - 1)**3)"
+    ],
+    [
+      7,
+      "u*(u*v + u - v**2 + 2*v - 1)/(d*(v - 1)**3)"
+    ],
+    [
+      7,
+      "u/(d*(v - 1))"
+    ],
+    [
+      7,
+      "u**2/(d*(v - 1)**2)"
+    ],
+    [
+      7,
+      "u/(v - 1)**2"
+    ],
+    [
+      6,
+      "u*(u*v + u - v**2 - 6*v - 1)/(d*v*(v - 1))"
+    ],
+    [
+      6,
+      "u*(u - v - 1)/(d*v)"
+    ],
+    [
+      6,
+      "u/(d*(v - 1))"
+    ],
+    [
+      6,
+      "u**2/(d*(v - 1)**2)"
+    ],
+    [
+      6,
+      "u*(v + 1)**2/(v*(v - 1)**2)"
+    ],
+    [
+      6,
+      "u*(v + 1)/(v*(v - 1))"
+    ],
+    [
+      6,
+      "u/v"
+    ],
+    [
+      5,
+      "u*(u*v + u - v**2 - 6*v - 1)/(d*v*(v - 1))"
+    ],
+    [
+      5,
+      "u*(u - v - 1)/(d*v)"
+    ],
+    [
+      5,
+      "u/(d*(v - 1))"
+    ],
+    [
+      5,
+      "u*(v + 1)/(v*(v - 1))"
+    ],
+    [
+      5,
+      "u/v"
+    ]
+  ],
+  "n_distinct_prefactors": 11,
+  "ls_certificate": {
+    "label": "Delta286_MultiFrame",
+    "IsProvenComplete": true,
+    "n_alg": 0,
+    "has_ell": false,
+    "ExtSymOrder": 2,
+    "frames_count": 3
+  },
+  "crt_verification": {
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "mism": 0,
+    "n_nz": 865,
+    "n_pow2": 865,
+    "max_den": 1024,
+    "max_abs_num": 543,
+    "q_rank": 18,
+    "q_rank_by_W": {
+      "5": 5,
+      "6": 7,
+      "7": 4,
+      "8": 2
+    }
+  },
+  "period_report": {
+    "grades": {
+      "bare": {
+        "active": 18,
+        "total_words": 45312,
+        "max_den": 1024,
+        "max_abs_num": 927,
+        "non_pow2": 0,
+        "word_counts": [
+          11856,
+          14318,
+          2564,
+          4266,
+          2810,
+          4349,
+          645,
+          575,
+          700,
+          596,
+          645,
+          565,
+          733,
+          140,
+          120,
+          160,
+          120,
+          150
+        ]
+      },
+      "zeta3": {
+        "active": 17,
+        "total_words": 2287,
+        "max_den": 64,
+        "max_abs_num": 1053,
+        "non_pow2": 0,
+        "word_counts": [
+          598,
+          726,
+          136,
+          200,
+          136,
+          227,
+          32,
+          32,
+          32,
+          32,
+          36,
+          32,
+          36,
+          8,
+          8,
+          0,
+          8,
+          8
+        ]
+      },
+      "zeta5": {
+        "active": 8,
+        "total_words": 87,
+        "max_den": 4,
+        "max_abs_num": 40,
+        "non_pow2": 0,
+        "word_counts": [
+          32,
+          32,
+          0,
+          0,
+          8,
+          8,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "zeta3_squared": {
+        "active": 1,
+        "total_words": 1,
+        "max_den": 1,
+        "max_abs_num": 12,
+        "non_pow2": 0,
+        "word_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "zeta7": {
+        "active": 0,
+        "total_words": 0,
+        "max_den": 1,
+        "max_abs_num": 0,
+        "non_pow2": 0,
+        "word_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "period_cache_isolated": true
+  },
+  "p2_5grade_verify": {
+    "prime": 1000037,
+    "n_ray": 10,
+    "grades": {
+      "bare": {
+        "ok": true,
+        "ope_checks": 450,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0,
+        "unseen_haar": {
+          "prime": 1000037,
+          "total_passed": 36,
+          "total_nonzero": 36,
+          "all_nonzero": true,
+          "per_frame": {
+            "1234": 12,
+            "1432": 12,
+            "1324": 12
+          },
+          "b0_1234_zeros_passed": 4,
+          "vanish_170_29_passed": 16
+        }
+      },
+      "zeta3": {
+        "ok": true,
+        "ope_checks": 540,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      },
+      "zeta5": {
+        "ok": true,
+        "ope_checks": 360,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      },
+      "zeta3_squared": {
+        "ok": true,
+        "ope_checks": 270,
+        "ope_bad": 0,
+        "pole_bad": 0,
+        "poly_bad": 0
+      },
+      "zeta7": {
+        "ok": true,
+        "exact_zero_all_cusps": true,
+        "ope_terms": 0
+      }
+    },
+    "total_ope_checks": 1620,
+    "ok": true
+  },
+  "maple_3frame_exact": {
+    "ok": true,
+    "target_r_ords": {
+      "1234": 3,
+      "1432": 3,
+      "1324": 5
+    },
+    "slopes": [
+      2,
+      3,
+      5
+    ],
+    "parsed": {
+      "1234": {
+        "2": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "3": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "5": {
+          "diff": "0",
+          "ord": "3"
+        }
+      },
+      "1432": {
+        "2": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "3": {
+          "diff": "0",
+          "ord": "3"
+        },
+        "5": {
+          "diff": "0",
+          "ord": "3"
+        }
+      },
+      "1324": {
+        "2": {
+          "diff": "0",
+          "ord": "5"
+        },
+        "3": {
+          "diff": "0",
+          "ord": "5"
+        },
+        "5": {
+          "diff": "0",
+          "ord": "5"
+        }
+      }
+    },
+    "order_table": {
+      "1/d": {
+        "r_orders": [
+          -1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          4,
+          4,
+          4
+        ]
+      },
+      "u*(u*v + u - 2*v**2 + 4*v - 2)/(d*(v - 1)**3)": {
+        "r_orders": [
+          0,
+          -1,
+          1
+        ],
+        "series_orders": [
+          4,
+          4,
+          4
+        ]
+      },
+      "u*(u*v + u - v**2 + 2*v - 1)/(d*(v - 1)**3)": {
+        "r_orders": [
+          0,
+          0,
+          2
+        ],
+        "series_orders": [
+          4,
+          4,
+          4
+        ]
+      },
+      "u/(d*(v - 1))": {
+        "r_orders": [
+          0,
+          -1,
+          1
+        ],
+        "series_orders": [
+          4,
+          4,
+          4
+        ]
+      },
+      "u**2/(d*(v - 1)**2)": {
+        "r_orders": [
+          1,
+          -1,
+          1
+        ],
+        "series_orders": [
+          4,
+          4,
+          4
+        ]
+      },
+      "u/(v - 1)**2": {
+        "r_orders": [
+          0,
+          0,
+          2
+        ],
+        "series_orders": [
+          4,
+          4,
+          4
+        ]
+      },
+      "u*(u*v + u - v**2 - 6*v - 1)/(d*v*(v - 1))": {
+        "r_orders": [
+          0,
+          -2,
+          0
+        ],
+        "series_orders": [
+          4,
+          5,
+          5
+        ]
+      },
+      "u*(u - v - 1)/(d*v)": {
+        "r_orders": [
+          1,
+          -2,
+          0
+        ],
+        "series_orders": [
+          4,
+          5,
+          5
+        ]
+      },
+      "u*(v + 1)**2/(v*(v - 1)**2)": {
+        "r_orders": [
+          0,
+          -2,
+          0
+        ],
+        "series_orders": [
+          4,
+          5,
+          5
+        ]
+      },
+      "u*(v + 1)/(v*(v - 1))": {
+        "r_orders": [
+          1,
+          -2,
+          0
+        ],
+        "series_orders": [
+          4,
+          5,
+          5
+        ]
+      },
+      "u/v": {
+        "r_orders": [
+          2,
+          -2,
+          0
+        ],
+        "series_orders": [
+          4,
+          5,
+          5
+        ]
+      }
+    },
+    "elapsed_s": 117.81
+  },
+  "maple_verify": {
+    "max_rel_diff": 4.884053301744233e-13,
+    "max_imag": 3.2935215189846223e-18,
+    "s_sym_max_rel_diff": 1.5630526529455143e-16,
+    "s_sym_checks": {
+      "A_vs_A_S": {
+        "base_uv": [
+          0.3,
+          0.4
+        ],
+        "dual_uv": [
+          0.75,
+          2.5
+        ],
+        "v_factor": 0.4,
+        "base_real": -71.57723398905615,
+        "v_times_base": -28.630893595622464,
+        "dual_real": -28.63089359562246,
+        "dual_imag": -5.156481254081639e-20,
+        "rel_diff": 1.2408672006464006e-16,
+        "used_transform_inv": false
+      },
+      "B_vs_B_S": {
+        "base_uv": [
+          0.6,
+          0.3
+        ],
+        "dual_uv": [
+          2.0,
+          3.3333333333333335
+        ],
+        "v_factor": 0.3,
+        "base_real": -75.76442742999402,
+        "v_times_base": -22.729328228998202,
+        "dual_real": -22.729328228998206,
+        "dual_imag": -7.961999971976216e-20,
+        "rel_diff": 1.5630526529455143e-16,
+        "used_transform_inv": true
+      }
+    },
+    "r170_maple_xchk_rel": 0.0,
+    "elapsed_s": 144.15
+  },
+  "spectral_convergence": {
+    "(0.3,0.4)": {
+      "rel_55_65_et": 6.2230573694124945e-15,
+      "rel_65_75_et": 0.0,
+      "rel_55_65_tot": 5.728214250118087e-16,
+      "rel_65_75_tot": 0.0,
+      "tightening_ratio": 0.0,
+      "fd_etilde_rel_diff": 4.00928076983407e-10
+    },
+    "(0.6,0.3)": {
+      "rel_55_65_et": 9.63555252113601e-07,
+      "rel_65_75_et": 1.5649319405945431e-07,
+      "rel_55_65_tot": 4.266815516174835e-08,
+      "rel_65_75_tot": 8.124959853853162e-09,
+      "tightening_ratio": 0.1624122682287078,
+      "fd_etilde_rel_diff": 3.596635837546562e-10
+    }
+  },
+  "spectral_elapsed_s": 145.53,
+  "wrong_alpha_controls": {
+    "(0.3,0.4)": {
+      "0.0": {
+        "I286_wrong": 70.65873159270937,
+        "z_score": -331.1416617028063
+      },
+      "2.0": {
+        "I286_wrong": 134.56346630095118,
+        "z_score": -165.3699802949682
+      },
+      "3.0": {
+        "I286_wrong": 166.51583365507213,
+        "z_score": -82.48413959104904
+      },
+      "5.0": {
+        "I286_wrong": 230.42056836331398,
+        "z_score": 83.28754181678913
+      }
+    },
+    "(0.6,0.3)": {
+      "0.0": {
+        "I286_wrong": 35.52155880865368,
+        "z_score": -321.95877179074523
+      },
+      "2.0": {
+        "I286_wrong": 113.83415630344697,
+        "z_score": -160.61531384249255
+      },
+      "3.0": {
+        "I286_wrong": 152.99045505084365,
+        "z_score": -79.94358486836616
+      },
+      "5.0": {
+        "I286_wrong": 231.30305254563692,
+        "z_score": 81.39987307988645
+      }
+    }
+  },
+  "evals": [
+    {
+      "u": 0.3,
+      "v": 0.4,
+      "Delta286_gpl_real": -71.57723398909111,
+      "Delta286_gpl_imag": 4.2584094428735913e-11,
+      "Delta286_maple_real": -71.57723398905615,
+      "Delta286_maple_imag": 1.0283722153436993e-18,
+      "Delta286_maple_rel_diff": 4.884053301744233e-13,
+      "R170_clean_maple_real": 126.8217947597039,
+      "R170_clean_maple_vs_bank_rel": 0.0,
+      "I29_spectral_N75": 31.952367354120916,
+      "E_tilde_I29_N55": 15.41417082206151,
+      "E_tilde_I29_N65": 15.414170822061607,
+      "E_tilde_I29_N75": 15.414170822061607,
+      "E_tilde_I29_FD_N75": 15.41417082824158,
+      "fd_etilde_rel_diff": 4.00928076983407e-10,
+      "spectral_rel_55_65_et": 6.2230573694124945e-15,
+      "spectral_rel_65_75_et": 0.0,
+      "spectral_rel_55_65_tot": 5.728214250118087e-16,
+      "spectral_rel_65_75_tot": 0.0,
+      "spectral_tightening_ratio": 0.0,
+      "I286_total": 198.46820100919302,
+      "trillo": 198.31334583228977,
+      "trillo_err": 0.38549850110418343,
+      "z_score": 0.4017011128699658
+    },
+    {
+      "u": 0.6,
+      "v": 0.3,
+      "Delta286_gpl_real": -75.76442742998952,
+      "Delta286_gpl_imag": 3.886596717237852e-12,
+      "Delta286_maple_real": -75.76442742999402,
+      "Delta286_maple_imag": 3.2935215189846223e-18,
+      "Delta286_maple_rel_diff": 5.92709565996939e-14,
+      "R170_clean_maple_real": 102.1014396831031,
+      "R170_clean_maple_vs_bank_rel": 0.0,
+      "I29_spectral_N75": 39.156298747396654,
+      "E_tilde_I29_N55": 9.184556842683083,
+      "E_tilde_I29_N65": 9.184547992863626,
+      "E_tilde_I29_N75": 9.1845465555446,
+      "E_tilde_I29_FD_N75": 9.184546552241253,
+      "fd_etilde_rel_diff": 3.596635837546562e-10,
+      "spectral_rel_55_65_et": 9.63555252113601e-07,
+      "spectral_rel_65_75_et": 1.5649319405945431e-07,
+      "spectral_rel_55_65_tot": 4.266815516174835e-08,
+      "spectral_rel_65_75_tot": 8.124959853853162e-09,
+      "spectral_tightening_ratio": 0.1624122682287078,
+      "I286_total": 192.14675379824027,
+      "trillo": 191.79332852151856,
+      "trillo_err": 0.4853782018227868,
+      "z_score": 0.7281441057601203
+    }
+  ],
+  "maple_max_rel_diff": 4.884053301744233e-13,
+  "maple_max_imag": 3.2935215189846223e-18,
+  "s_sym_maple_rel_diff": 1.5630526529455143e-16,
+  "verified_4way": true,
+  "mpl_path": "/home/ana/Documents/svbwalkthrough/research/nonplanar_correlator/bootstrap/frontier/wave_upgrade/independent_bank/I286_Delta_svmpl.mpl"
+}

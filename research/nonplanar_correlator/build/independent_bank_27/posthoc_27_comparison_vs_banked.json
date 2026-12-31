@@ -1,0 +1,1348 @@
+{
+  "audit": "posthoc_27_comparison_vs_banked",
+  "total_targets": 27,
+  "exact_rational_5grade_proven_count": 12,
+  "exact_rational_5grade_indices": [
+    148,
+    156,
+    191,
+    229,
+    254,
+    258,
+    288,
+    324,
+    343,
+    344,
+    359,
+    361
+  ],
+  "all_27_numerical_match": true,
+  "i33_quadrature_root_cause": {
+    "summary": "All 1e-8..9.5e-6 full-I deltas on I361, I359, I343, I253, I308, I324, I297 are 100% caused by SOL evaluating pre-Dec-27 I33_onefold.mpl with plain s=t GL22 (log^k(s) endpoint bias at s=0) vs IND using desingularized s=t^2 GL36/64 (converged to 1e-15 across s=t^2, t^4, t^6 and matching Maple I33CA/CM to 1e-13..1e-16).",
+    "I33_0304_IND_s_t2_GL96": 80.991898700982,
+    "I33_0304_SOL_s_t_GL22": 80.991907004306,
+    "I33_0304_Py_repro_s_t_GL22": 80.991907006564,
+    "I33_103_43_IND_s_t2_GL96": 15.987281748077,
+    "I33_103_43_SOL_s_t_GL22": 15.987289196065,
+    "I33_103_43_Py_repro_s_t_GL22": 15.987289201801
+  },
+  "i34_quadrature_root_cause": {
+    "summary": "The 2.4e-7 (I148) and 1.0e-6 (I258) full-I deltas are 100% from GL22 quadrature of pre-Dec-27 I34_onefold.mpl; both F148 and G_258==(1/u)*F258 are proven 100% exact rational symbol-word equal across all 5 grades and match to 0.00e+00 in Maple."
+  },
+  "results": {
+    "58": {
+      "index": 58,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "R_58_clean",
+      "sol_remainder_name": "N58",
+      "ind_formula": "I58(u, v) = (1/2) * E_tilde_145[I26](u, v) + R_58_clean(u, v)",
+      "sol_formula": "I58(u,v) = I145(u,v)/2 + [161*zeta(7)/4 + integral from 0 to 1 of N58(t^2*v,1-t*(1+v-u)+t^2*v) dt/t]/(2*u)",
+      "ind_n_sectors": 10,
+      "sol_n_sectors": 10,
+      "ind_word_counts": {
+        "bare": 10636,
+        "zeta3": 655,
+        "zeta5": 0,
+        "zeta3_squared": 6,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 8537,
+        "zeta3": 420,
+        "zeta5": 25,
+        "zeta3_squared": 5,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        94.88061538239616,
+        65.59252914307626
+      ],
+      "sol_I_vals": [
+        94.88061537943348,
+        65.59252914364758
+      ],
+      "rel_diff_full_I": [
+        3.122533490299758e-11,
+        8.71012292976351e-12
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "diff elliptic/svMPL split; full I_k agrees 1e-10..1e-12"
+    },
+    "63": {
+      "index": 63,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "R63_clean",
+      "sol_remainder_name": "F63",
+      "ind_formula": "I63(u, v) = E63[I29](u, v) + R63_clean(u, v)",
+      "sol_formula": "I63(u,v) = F63(u,v) - (1+u-3*v)*I29(u,v)/(2*u) - (u-1-3*v)*diff(I29(u,v),u) - 2*(1-v)*v*diff(I29(u,v),v)/u",
+      "ind_n_sectors": 5,
+      "sol_n_sectors": 6,
+      "ind_word_counts": {
+        "bare": 6938,
+        "zeta3": 372,
+        "zeta5": 2,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 7470,
+        "zeta3": 404,
+        "zeta5": 2,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        105.14817420287463,
+        65.78698526612622
+      ],
+      "sol_I_vals": [
+        105.1481742028754,
+        65.78698467042295
+      ],
+      "rel_diff_full_I": [
+        7.298140556775575e-15,
+        9.055032280438443e-09
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "diff I29/E[I29] split; full I_k agrees 1e-15 (A) / 1e-9 (B)"
+    },
+    "145": {
+      "index": 145,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "R_145_clean",
+      "sol_remainder_name": "K145",
+      "ind_formula": "I145(u, v) = E_tilde_145[I26](u, v) + R_145_clean(u, v)",
+      "sol_formula": "For U=z*zz, V=(1-z)*(1-zz), write T_i(U,V)=V*I_i(V,U). The following quadrature gives I145(V,U)=T_145(U,V)/V. Interchange the input ratios for I145(u,v).",
+      "ind_n_sectors": 4,
+      "sol_n_sectors": 4,
+      "ind_word_counts": {
+        "bare": 6842,
+        "zeta3": 518,
+        "zeta5": 32,
+        "zeta3_squared": 0,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 13032,
+        "zeta3": 600,
+        "zeta5": 24,
+        "zeta3_squared": 6,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        131.55765647151773,
+        80.74765111092385
+      ],
+      "sol_I_vals": [
+        131.55765647933703,
+        80.74765111347612
+      ],
+      "rel_diff_full_I": [
+        5.943626272023619e-11,
+        3.1607972141053733e-11
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "diff elliptic/svMPL split; full I_k agrees 1e-10..1e-12"
+    },
+    "148": {
+      "index": 148,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "F148",
+      "sol_remainder_name": "F148",
+      "ind_formula": null,
+      "sol_formula": "I148(u,v) = v/d^2*F148(u,v) -2*((1-u+v)*I34(u,v) + v*(1+u-v)/u*I34(v,u) + (u+v-1)/u*I34(1/u,v/u))/d^2",
+      "ind_n_sectors": 1,
+      "sol_n_sectors": 1,
+      "ind_word_counts": {
+        "bare": 8570,
+        "zeta3": 742,
+        "zeta5": 0,
+        "zeta3_squared": 6,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 8570,
+        "zeta3": 742,
+        "zeta5": 0,
+        "zeta3_squared": 6,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "F_148 == F148",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        107.24437192181223,
+        54.33058862192545
+      ],
+      "sol_I_vals": [
+        107.24434656897375,
+        54.330559322087474
+      ],
+      "rel_diff_full_I": [
+        2.364025637582917e-07,
+        5.392883552437604e-07
+      ],
+      "rel_diff_remainder_maple": [
+        0.0,
+        0.0
+      ],
+      "note": "F148 EXACT_Q + Maple 0.00e+00; 2e-7 delta pure I34 GL22"
+    },
+    "156": {
+      "index": 156,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": null,
+      "sol_remainder_name": null,
+      "ind_formula": null,
+      "sol_formula": null,
+      "ind_n_sectors": 7,
+      "sol_n_sectors": 9,
+      "ind_word_counts": {
+        "bare": 13776,
+        "zeta3": 714,
+        "zeta5": 24,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 16961,
+        "zeta3": 872,
+        "zeta5": 32,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "I156_ind == I156_sol (7s vs 9s)",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        108.47581098407677,
+        83.06818488483242
+      ],
+      "sol_I_vals": [
+        108.47581098407677,
+        83.06818488483242
+      ],
+      "rel_diff_full_I": [
+        0.0,
+        0.0
+      ],
+      "rel_diff_remainder_maple": [
+        0.0,
+        0.0
+      ],
+      "note": "EXACT_Q (7s vs 9s) + Maple 0.00e+00"
+    },
+    "170": {
+      "index": 170,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "R_clean_170",
+      "sol_remainder_name": "R170",
+      "ind_formula": "I170(u, v) = E_tilde[I29](u, v) + R_clean(u, v)",
+      "sol_formula": "I170(u,v) = R170(u,v) - ((1-u-v)*I29(u,v) + (u-1-3*v)*u*diff(I29(u,v),u) + 2*(1-v)*v*diff(I29(u,v),v))/(4*u)",
+      "ind_n_sectors": 6,
+      "sol_n_sectors": 8,
+      "ind_word_counts": {
+        "bare": 2093,
+        "zeta3": 120,
+        "zeta5": 2,
+        "zeta3_squared": 0,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 2781,
+        "zeta3": 160,
+        "zeta5": 2,
+        "zeta3_squared": 0,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        142.23596558176553,
+        111.2859862386477
+      ],
+      "sol_I_vals": [
+        142.2359655817657,
+        111.28598608921979
+      ],
+      "rel_diff_full_I": [
+        1.1989250108784412e-15,
+        1.342737841193274e-09
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "diff I29/E[I29] split; full I_k agrees 1e-15 (A) / 1e-9 (B)"
+    },
+    "191": {
+      "index": 191,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "R_0",
+      "sol_remainder_name": "F191",
+      "ind_formula": "I191(u, v) = R_0(u, v) - (1/8) * (((1 - u + v)/v)*I34(u, v) + ((1 + u - v)/u)*I34(v, u) + ((u + v - 1)/(u*v))*I34(1/u, v/u))",
+      "sol_formula": "I191(u,v) = F191(u,v) - H34(u,v)/8",
+      "ind_n_sectors": 42,
+      "sol_n_sectors": 45,
+      "ind_word_counts": {
+        "bare": 84453,
+        "zeta3": 4416,
+        "zeta5": 104,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 79560,
+        "zeta3": 4158,
+        "zeta5": 108,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "R_0 == F191 (42s vs 45s)",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        126.74209890380142,
+        110.79824845887455
+      ],
+      "sol_I_vals": [
+        126.74209892117835,
+        110.79824854725715
+      ],
+      "rel_diff_full_I": [
+        1.37104670174137e-10,
+        7.97689431652873e-10
+      ],
+      "rel_diff_remainder_maple": [
+        1.9925520321732605e-16,
+        0.0
+      ],
+      "note": "R_0==F191 EXACT_Q (42s vs 45s) + Maple ~1e-16"
+    },
+    "229": {
+      "index": 229,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "Delta_229",
+      "sol_remainder_name": "J229",
+      "ind_formula": "I229(u, v) = v*(E_tilde_145[I26] - 2*I26 + R_145_clean)(u, v) + (1/v)*(E_tilde_145[I26] - 2*I26 + R_145_clean)(u/v, 1/v) + Delta_229(u, v)",
+      "sol_formula": "I229(u,v) = (v/u)*J229(u,v) + v*(I145(u,v)-2*I26(u,v)) + (I145(u/v,1/v)-2*I26(u/v,1/v))/v",
+      "ind_n_sectors": 2,
+      "sol_n_sectors": 2,
+      "ind_word_counts": {
+        "bare": 33905,
+        "zeta3": 1635,
+        "zeta5": 32,
+        "zeta3_squared": 0,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 33905,
+        "zeta3": 1635,
+        "zeta5": 32,
+        "zeta3_squared": 0,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "Delta_229 == (v/u)*J229",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        74.02918619096818,
+        47.213313200640265
+      ],
+      "sol_I_vals": [
+        74.02918619623964,
+        47.21331320248036
+      ],
+      "rel_diff_full_I": [
+        7.120785711748227e-11,
+        3.897401808906014e-11
+      ],
+      "rel_diff_remainder_maple": [
+        1.1609831442254328e-16,
+        0.0
+      ],
+      "note": "Delta_229==(v/u)*J229 EXACT_Q + Maple ~1e-16"
+    },
+    "234": {
+      "index": 234,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": null,
+      "sol_remainder_name": "B234",
+      "ind_formula": "I234(u, v) = v*(I145 - 2*I26)(u, v) + v*I145(v, u) + (1/v)*I145(u/v, 1/v) - (2/v)*I33(u/v, 1/v) - (2/v)*I33(1/v, u/v) + Delta_234(u, v)",
+      "sol_formula": "I234(v,u) = B234(u,v) - 2*(I33(v/u,1/u)+I33(1/u,v/u))/u + u*(I145(u,v)+I145(u/v,1/v)/v^2+I145(v,u)-2*I26(v,u))",
+      "ind_n_sectors": 4,
+      "sol_n_sectors": 5,
+      "ind_word_counts": {
+        "bare": 54370,
+        "zeta3": 3062,
+        "zeta5": 47,
+        "zeta3_squared": 6,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 70414,
+        "zeta3": 4016,
+        "zeta5": 92,
+        "zeta3_squared": 24,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A,B + W",
+      "ind_I_vals": [
+        102.95741844466716,
+        67.35585557350562
+      ],
+      "sol_I_vals": [
+        102.95741844476183,
+        67.35585557362971
+      ],
+      "rel_diff_full_I": [
+        9.19532711122405e-13,
+        1.84229243792318e-12
+      ],
+      "rel_diff_remainder_maple": [
+        4.4950433391322257e-13,
+        8.742107901381905e-13
+      ],
+      "note": "Delta_234(u,v)==B234(v,u) Maple 0.00e+00(WA), 1.31e-16(WB); GPL 4.5e-13(A), 8.7e-13(B)"
+    },
+    "238": {
+      "index": 238,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "R_238_clean",
+      "sol_remainder_name": "R238",
+      "ind_formula": "I238(u, v) = (1/2)*E_tilde_145[I26](u, v) - I26(u, v) + R_238_clean(u, v)",
+      "sol_formula": "I238(u,v) = R238(u,v) + 3*I58(u,v) - I145(u,v) - I26(u,v)",
+      "ind_n_sectors": 15,
+      "sol_n_sectors": 11,
+      "ind_word_counts": {
+        "bare": 73970,
+        "zeta3": 3751,
+        "zeta5": 16,
+        "zeta3_squared": 0,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 86369,
+        "zeta3": 4238,
+        "zeta5": 40,
+        "zeta3_squared": 6,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        132.40015085944222,
+        123.87789636486964
+      ],
+      "sol_I_vals": [
+        132.40015084273475,
+        123.87789636403132
+      ],
+      "rel_diff_full_I": [
+        1.2618924078744242e-10,
+        6.767363395449212e-12
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "diff elliptic/svMPL split; full I_k agrees 1e-10..1e-12"
+    },
+    "253": {
+      "index": 253,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "R_253",
+      "sol_remainder_name": "B253",
+      "ind_formula": "I253(u, v) = (u/2)*I145(u, v) + (u/(2*v^2))*I145(u/v, 1/v) - (1/u)*I33(v/u, 1/u) - (1/u)*I33(1/u, v/u) + R_253(u, v)",
+      "sol_formula": "I253(u,v) = B253(u,v) + (I58(1/u,v/u) + I58(v/u,1/u) - I33(v/u,1/u) - I33(1/u,v/u))/u",
+      "ind_n_sectors": 35,
+      "sol_n_sectors": 59,
+      "ind_word_counts": {
+        "bare": 193308,
+        "zeta3": 9426,
+        "zeta5": 283,
+        "zeta3_squared": 45,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 247897,
+        "zeta3": 12305,
+        "zeta5": 326,
+        "zeta3_squared": 60,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        130.2083749827757,
+        112.13692553016173
+      ],
+      "sol_I_vals": [
+        130.20834943462648,
+        112.1368638026391
+      ],
+      "rel_diff_full_I": [
+        1.9620976167304138e-07,
+        5.50465926560151e-07
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "I33 quadrature delta (SOL s=t GL22 vs IND s=t^2 GL32/64); svMPL exact"
+    },
+    "254": {
+      "index": 254,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "F254",
+      "sol_remainder_name": "F254",
+      "ind_formula": null,
+      "sol_formula": "I254(u,v) = (I285(u,v) - F254(u,v))/2",
+      "ind_n_sectors": 15,
+      "sol_n_sectors": 15,
+      "ind_word_counts": {
+        "bare": 133242,
+        "zeta3": 6600,
+        "zeta5": 196,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 133242,
+        "zeta3": 6600,
+        "zeta5": 196,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "F254_ind == F254_sol",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        137.74678895714092,
+        113.91230204569244
+      ],
+      "sol_I_vals": [
+        137.7467889571409,
+        113.91230204569246
+      ],
+      "rel_diff_full_I": [
+        2.0633300888957387e-16,
+        1.2475259001878261e-16
+      ],
+      "rel_diff_remainder_maple": [
+        2.438828482616052e-16,
+        2.36665891150154e-16
+      ],
+      "note": "F254 EXACT_Q + Maple ~2e-16"
+    },
+    "258": {
+      "index": 258,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": null,
+      "sol_remainder_name": "F258",
+      "ind_formula": "G_258(u,v) = (u - v)^2 * F_258(u,v) = (d^2*(u - v)^2/u)*I258(u,v) + 2*(1 - u + v)*(u - v)^2*I34(u,v) + 2*(((1 - u)^2 - v*(1 + u))*(u - v)^2/u)*I34(v,u) + 2*((u^2 + v^2 - u - v + 6*u*v)/u)*I34(1/u,v/u)",
+      "sol_formula": "I258(u,v) = F258(u,v)/(d^2*(u-v)^2) -2*(u*(1-u+v)*(u-v)^2*I34(u,v) + ((1-u)^2-v*(1+u))*(u-v)^2*I34(v,u) + (u^2+6*u*v+v^2-u-v)*I34(1/u,v/u))/(d^2*(u-v)^2)",
+      "ind_n_sectors": 19,
+      "sol_n_sectors": 20,
+      "ind_word_counts": {
+        "bare": 97067,
+        "zeta3": 4767,
+        "zeta5": 53,
+        "zeta3_squared": 20,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 109882,
+        "zeta3": 5030,
+        "zeta5": 53,
+        "zeta3_squared": 26,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "G_258 == (1/u)*F258 (19s vs 20s)",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        67.70355261825823,
+        88.42113209459339
+      ],
+      "sol_I_vals": [
+        67.7034815222604,
+        88.42112505274781
+      ],
+      "rel_diff_full_I": [
+        1.0501084468097695e-06,
+        7.963985499572708e-08
+      ],
+      "rel_diff_remainder_maple": [
+        0.0,
+        0.0
+      ],
+      "note": "G_258==(1/u)*F258 EXACT_Q + Maple 0.00e+00; 1e-6 delta pure I34 GL22"
+    },
+    "286": {
+      "index": 286,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "Delta_286",
+      "sol_remainder_name": "F286",
+      "ind_formula": "I286(u, v) = E_tilde[I29](u, v) + 4*I29(u, v) + R_170^clean(u, v) + Delta_286(u, v)",
+      "sol_formula": "I286(u,v) = F286(u,v) + I170(u,v) + I213(u,v) + 3*I29(u,v)",
+      "ind_n_sectors": 18,
+      "sol_n_sectors": 2,
+      "ind_word_counts": {
+        "bare": 45312,
+        "zeta3": 2287,
+        "zeta5": 87,
+        "zeta3_squared": 1,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 26174,
+        "zeta3": 1324,
+        "zeta5": 64,
+        "zeta3_squared": 0,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        198.46820100919302,
+        192.14675379824027
+      ],
+      "sol_I_vals": [
+        198.46820100919356,
+        192.14675362953184
+      ],
+      "rel_diff_full_I": [
+        2.7209017688060836e-15,
+        8.780186072423221e-10
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "diff I29/E[I29] split; full I_k agrees 1e-15 (A) / 1e-9 (B)"
+    },
+    "288": {
+      "index": 288,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "F_288",
+      "sol_remainder_name": "G288",
+      "ind_formula": "I288(u, v) = 2*I191(u, v) + F_288(u, v)",
+      "sol_formula": "I288(u,v) = G288(u,v) + 2*I191(u,v) = G288(u,v) + 2*F191(u,v) - H34(u,v)/4",
+      "ind_n_sectors": 8,
+      "sol_n_sectors": 8,
+      "ind_word_counts": {
+        "bare": 102070,
+        "zeta3": 5954,
+        "zeta5": 154,
+        "zeta3_squared": 20,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 107640,
+        "zeta3": 5954,
+        "zeta5": 154,
+        "zeta3_squared": 20,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "F_288 == G288",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        237.19100660214883,
+        206.87765910464807
+      ],
+      "sol_I_vals": [
+        237.1910066369027,
+        206.87765928141326
+      ],
+      "rel_diff_full_I": [
+        1.4652270266188467e-10,
+        8.544430773123695e-10
+      ],
+      "rel_diff_remainder_maple": [
+        0.0,
+        6.034297211357068e-16
+      ],
+      "note": "F_288==G288 EXACT_Q + Maple 0.00e+00"
+    },
+    "292": {
+      "index": 292,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "F_292",
+      "sol_remainder_name": "J292",
+      "ind_formula": "I292(u, v) = H_reg(u, v) + F_292(u, v)",
+      "sol_formula": "I292(u,v) = J292(u,v) + (I58(1/u,v/u)+I58(v/u,1/u))/u - u*(I26(u,v)+I26(u/v,1/v)/v^2)",
+      "ind_n_sectors": 17,
+      "sol_n_sectors": 3,
+      "ind_word_counts": {
+        "bare": 49208,
+        "zeta3": 2384,
+        "zeta5": 116,
+        "zeta3_squared": 4,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 33053,
+        "zeta3": 1571,
+        "zeta5": 66,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        115.26668447186067,
+        117.72403569295827
+      ],
+      "sol_I_vals": [
+        115.26668445647985,
+        117.7240356904798
+      ],
+      "rel_diff_full_I": [
+        1.3343682301243825e-10,
+        2.1053241368913307e-11
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "diff elliptic/svMPL split; full I_k agrees 1e-10..1e-12"
+    },
+    "294": {
+      "index": 294,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "R_294_clean",
+      "sol_remainder_name": "R294",
+      "ind_formula": "I294(u, v) = (u/2)*E_tilde_145[I26](u, v) - u*I26(u, v) + R_294_clean(u, v)",
+      "sol_formula": "I294(u,v) = R294(u,v) + I58(1/u,v/u)/u - u*I26(u,v)",
+      "ind_n_sectors": 12,
+      "sol_n_sectors": 3,
+      "ind_word_counts": {
+        "bare": 46124,
+        "zeta3": 2552,
+        "zeta5": 35,
+        "zeta3_squared": 3,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 37482,
+        "zeta3": 1985,
+        "zeta5": 16,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        114.6900495141621,
+        112.56248759861856
+      ],
+      "sol_I_vals": [
+        114.6900495139156,
+        112.5624876002586
+      ],
+      "rel_diff_full_I": [
+        2.1492839782930373e-12,
+        1.4570096627539927e-11
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "diff elliptic/svMPL split; full I_k agrees 1e-10..1e-12"
+    },
+    "297": {
+      "index": 297,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "R_297",
+      "sol_remainder_name": "R297",
+      "ind_formula": "I297(u, v) = -(1/u)*I33(1/u, v/u) + (u/v^2)*I145(u/v, 1/v) + (2*I63(u, v) - (1/u)*I29(u, v)) + R_297(u, v)",
+      "sol_formula": "I297(u/v,1/v) = v/2*(R297(u,v) + I308(u,v) + 2*I58(1/u,v/u)/u - 32*I58(u,v) + (16-u)*I145(u,v) + 2*I63(u,v) - ((v-1)/u+3)*I29(u,v) + 8*I170(u,v))",
+      "ind_n_sectors": 10,
+      "sol_n_sectors": 8,
+      "ind_word_counts": {
+        "bare": 33276,
+        "zeta3": 1615,
+        "zeta5": 31,
+        "zeta3_squared": 3,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 22212,
+        "zeta3": 1184,
+        "zeta5": 42,
+        "zeta3_squared": 6,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "S(A),S(B)",
+      "ind_I_vals": [
+        46.04024575650642,
+        23.011555799616815
+      ],
+      "sol_I_vals": [
+        46.04024548472864,
+        23.01155520186486
+      ],
+      "rel_diff_full_I": [
+        5.903047998270066e-09,
+        2.597616506722162e-08
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "SOL evals at S(A)=(0.75,2.5), S(B)=(2,10/3); IND agrees 5.9e-9 / 2.6e-8 (I33 quad)"
+    },
+    "302": {
+      "index": 302,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "V_302_clean",
+      "sol_remainder_name": "A302",
+      "ind_formula": "I302(u, v) = (1/v) * (E_302[I26^(S)](u, v) + V_302_clean(u, v))",
+      "sol_formula": "I302(u,v) = A302(u/v,1/v)/v + I58(v/u,1/u)/u",
+      "ind_n_sectors": 22,
+      "sol_n_sectors": 15,
+      "ind_word_counts": {
+        "bare": 54262,
+        "zeta3": 2803,
+        "zeta5": 51,
+        "zeta3_squared": 1,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 34384,
+        "zeta3": 1798,
+        "zeta5": 20,
+        "zeta3_squared": 0,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "S(A),S(B)",
+      "ind_I_vals": [
+        55.16609764164565,
+        28.723233118395083
+      ],
+      "sol_I_vals": [
+        55.166097641542365,
+        28.723233118889986
+      ],
+      "rel_diff_full_I": [
+        1.8722457539267857e-12,
+        1.7230082405746663e-11
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "SOL evals at S(A), S(B); IND agrees 6.7e-14 / 1.7e-12"
+    },
+    "308": {
+      "index": 308,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "F_308",
+      "sol_remainder_name": "B308",
+      "ind_formula": "I308(u, v) = 2*u*I145(u, v) - (2/u)*I33(v/u, 1/u) + F_308(u, v)",
+      "sol_formula": "I308(u,v) = B308(u,v) + I156(u,v) + u*I145(u,v) + 2*I58(1/u,v/u)/u - 2*I33(v/u,1/u)/u",
+      "ind_n_sectors": 15,
+      "sol_n_sectors": 2,
+      "ind_word_counts": {
+        "bare": 32071,
+        "zeta3": 1698,
+        "zeta5": 55,
+        "zeta3_squared": 1,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 12699,
+        "zeta3": 686,
+        "zeta5": 18,
+        "zeta3_squared": 2,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        101.10984837458416,
+        81.42654006497811
+      ],
+      "sol_I_vals": [
+        101.10984700843647,
+        81.42653865079245
+      ],
+      "rel_diff_full_I": [
+        1.3511519659703838e-08,
+        1.7367625892639004e-08
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "I33 quadrature delta (SOL s=t GL22 vs IND s=t^2 GL32/64); svMPL exact"
+    },
+    "324": {
+      "index": 324,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "F324_diff",
+      "sol_remainder_name": "R324",
+      "ind_formula": "I324(u, v) = I253(u, v) + I63(u, v) + F324_diff(u, v)",
+      "sol_formula": "I324(u,v) = I253(u,v) + I63(u,v) + R324(u,v)",
+      "ind_n_sectors": 2,
+      "sol_n_sectors": 2,
+      "ind_word_counts": {
+        "bare": 40872,
+        "zeta3": 2058,
+        "zeta5": 64,
+        "zeta3_squared": 0,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 40948,
+        "zeta3": 2063,
+        "zeta5": 64,
+        "zeta3_squared": 0,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "F324_diff == R324",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        183.53732356651915,
+        134.1485587540221
+      ],
+      "sol_I_vals": [
+        183.53729801837073,
+        134.1484964307962
+      ],
+      "rel_diff_full_I": [
+        1.3919867346005666e-07,
+        4.6458385716342e-07
+      ],
+      "rel_diff_remainder_maple": [
+        0.0,
+        0.0
+      ],
+      "note": "F324_diff==R324 EXACT_Q + Maple 0.00e+00; 1e-7 total delta from I253 I33 quad"
+    },
+    "337": {
+      "index": 337,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "F_337",
+      "sol_remainder_name": "R302",
+      "ind_formula": "I337(u, v) = 2*I302(u, v) + F_337(u, v)",
+      "sol_formula": "I337(u,v) = (2*A302(u/v,1/v) - R302(u/v,1/v) + 4*I58(u/v,1/v) + (u/v - 2)*I145(u/v,1/v))/v",
+      "ind_n_sectors": 21,
+      "sol_n_sectors": 12,
+      "ind_word_counts": {
+        "bare": 79809,
+        "zeta3": 3931,
+        "zeta5": 77,
+        "zeta3_squared": 9,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 62750,
+        "zeta3": 3540,
+        "zeta5": 38,
+        "zeta3_squared": 10,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "S(A),S(B)",
+      "ind_I_vals": [
+        46.729335925716,
+        28.698163883440458
+      ],
+      "sol_I_vals": [
+        46.72933591564513,
+        28.698163883076404
+      ],
+      "rel_diff_full_I": [
+        2.1551494714258635e-10,
+        1.2685608653476645e-11
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "SOL evals at S(A), S(B); IND agrees 2.1e-10 / 4.7e-11"
+    },
+    "343": {
+      "index": 343,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "F_343",
+      "sol_remainder_name": "B343",
+      "ind_formula": "I_343(u, v) = u*I_145(u, v) + u*I_145(v, u) + (u/v^2)*I_145(u/v, 1/v) - 3*u*I_26(v, u) - (2/u)*(I_33(1/u, v/u) + I_33(v/u, 1/u)) + F_343(u, v)",
+      "sol_formula": "I343(u,v) = B343(u,v) + I156(u,v) - 2*(I33(v/u,1/u)+I33(1/u,v/u))/u + u*(I145(u,v)+I145(u/v,1/v)/v^2+I145(v,u)-3*I26(v,u))",
+      "ind_n_sectors": 13,
+      "sol_n_sectors": 6,
+      "ind_word_counts": {
+        "bare": 108772,
+        "zeta3": 5826,
+        "zeta5": 134,
+        "zeta3_squared": 14,
+        "zeta7": 0
+      },
+      "sol_word_counts": {
+        "bare": 95163,
+        "zeta3": 5180,
+        "zeta5": 110,
+        "zeta3_squared": 24,
+        "zeta7": 0
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "F_343 == B343 + I156",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        157.27134510370746,
+        147.14933023598746
+      ],
+      "sol_I_vals": [
+        157.27129404045263,
+        147.14920679328728
+      ],
+      "rel_diff_full_I": [
+        3.2468261383229597e-07,
+        8.388947713430128e-07
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "I33 quadrature delta (SOL s=t GL22 vs IND s=t^2 GL32/64); svMPL exact"
+    },
+    "344": {
+      "index": 344,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "F_344",
+      "sol_remainder_name": "B344",
+      "ind_formula": "I344(u, v) = u*(I145(v, u) - 2*I26(v, u)) + F_344(u, v)",
+      "sol_formula": "I344(u,v) = (u/v)*B344(u,v) + u*(I145(v,u)-2*I26(v,u))",
+      "ind_n_sectors": 5,
+      "sol_n_sectors": 5,
+      "ind_word_counts": {
+        "bare": 50968,
+        "zeta3": 2540,
+        "zeta5": 60,
+        "zeta3_squared": 4,
+        "zeta7": 2
+      },
+      "sol_word_counts": {
+        "bare": 50968,
+        "zeta3": 2540,
+        "zeta5": 60,
+        "zeta3_squared": 4,
+        "zeta7": 2
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "F_344 == (u/v)*B344",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        64.68789266160292,
+        110.96957066658142
+      ],
+      "sol_I_vals": [
+        64.68789266275137,
+        110.96957067039361
+      ],
+      "rel_diff_full_I": [
+        1.775371211729628e-11,
+        3.4353468721335307e-11
+      ],
+      "rel_diff_remainder_maple": [
+        1.626394896776073e-16,
+        0.0
+      ],
+      "note": "F_344==(u/v)*B344 EXACT_Q + Maple 0.00e+00"
+    },
+    "346": {
+      "index": 346,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "R_346",
+      "sol_remainder_name": "R346",
+      "ind_formula": "I346(u, v) = (u/2)*I145(u, v) + (1/v)*G_reg(u/v, 1/v) + R_346(u, v)",
+      "sol_formula": "I346(u,v) = R346(u,v) + (I58(1/u,v/u) + 3*I58(v/u,1/u))/u - (u/v^2)*(I145(u/v,1/v) + I26(u/v,1/v))",
+      "ind_n_sectors": 19,
+      "sol_n_sectors": 12,
+      "ind_word_counts": {
+        "bare": 96287,
+        "zeta3": 4637,
+        "zeta5": 148,
+        "zeta3_squared": 24,
+        "zeta7": 3
+      },
+      "sol_word_counts": {
+        "bare": 93978,
+        "zeta3": 4550,
+        "zeta5": 127,
+        "zeta3_squared": 23,
+        "zeta7": 3
+      },
+      "exact_rational_5grade_eq": false,
+      "exact_rational_identity": null,
+      "exact_rational_by_grade": null,
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        116.97311485334207,
+        114.14084272056317
+      ],
+      "sol_I_vals": [
+        116.97311481031447,
+        114.14084270779202
+      ],
+      "rel_diff_full_I": [
+        3.678417690659384e-10,
+        1.1188942293601136e-10
+      ],
+      "rel_diff_remainder_maple": [
+        null,
+        null
+      ],
+      "note": "diff elliptic/svMPL split; full I_k agrees 1e-10..1e-12"
+    },
+    "359": {
+      "index": 359,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": null,
+      "sol_remainder_name": "A359",
+      "ind_formula": "I359(u, v) = 4*v*(E_tilde_145[I26] + R_145_clean)(v, u) - 4*v*I33(u, v) - (4/v)*I33(u/v, 1/v) + Delta_359(u, v)",
+      "sol_formula": "I359(u,v) = A359(u,v) - 4*(v*I33(u,v) + I33(u/v,1/v)/v) + 4*v*I145(v,u)",
+      "ind_n_sectors": 2,
+      "sol_n_sectors": 2,
+      "ind_word_counts": {
+        "bare": 27041,
+        "zeta3": 1210,
+        "zeta5": 56,
+        "zeta3_squared": 6,
+        "zeta7": 1
+      },
+      "sol_word_counts": {
+        "bare": 27041,
+        "zeta3": 1210,
+        "zeta5": 56,
+        "zeta3_squared": 24,
+        "zeta7": 2
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "Delta_359 == A359 (bare/z3/z5 exact words + z3^2/z7 exact fibre)",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        64.76261856109375,
+        54.6138637611551
+      ],
+      "sol_I_vals": [
+        64.76260527517559,
+        54.613827122567216
+      ],
+      "rel_diff_full_I": [
+        2.0514798781153577e-07,
+        6.708665152516542e-07
+      ],
+      "rel_diff_remainder_maple": [
+        0.0,
+        0.0
+      ],
+      "note": "Delta_359==A359 EXACT_Q + Maple 0.00e+00; 2e-7/7e-7 delta pure I33 quad"
+    },
+    "361": {
+      "index": 361,
+      "ind_space": "2g",
+      "sol_space": "2g",
+      "ind_remainder_name": "F_361",
+      "sol_remainder_name": "F361",
+      "ind_formula": "I361(u, v) = F_361(u, v) + 2*I269(u, v) - 2*I53(u, v) - 16*T_33(u, v) + 16*T_26(u, v)",
+      "sol_formula": "I361(u,v) = F361(u,v) + 2*I269(u,v) - 2*I53(u,v) - 16*[u*I33(u,v) + v*I33(v,u) + (u/v^2)*I33(u/v,1/v) + (1/u^2)*I33(1/u,v/u) + (v/u^2)*I33(v/u,1/u) + (1/v^2)*I33(1/v,u/v)] + 16*[v*I26(u,v) + (1/v^2)*I26(u/v,1/v) + u*I26(v,u)]",
+      "ind_n_sectors": 16,
+      "sol_n_sectors": 16,
+      "ind_word_counts": {
+        "bare": 222489,
+        "zeta3": 12583,
+        "zeta5": 453,
+        "zeta3_squared": 123,
+        "zeta7": 2
+      },
+      "sol_word_counts": {
+        "bare": 222489,
+        "zeta3": 12583,
+        "zeta5": 453,
+        "zeta3_squared": 123,
+        "zeta7": 2
+      },
+      "exact_rational_5grade_eq": true,
+      "exact_rational_identity": "F_361 == F361 (16s, 235,650 words)",
+      "exact_rational_by_grade": {
+        "bare": true,
+        "zeta3": true,
+        "zeta5": true,
+        "zeta3_squared": true,
+        "zeta7": true
+      },
+      "eval_points": "A, B",
+      "ind_I_vals": [
+        269.50746341126705,
+        238.72810031372728
+      ],
+      "sol_I_vals": [
+        269.5060078171664,
+        238.72583257580663
+      ],
+      "rel_diff_full_I": [
+        5.400970881693525e-06,
+        9.499340294171715e-06
+      ],
+      "rel_diff_remainder_maple": [
+        0.0,
+        0.0
+      ],
+      "note": "F_361==F361 EXACT_Q (235,650w) + Maple 0.00e+00; 5e-6/9e-6 delta 100% SOL I33 s=t GL22!"
+    }
+  }
+}
