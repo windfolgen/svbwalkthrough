@@ -1,0 +1,98 @@
+\subsection{Independent tests of the first transverse quartic}\label{app:transverse}
+We first separated period assumptions from the choice of prefactors. In the notation of the preceding subsection let
+\begin{align*}
+ D_4&=P\cup\{1/q^2,v/(dq^2)\},\qquad
+ D_6&=S\cup\{1/q^2,1/(dq^2),v/(dq^2)\},\\
+ T&=\{1/(u-v),1/[d(u-v)],v/[d(u-v)]\}.
+\end{align*}
+All additions at weights seven and six below are relative to $\mathcal B$. An independent replay of the 45-spin comparison reproduced each linear combination and each rank with a second set of slopes. We then added 27 native quartic spins at degrees 30, 31 and 32. The trial with $D_4$ only at weight seven fails even with the period tests omitted. Its fixed combination at degree 32 gives $735890$ against $671086$ from the graph. Adding $P$ at weight six allows a bare fit, but the two-slot $\zeta_3$ constraint fails on degrees 30 and 31. These results are over $p=1{,}000{,}003$.
+
+\textbf{Two different ways to fit 114 spins.}
+Take $D_6$ at weight seven and $S$ at weight six in \texttt{3g}. Alternatively take $P\cup\{1/q^2\}$ at weight seven alone and use \texttt{4g}. Both pass the 114 additional spins, the leading quartic word test, the period tests and radial polynomiality through degree 80. They retain 395 and 482 bare directions. Each nevertheless makes a definite prediction once enough lower spins along $n=s+2$ have been imposed. The table compares the first incompatible spin in each frame independently. The graph moments were also computed with a second labeling. Interpolation on rays beginning at slope 43 reproduces the prediction matrices from \eqref{eq:spinextract}.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Space & Frame & $n$ & $s$ & Prediction & Graph\\
+\midrule
+\texttt{3g} & native  & 56 & 54 & 904350 & 235950\\
+\texttt{3g} & crossed & 41 & 39 & 558851 & 935509\\
+\texttt{4g} & native  & 69 & 67 & 831673 & 680797\\
+\texttt{4g} & crossed & 48 & 46 & 979959 & 722659\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{A direct test without reconstructing HPLs.}
+In the native frame set $m=4$ and in the crossed frame $m=5$. After multiplying the first transverse quartic by $Y^m(1-Y)$, allow each length-four word an independent polynomial in the span of $Y^j(1-Y)$ for $1\le j\le m$. The factor $1-Y$ is mandatory if the original coefficient has no pole at one. Allow every shorter word, including the empty word, any polynomial of degree at most six. This contains the rational contributions of both trials. To check the bound one expands each prefactor through first order and also includes its constant term times each $\rho_{a,1}$ in \eqref{eq:weightjet}. The latter products can contribute only to shorter words. We use the words regular at zero, ending in 1, after removing endpoint logarithms. The coefficient equations include the zeros from clearing the powers of $Y$.
+
+Use the graph spins $0$ through 116 in the native frame and $0$ through 94 in the crossed frame. At both $p=1{,}000{,}003$ and $1{,}000{,}033$ the ranks and augmented ranks are $88/89$ and $96/97$, respectively. Allowing an additional $1/(1-Y)$ in each length-four coefficient gives $96/96$ and $100/100$. This broader rational test shows why changing just the period constraints or the number of permitted letter positions cannot suffice in these trials. The test does not imply that only one enlarged ansatz can work.
+
+\textbf{Reconstruction and checks.}
+For the native graph multiply by $Y^2(1-Y)$ and use degree at most three at lengths three and four. For the crossed graph multiply by $Y^4(1-Y)$ and use degree at most three at lengths two through four. The two systems have full column ranks 48 and 56. We reconstructed rational coefficients using the two primes through spins 106 and 84, respectively. Each fit agrees through ten more spins at each prime. Independent evaluation at $1{,}000{,}037$ gives agreement through spins 121 and 98. These are checks of the two boundary functions. The complete integral has not been reconstructed.
+
+For either frame $f$, write the reconstructed first transverse quartic as $\sum_w C_{f,w}(Y)H_w(Y)$. The table gives all nonzero terms, including the two coefficients in \eqref{eq:transversepole}.
+
+\begin{center}\small
+\begin{tabular}{@{}cll@{}}
+\toprule
+$w$ & $24Y^2(1-Y)\,C_{{\rm native},w}$ & $24Y^4(1-Y)\,C_{{\rm crossed},w}$\\
+\midrule
+$11$ & $0$ & $Y^{2} \left(Y - 1\right)$\\
+$001$ & $Y^{2} \left(Y - 1\right)$ & $- 4 Y \left(Y - 1\right) \left(3 Y - 4\right)$\\
+$011$ & $Y \left(Y - 1\right) \left(2 Y - 1\right)$ & $- 4 Y \left(Y - 2\right) \left(Y - 1\right)$\\
+$101$ & $\left(Y - 1\right) \left(Y^{2} - Y + 2\right)$ & $- 2 \left(Y - 1\right) \left(7 Y^{2} - 14 Y + 8\right)$\\
+$111$ & $\left(Y - 1\right) \left(2 Y^{2} - 3 Y + 2\right)$ & $- \left(Y - 1\right) \left(3 Y - 4\right) \left(3 Y - 2\right)$\\
+$0001$ & $Y^{2}$ & $Y^{3}$\\
+$0011$ & $Y^{2} \left(Y - 1\right)$ & $0$\\
+$0101$ & $Y \left(Y - 2\right) \left(Y - 1\right)$ & $0$\\
+$0111$ & $Y \left(3 Y^{2} - 6 Y + 2\right)$ & $- Y^{3}$\\
+$1001$ & $\left(Y - 1\right) \left(3 Y - 4\right)$ & $- 4 \left(Y - 4\right) \left(Y - 1\right)^{2}$\\
+$1011$ & $\left(Y - 1\right) \left(Y^{2} + 4 Y - 4\right)$ & $- \left(Y - 8\right) \left(Y - 1\right)^{2}$\\
+$1101$ & $\left(Y - 2\right) \left(Y - 1\right) \left(Y + 2\right)$ & $- \left(Y - 8\right) \left(Y - 1\right)^{2}$\\
+$1111$ & $\left(Y - 1\right)^{2} \left(3 Y + 4\right)$ & $- \left(Y - 8\right) \left(Y - 1\right)^{2}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Simultaneous tests with the added direction.}
+For the \texttt{3g} trial add $R$ of \eqref{eq:transverserepair} at weight eight and $T$ at each lower weight. For the \texttt{4g} trial add only $R$. We impose the highest cubic spins through 65, the first transverse quartic through spins 68, 52 and 41 in the native, crossed and inverse frames, the period constraints and degree-80 regularity. We also impose the native and crossed transverse spins through 78 and all 114 earlier spins. At $p=1{,}000{,}003$ there are 498 and 352 free directions. Both families reproduce the reconstructed native and crossed quartics through spins 121 and 98 with no further adjustment. The rank of the additional rows on their free parameters is zero. This makes further measurements in the inverse frame a better test.
+
+\textbf{An inverse test with predictions fixed in advance.}
+We chose two inverse sequences, $h_{s,s}^{(3)}$ for $66\le s\le96$ and $h_{s+2,s}^{(4)}$ for $42\le s\le67$. In each sequence consider the shortest initial segment whose last row is a linear combination of the preceding rows on the free parameters. Subtract that combination from the last row and normalize its last coefficient to one. This fixes a prediction for a combination of graph moments before computing them.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Space & Inverse sequence & Spins & Predicted combination & Graph\\
+\midrule
+\texttt{3g} & cubic   & 66--83 & 363365 & 363365\\
+\texttt{3g} & quartic & 42--54 & 784875 & 784875\\
+\texttt{4g} & cubic   & 66--93 & 366567 & 366567\\
+\texttt{4g} & quartic & 42--65 & 938266 & 938266\\
+\bottomrule
+\end{tabular}
+\end{center}
+All four first relations pass. The next cubic spin for \texttt{3g} is 84, where the fit predicts $51271$ and the graph gives $303411$. For \texttt{4g} the separate cubic and quartic ranks are $27/27$ and $23/23$, but the joint ranks are $45/46$. After imposing the quartics, the cubic spin 90 is predicted to be $235856$ against $718015$ from the graph. We confirmed both discrepant graph moments using the alternative labeling \texttt{3142}. The comparison tests a shared set of coefficients in two logarithm powers. Separate fits would miss the second contradiction.
+
+\subsection{Which second entry is detected by new graph data?}\label{app:inverse-slots}
+We now impose all 57 inverse measurements before imposing any period conditions. Together with the previous data and radial regularity, they leave 1,016 bare directions in \texttt{3g} and 911 in \texttt{4g}. The $\zeta_7$ test, both $\zeta_5$ slots and the first $\zeta_3$ slot reduce these dimensions to 831 and 631. In both trials the next inconsistency is in the second native slot of the $\zeta_3$ grade.
+
+To test this diagnosis we computed the 30 inverse quartic spins below the maximum at degrees 30 and 31. These are independent of the inverse bands above except for the spin two below the maximum at each degree. Both overlaps agree with spin transfer. The other 28 rows remove 28 directions in each one-slot family. At fixed graph data let all weights keep ordinary letters in the second slot except the one displayed. Index 4 denotes $d^2/u$. The remaining three extra letters have indices 5, 6 and 7 in the ordered alphabet used for the slot tests.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Space & Weight varied & Ordinary & Add 4 & Add 5,6,7 & Add 4,5,6,7\\
+\midrule
+\texttt{3g} & 7 & --- & 562 & --- & 562\\
+\texttt{4g} & 8 & --- & 491 & --- & 524\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The numbers are residual bare dimensions over $\mathbb F_{1000003}$. A dash denotes inconsistent equations. Varying either other weight by itself fails even when all extra letters are allowed. There is a particularly useful control in \texttt{4g}. Before the two new degrees, allowing only the three non-diagonal extra letters at weight eight leaves 338 directions. Each new degree separately rules this out with ranks $11/12$. Allowing the diagonal alone leaves 519 directions before these measurements and 491 after them. Imposing the slot restriction last gives the same affine space, including the origin modulo the free directions.
+
+The calculation selects a letter within each fixed trial. There is a second way to restore consistency. In the \texttt{4g} trial with $R$, add $T$ at both weights seven and six. Keeping both slots ordinary now leaves 581 parameters after the same tests. The new family fixes the next inverse coefficients without further adjustment. For the cubic at spin 97 it predicts $755016$ and for the quartic at spin 68 and degree 70 it predicts $711411$. Independent graph evaluation in the labeling \texttt{3142} gives both values. These inverse measurements alone do not determine the period alphabet. All three families in this comparison fail the additional quartic tests in Appendix~\ref{app:second}.
+
+\input{second_layer_checks}

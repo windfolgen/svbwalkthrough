@@ -1,0 +1,24 @@
+\subsection{Normalization and graph tests for \texorpdfstring{$I_{353}$}{I353}}
+The angular expansion uses $J=U^{-\mu}I$. At degree $n$ only spin $n$ contributes to the coefficient of $z_{\rm loc}^n\bar z_{\rm loc}^0$. We therefore compare the highest spin of each quartic block with the Taylor series of the leading light-cone function. In 424 graph, frame and prime files, 20 of 8,919 comparisons initially failed. For $I_{129}, I_{148}, I_{221}, I_{265}, I_{353}, I_{360}$ we found 40 cubic or quartic blocks at $\mu=1$ equal to the corrected degree-$(n-2)$ block with a zero appended. This is the shift from $J$ to $UJ$. Recomputing these blocks from the graphs replaces 484 entries. All 8,919 comparisons now agree. Twelve inverse highest spins for $I_{353}$ also agree modulo $1{,}000{,}033$. These checks concern the highest spin alone. We withdraw earlier trial predictions for native spin five at degree 27 and inverse spin 20 at degree 24.
+
+In the following tests $p=1{,}000{,}003$. The baseline uses \texttt{3g}, $C_{353}$ at weight eight and $\mathcal B$ of Section~\ref{sec:lightcone} at weights seven and six. With graph quartics through degrees 27, 23 and 26 in the native, crossed and inverse frames, respectively, 369 bare directions remain. The weight-eight $\zeta_5$ first-entry test has ordinary and augmented ranks $45/45$. After radial polynomiality through degree 48 in all frames, 334 directions remain and the ranks become $43/44$. Including all weights gives $56/57$.
+
+For the five enlarged trials define $q=u-1$, $P=\{1/q,v/(dq)\}$ and $S=P\cup\{1/(dq)\}$. Add the following directions to $\mathcal B$. The columns give dimensions after graph fitting, early period tests, leading quartic words and radial regularity through degree 80 for logarithm powers zero to four. The last column gives the rank and augmented rank on 42 reserved quartic spins at degrees 28, 24 and 27 in the same frame order. The word test samples rational coefficients at $Y=3,5,7,11,13,17,19$ in the field. It also passes on 93 channels of 31 stored formulas, including 36 nonzero channels.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Weight seven added & Six added & Graph & Period & Words & Radial & Reserved\\
+\midrule
+$P+\{v/q^2\}$ & --- & 670 & 246 & 228 & 176 & $6/7$\\
+$S$ & --- & 660 & 252 & 237 & 197 & $12/13$\\
+$P+\{1/q^2\}$ & --- & 717 & 289 & 274 & 234 & $39/39$\\
+$P+\{v/q^2,uv/(dq^2)\}$ & --- & 768 & 331 & 312 & 257 & $39/39$\\
+$S$ & $S$ & 768 & 346 & 330 & 289 & $39/39$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The final three rows retain 195, 218 and 250 parameters. For each pair we chose a combination of spins before using the graph values. On the inverse quartic of degree 28 alone, the first and third survivors give ranks $4/5$ and $12/13$. The middle survivor gives $14/14$, then $18/19$ after adding the native quartic of degree 29. The inverse quartic of degree 29 completes the 45-spin comparison. All five trials are excluded under the specified assumptions over this field. A common failure can arise from the function space or the period restrictions as well as from the prefactors.
+
+\input{transverse_checks}

@@ -1,0 +1,35 @@
+\textbf{A larger space and a prospective prediction.}
+Consider the 32-sector \texttt{4g} space with $D_6\cup T$ and $S\cup T$ at the two lower weights. We compare $R$ and $R_{\rm s}$ at weight eight. In both cases all 146 additional quartic rows can be fitted before imposing period conditions. Each row can still be adjusted independently, so this comparison alone predicts no graph value. The native second power instead gives the following ranks after these 146 measurements. The last column imposes the ordinary two-slot period conditions before testing the same spins.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Extra weight-eight direction & Earlier 146 rows & Native $k=2$ & Native $k=2$, strict periods\\
+\midrule
+$R$ & $146/146$ & $31/32$ & $27/28$\\
+$R_{\rm s}$ & $146/146$ & $36/36$ & $27/27$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $R_{\rm s}$ the 93 native moments leave 1580 bare directions before the period conditions. In the inverse frame the first 29 moments at $k=2$ are fixed. Spins 29 through 58 each give a new direction. Spin 59 is the first linear combination of these rows, up to the constant column. Normalizing its coefficient to one and moving the other spins to the same side gives the prediction $227542$ in the field. Evaluation of the graph in labeling \texttt{3142} gives $227542$.
+
+With strict period conditions the 146 observations leave 797 parameters, the 93 native moments leave 770, and the 62 inverse moments leave 749. Six native cubic moments of degree 18 at spins $0,2,4,6,8,16$ reduce this to 743. This family correctly predicts the next three inverse spins. These are dimensions of the projected bare space. The calculation does not construct a full period lift.
+
+There is a useful check on the choice of lower weights. Among the 93 native rows, 31 spins are already known. On the remaining 62 spins the strict solution has rank 27, so it passes 35 independent relations. Before the inverse second-power measurements, the six cubic rows and these native data leave 764 parameters. At this stage setting all three weight-six $T$ sectors to zero leaves 699 parameters. Setting the single weight-seven sector $v/(dq^2)$ to zero is inconsistent. These tests concern this intermediate family.
+
+\textbf{A five-spin test at the third power.}
+There is a more economical next test than continuing either of the first two native sequences. On the 743-dimensional family, let $m_s=h_{s+6,s}^{(4)}$ in the native frame. The spins below 24 are already fixed. The spins 24 through 27 give four new directions, yet spin 28 adds none. Eliminating the four directions gives the following prediction, fixed before evaluating these graph moments,
+\begin{equation}
+ 142238\,m_{24}+854811\,m_{25}+897157\,m_{26}+81476\,m_{27}+m_{28}
+   =523889 \pmod{1000003}.
+ \label{eq:k3prediction}
+\end{equation}
+The graph instead gives
+\[
+ (m_{24},m_{25},m_{26},m_{27},m_{28})
+ =(807683,732929,491331,432805,24836).
+\]
+Grouping the angular integrals in labeling \texttt{3412} and a separate direct integration in \texttt{2143} give all five values independently. Their weighted sum is $624579$. Projection by interpolation on rays agrees with the differential calculation on the affine offset and every free direction. The ranks are $4/5$, excluding this strict trial. Imposing only one ordinary slot at the $\zeta_3$ step leaves 1184 parameters before these five spins, with ranks $5/5$ on them. The latter fit has no independent check on this block. We cannot infer a physical period alphabet from this comparison.
+
+A separate prediction in the crossed channel fails as well. On the same 743 directions, the $k=2$ sequence through spin 48 has ranks $27/28$. The first dependent combination of previously unfixed spins, normalized to unit coefficient at spin 48, gives $501496$ against $655666$ from labeling \texttt{4123}. Taken together, the two new blocks (native $k=3$ through 32 and crossed $k=2$ through 48) still give $27/28$. Their constraints overlap. With one ordinary $\zeta_3$ slot the ranks are $37/37$ and 1147 directions remain. All 37 new independent measurements can be fitted freely. Appendix~\ref{app:quarticrank} tests these remaining directions against further graph data.
+
+\input{quartic_checks}

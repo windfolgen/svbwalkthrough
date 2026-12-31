@@ -1,0 +1,61 @@
+\subsection{Two consecutive powers distinguish the pole order}\label{sec:twojets}
+In the native frame write the quartic coefficient at fixed $Y$ as
+\[
+ [L^4]J=U F_1(Y)+U^2 F_2(Y)+O(U^3),\qquad
+ a_s=h_{s+2,s}^{(4)},\quad b_s=h_{s+4,s}^{(4)} .
+\]
+The first measurement gives $[Y^s]F_1=a_s$. For the second we must account for the change of coordinates. At fixed $y$ one has $Y=y+U(1/y-1)$ exactly. Substitution in \eqref{eq:spinextract} gives
+\begin{align}
+ b_s&=[y^s]\left(F_2(y)+(1/y-1)F_1'(y)-F_1(y)/y^2\right),\notag\\
+ [Y^s]F_2&=b_s+(s+1)(a_{s+1}-a_{s+2}).
+ \label{eq:secondshift}
+\end{align}
+For example, the spin-zero measurement at degree four must be corrected by $a_1-a_2$. Omitting the derivative would change even the highest-length rational coefficients.
+
+Consider two candidate weight-eight directions, $R$ from \eqref{eq:transverserepair} and
+\begin{equation}
+ R_{\rm s}=-\frac{u}{d(u-v)},\qquad
+ R-R_{\rm s}=\frac{u^2}{d(u-v)^2}
+     =\frac{U^2}{y(1-y)^2}+O(U^3).
+ \label{eq:simplepole}
+\end{equation}
+Their first native coefficients coincide. In the crossed frame the combination $R_{\rm s}+1/d=-v/[d(u-v)]$ cancels the constant term and gives the opposite first coefficient to $R$. Since $1/d$ is already present, both choices can pass the two first-order tests. The second native power resolves the difference.
+
+For each length-four word $w$, let $c_{P,w}$ denote its coefficient in the leading bare quartic of the pure function multiplying $P$. Write $P=\sum_j U^j P_j(y)$. By \eqref{eq:weightjet}, the same numbers $c_{P,w}$ determine the coefficients of that word at all three orders. For the spin series the three multipliers are
+\begin{equation}
+ P_0,\qquad P_1-P_0/y^2,\qquad P_2-P_1/y^2 .
+ \label{eq:jointjets}
+\end{equation}
+The first sum vanishes. We fit the last two sums simultaneously, allowing the coefficients of shorter words to vary independently over the rational spaces in Appendix~\ref{app:second}. This turns a comparison of pole orders into a test on graph moments alone.
+
+In $C_{353}+\operatorname{span}\{R,R_{\rm s}\}$ the two measured spin sequences select the following rational lift of the length-four coefficients,
+\begin{equation}
+ \sum_w c_{R,w}H_w=0,\qquad
+ \sum_w c_{R_{\rm s},w}H_w=\frac{H_{0001}-H_{0111}}{24}.
+ \label{eq:selectedpole}
+\end{equation}
+The normalization is fixed by $H_{0001}$ in \eqref{eq:transversepole}. In particular, replacing $R_{\rm s}$ by $R$ with the same first coefficient would add $1/[24y(1-y)^2]$ to the second coefficient of this word. The remaining freedom in $C_{353}$ after matching the first two orders changes the third only by a multiple of $(1-y)/y$. It cannot cancel that double pole.
+
+This result concerns the leading pure quartic in the chosen rational span. It leaves open whether $R$ contributes to other terms. The trial prefactor $R_{\rm s}$ has no known derivation as a graph residue. The full integral also has to reproduce lower spins, other logarithms and periods.
+
+\subsection{A lower-weight test from the same measurements}\label{sec:descent353}
+At length three a weight-eight pure function can itself contribute at positive powers. Its differential ties those powers together. Let $D_{P,a,w}$ be the coefficient of $L^4 H_w$ at order zero in the weight-seven function multiplying $\mathrm d\log a$ in that differential. For $|w|=3$ the contribution from differentiating the pure part at powers one and two has rational multipliers
+\[
+ P_0\rho_{a,1},\qquad P_1\rho_{a,1}+\tfrac12 P_0\rho_{a,2}.
+\]
+These are coefficients at fixed $y$ before the spin subtraction. The factor $1/2$ follows from the $k=2$ left side of \eqref{eq:weightjet}. A second positive-power step would cost another letter. The tangential derivative fixes two combinations of the same $D_{P,a,w}$. If $a=U^{r_a}a_0(y)(1+O(U))$, they obey
+\[
+ \sum_a D_{P,a,w}\,\partial_y\log a_0
+ = \frac{c_{P,0w}}{y}+\frac{c_{P,1w}}{1-y}.
+\]
+Thus one can eliminate the unknown differential coefficients before constructing a complete function basis.
+
+For the weight-seven list $\mathcal B\cup D_6\cup T$ of Appendix~\ref{app:transverse}, write $B_f$ for the length-three HPL part of the leading pure quartic multiplying the weight-seven prefactor $f$. Set $q=u-1$. Two of the resulting equations have a nonzero right side,
+\begin{align}
+ B_1-B_{1/q^2}+B_{v/(dq^2)}
+ &= B_{1/q}-B_{v/(dq)}-2B_{1/q^2}+2B_{v/(dq^2)}
+ \notag\\
+ &=\frac{H_{001}+2H_{011}+H_{101}+2H_{111}}{24}.
+ \label{eq:seven353}
+\end{align}
+Both hold with or without $R$ alongside $R_{\rm s}$. For example, if the three double poles in $D_6$ are absent, the constant prefactor must carry this particular HPL combination. The second equality then also requires a simple pole at $q=0$ in this list. The equations give necessary conditions within the reconstructed boundary and the specified alphabet. They do not impose integrability of an entire four-loop function.

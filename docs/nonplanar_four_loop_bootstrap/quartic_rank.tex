@@ -1,0 +1,32 @@
+\subsection{When further quartic data become predictions}\label{sec:quarticrank}
+For a fixed family there is a way to decide when the quartic logarithm has exhausted its ability to determine parameters. Suppose the first few measured degrees have rank $r$. Observing the same rank at the next ten degrees does not bound the eleventh. An upper bound follows directly from the differential of a pure function. Once that bound equals $r$, every later quartic moment is determined by the same $r$ combinations of parameters. Each new graph measurement then tests the family.
+
+To obtain the bound, set $z_{\rm loc}=t$, $\bar z_{\rm loc}=ct$ for generic slope $c$ and write $L=\log U=\log(ct^2)$. Collect the pure functions of weight $w$ into a column $F_w$ and set $F_0=1$. Let $D_{w,a}$ be the constant matrix multiplying $\mathrm d\log a$ in $\mathrm dF_w$, with the alphabet of \eqref{eq:alphabet}. On the ray,
+\begin{equation}
+ t\partial_t F_w=\sum_{m\ge0} t^m A_{w,m}(c)F_{w-1},\qquad
+ A_{w,m}(c)=\sum_a D_{w,a}[t^m]\,t\partial_t\log a .
+ \label{eq:rayoperator}
+\end{equation}
+Write $R_w=A_{w,0}$. The order of each letter at $t=0$ fixes this residue independently of the generic slope. For example, in the native frame $z,\bar z,d$ are proportional to $t$ and contribute only to $R_w$. The letter $1-v=t(1+c-ct)$ contributes both to $R_w$ and to positive powers. Let $\mathcal D_w$ consist of $R_w$ and the five matrices for letters with a nonconstant factor after their leading monomial is removed. In the crossed chart we interchange the two endpoints. In the inverse chart we act on the pure basis by its inversion character and transform the rational prefactors separately.
+
+Let $E_w$ be a space of possible pure coefficient vectors for logarithm powers \emph{at least four} at weight $w$, before multiplication by rational functions. A sufficient choice is
+\begin{equation}
+ E_4=\operatorname{span}\{R_4R_3R_2R_1\,1\},\qquad
+ E_w=\sum_{D\in\mathcal D_w}D E_{w-1}\quad(w>4).
+ \label{eq:rayclosure}
+\end{equation}
+Indeed, a weight-four quartic has only its constant radial term, with the scalar factor $1/(2^4\,4!)$. For $n>0$, writing $F_{w;n,j}=[t^n L^j]F_w$ gives
+\[
+ n F_{w;n,j}=\sum_{m=0}^n A_{w,m} F_{w-1;n-m,j}
+                 -2(j+1)F_{w;n,j+1}.
+\]
+Descending in $j$ proves containment in $E_w$. At $n=0$ and $j>4$ the residue acts on the previous logarithm power. For $j=4$ and $w>4$, a constant of positive weight would require the separate period data. It vanishes in the bare radial expansion used here. These statements concern the trial's bare normalization.
+
+For each rational sector $P$ at weight $w$, let $X_P$ map the free parameters to coefficients of $F_w$, with zeros in omitted parity components. Take a matrix $B_w$ with rows spanning $E_w^{\mathsf T}$. Stack $B_wX_P$ over all sectors into a matrix $C$. Multiplication by $P$, including a finite Laurent shift, and harmonic projection take only linear combinations of these rows. Consequently the measured quartic matrix $M$ satisfies
+\begin{equation}
+ \operatorname{row}(M)\subseteq\operatorname{row}(C).
+ \label{eq:rankcertificate}
+\end{equation}
+One can omit the affine offset in the rank comparison and carry it separately for predictions. All operations are over the chosen field, with nonzero denominators required for the recursions and projections. A finite-field equality of ranks does not establish equality in characteristic zero.
+
+For $I_{353}$ this test gives an economical choice of channel. In the 32-sector simple-pole trial described in Appendix~\ref{app:quarticrank}, the crossed quartic alone sees the entire joint space of quartic variations. Native and inverse measurements probe the same smaller subspace. The channel redundancy is useful because graph values in the two channels are independent tests of the proposed functions. Their joint discrepancy persists even when the period conditions are omitted. The two-power result \eqref{eq:selectedpole} remains a constraint on the highest-length terms, and the complete rational and pure function spaces remain undetermined.

@@ -1,0 +1,86 @@
+\subsection{Quartic rank and independent low-spin data}\label{app:quarticrank}
+The 32-sector trial with $R_{\rm s}$ fails a joint native and inverse quartic test even when the period restrictions are removed. The comparison below uses $p=1{,}000{,}003$ and the normalization of \eqref{eq:spinextract}. It distinguishes two questions. How many directions can any quartic measurement see? Do the measured values belong to that space?
+
+\textbf{Crossed-channel predictions.}
+For the 1147-parameter family above write $g_s=h_{s+4,s}^{(4)}$ in the crossed frame. In labeling \texttt{4123} the graph gives
+\[
+\begin{array}{c|rrrrr}
+s&49&50&51&52&53\\
+g_s&754440&364024&855222&679637&794316\\
+\midrule
+s&54&55&56&57&58\\
+g_s&169752&224585&675544&868401&956029
+\end{array}
+\]
+The first eight spins determine eight parameters. The remaining two satisfy the predictions fixed from the variable part of these rows before graph evaluation,
+\begingroup\setlength{\arraycolsep}{3.5pt}
+\[
+ \begin{pmatrix}
+ 796492&96343&344683&938194&915636&425076&731702&729387\\
+ 594023&425204&787283&483210&505583&906552&240949&828173
+ \end{pmatrix}
+ \begin{pmatrix}g_{49}\\[-3pt]\vdots\\[-3pt]g_{56}\end{pmatrix}
+ +\binom{g_{57}}{g_{58}}=\binom{353931}{458141}.
+\]
+\endgroup
+These tests also pass on the family without period conditions. Four further fixed coefficients agree. For the inverse quartic at $k=2$ the values at spins 65 and 66 are $473126,125319$. The native quartic at $k=2$ and spin 93 gives $238440$, and the inverse cubic at $k=0$ and spin 101 gives $110870$.
+
+The crossed measurements distinguish narrower second-entry choices. For example, adding only the diagonal letter at weight eight predicts $84512g_{49}+g_{50}=403438$. The observed combination is $406027$. Adding the diagonal and $(1-u)^2/u$ at weight seven instead predicts $879948g_{49}+g_{50}=191226$, against $341546$. Several larger choices fit this block. The question of the second entry becomes secondary once the unrestricted bare equations are inconsistent.
+
+\textbf{Upper and lower bounds.}
+After the ten crossed measurements, 1139 directions remain with one ordinary $\zeta_3$ slot and 1499 without period conditions. The former also includes the earlier $\zeta_7$ and $\zeta_5$ conditions. For the \texttt{4g} pure basis the spaces \eqref{eq:rayclosure} have dimensions $1,5,20,78,304$ at weights four through eight. The table gives both the upper bound \eqref{eq:rankcertificate} and the rank attained by harmonic projections through degree 56. They agree in every column.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Family & Native & Inverse & Native and inverse & Crossed & All three\\
+\midrule
+Without period conditions & 62 & 62 & 62 & 128 & 128\\
+One ordinary $\zeta_3$ slot & 16 & 16 & 16 & 59 & 59\\
+\bottomrule
+\end{tabular}
+\end{center}
+The crossed channel attains the upper bound at degree 35 in the first row and degree 30 in the second. For a direct check, let $C_{:,\mathcal I}$ denote independent columns of $C$ and solve $C=C_{:,\mathcal I}V$. We evaluate only the columns $\mathcal I$ and the offset. Multiplying the variable part by $V$ recovers the full projection. Direct evaluation on two additional slopes, $c=43,79$, reproduces every affine column. The certificate bounds the rank of the specified bare expansion over this field. It does not extend the physical graph data to unmeasured orders.
+
+\textbf{The low-spin contradiction.}
+The test set consists of 58 native and 52 inverse moments at degrees 45 through 56 with spins at most nine. Using just one frame, either set can be fitted without period conditions. Together their 110 rows have ranks $62/63$. With one ordinary $\zeta_3$ slot the ranks are $16/17$. Even the subset of 23 individual spins evaluated in two equivalent graph labelings has ranks $16/17$ in this second family.
+
+To specify the first discrepancy unambiguously we order by increasing degree, native before inverse, then increasing spin. We fit each independent row and use the first dependent row with an inconsistent value as a prediction. The result is conditional on this ordering.
+\begin{center}\small
+\begin{tabular}{@{}lrlrrrr@{}}
+\toprule
+Family & Row & Frame & Degree & Spin & Prediction & Graph\\
+\midrule
+Without period conditions & 63 & Native & 51 & 5 & 937325 & 422563\\
+One ordinary $\zeta_3$ slot & 17 & Inverse & 46 & 2 & 807285 & 236270\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each failure a linear combination annihilates the variable columns and leaves the difference in the offset. Repeating the projections with disjoint sets of slopes gives the same rows. The failure persists before imposing degree-80 regularity. With the leading and transverse constraints in place, adjoining the 110 rows to 203 earlier quartic rows gives ranks $293/294$ even without the extra radial equations. A change confined to period terms cannot repair this restricted family.
+
+\textbf{Testing more rational directions.}
+The second power fixed only the maximal-length coefficient of $R$. It is therefore consistent to test $R$ alongside $R_{\rm s}$ in the bulk. Set $h=u-v$ and retain the 32 sectors specified in Appendix~\ref{app:second}. The following eleven additions allow shorter words in the double pole and lower-weight terms at the same divisors,
+\begin{align*}
+ W=8 &: \quad R,\\
+ W=7 &: \quad \frac{1}{h^2},\ \frac{1}{dh^2},\ \frac{v}{dh^2},\
+       \frac{uv}{dh^2},\ \frac{v}{h^2},\ \frac{uv}{h^2},\ \frac{v}{h},\\
+ W=6 &: \quad \frac{1}{q^2},\ \frac{1}{dq^2},\ \frac{v}{dq^2}.
+\end{align*}
+Here $q=u-1$. These are hypotheses about integrated prefactors. None is inferred as an additional cut residue.
+
+All 110 low-spin measurements can be imposed in this 43-sector space. At the stage of fitting them they have rank 110, so the fit alone gives no prediction on this block. After six cubic observations, polynomiality of the radial coefficients of logarithm powers zero through four up to degree 80 reduces the dimension from 2635 to 2372. The $\zeta_7$ condition leaves 2354, the successive $\zeta_5$ conditions leave 1951 and 1868, and the successive $\zeta_3$ conditions leave 1868 and 1250. We checked all 313 additional native and inverse quartic rows using a second set of slopes starting at 43. The dimension of the joint quartic variation is 325. This is a consistency result for a finite-field projection, without a full period lift.
+
+To test smaller lists, first set the bare coefficients of every omitted sector to zero in the full solution. If the omitted block has affine offset $b$ and variable matrix $A$, the condition is $\operatorname{rank}(A)=\operatorname{rank}([A,b])$. This is a necessary test because it still permits period contributions on the omitted sectors. We then remove those sectors from the period equations and solve the reduced system.
+
+Of all $1+11+55+165=232$ choices retaining at most three of the eleven additions, only five pass the first test. Each keeps $R$ at weight eight and $v/h$ at weight seven. The third direction has weight seven in each case. In particular \eqref{eq:selectedpole} constrains the leading quartic of $R$ to vanish while leaving room for its other coefficients. The restricted search does not prove that either pole is required in every representation of the graph.
+
+All five reduced lists pass the separate period calculation through two ordinary $\zeta_3$ slots. We obtain the following dimensions after the same graph and regularity conditions.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Third addition at weight seven & $uv/(dh^2)$ & $v/h^2$ & $uv/h^2$ & $1/h^2$ & $v/(dh^2)$\\
+\midrule
+Free bare parameters & 838 & 879 & 826 & 816 & 842\\
+\bottomrule
+\end{tabular}
+\end{center}
+The common additions are $R$ and $v/h$ on top of the list already containing $R_{\rm s}$. Minimality here counts the added sectors in this eleven-element search, with the original 32 sectors held available. The common terms are empirical candidates for this function space. Distinguishing the five families requires new graph information, and a second prime and a full period lift remain outstanding.

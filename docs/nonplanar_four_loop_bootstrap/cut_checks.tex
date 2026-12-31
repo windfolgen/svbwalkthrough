@@ -1,0 +1,40 @@
+In runs using the revised \texttt{LeadingSingularity.wl} we used complete mode and searched up to weight drop three. The nine discrepancies were $I_{171},I_{252},I_{270},I_{272},I_{283},I_{295},I_{336},I_{352},I_{354}$. The nine omissions also occur in direct runs of the December 11 source before the change. The time-limited six-dimensional search for $I_{295}$ returned $1/d$ at drop two in one run and omitted it in another. Both runs lack the weight-five direction.
+
+The additional space covers all 41 archives in this comparison. It proposes extra directions on 20 graphs, including 11 whose raw graded spans already suffice. This is a calibration result. The new directions are stored separately from the residue trace and the depth reported by the cut search.
+
+\subsection{Radial tests of two open integrals}
+The following comparisons use the field with $1{,}000{,}003$ elements, space \texttt{2g} and the available graph boundaries. The early period tests impose the first-slot constraint at $\zeta_7$, then the first and first two slots at $\zeta_5$, then the first two at $\zeta_3$. They constrain the bare coefficients. A successful test at this stage does not give a full period lift. We use the weight-eight cut span $C_i$ after splitting parity, with the additions below. Write $q=u-v$ and define
+\begin{align}
+ A_u&=\{1/(ud),v/(ud)\}, & A_v&=\{1/(vd),u/(vd)\},\\
+ J&=\{1/d,1/q,1/(dq),v/(dq)\}, & E&=\{1,1/u,1/v\}.
+\end{align}
+All lists denote rational spans, closed under the indicated graph symmetry. In each trial the same lower list is used separately at weights seven and six.
+\begin{center}
+\small
+\begin{tabular}{@{}llllr@{}}
+\toprule
+Graph & Weight eight & Lower list & Symmetry & Free after period tests\\
+\midrule
+$I_{226}$ & $C_{226}+A_u+A_v$ & $J$ & none imposed & 116\\
+$I_{279}$ & $C_{279}+A_u$ & $J+E+\{v/q\}$ & $S=v$ & 57\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At maximum radial degree 48 we use 30 slopes $c=2,\ldots,31$ and all powers $0,\ldots,4$ of the logarithm. We constrain the native frame before the crossed one. For $I_{226}$ the native regularity equations remove 74 directions. The crossed rank is 40 and the augmented rank 41. For $I_{279}$ the corresponding numbers are 35, 12 and 13. After the native constraints through degree 48, the first crossed contradictions occur at degree 39 in the linear logarithm for $I_{226}$ and degree 40 in the constant term for $I_{279}$. These tests use no graph moments beyond the original fits. The two reconstructed rational candidates $I_{283}$ and $I_{354}$ satisfy the same regularity conditions in all three frames.
+
+\subsection{Changing the order of the constraints}
+For Table~\ref{tab:slot2-obstruction} the $I_{226}$ fit also includes new native cubic data at degrees 18--20 and quartic data at 27--30. In one order of elimination, we impose the graph and radial constraints first and then restrict the second slot. In the other order, we restrict the slot directly on the family left by $\zeta_5$ and then impose the graph and radial equations. At degree 48 the two affine spaces agree in each example. We check the rank of the concatenated tangent matrices with the difference of origins appended.
+
+Deeper tests separate the two cases. We impose each frame through the chosen maximum degree before moving to the next. The order of the first contradiction below is conditional on these earlier equations.
+\begin{itemize}
+\item For $I_{226}$ the diagonal extension leaves 56 directions through degree 64. Starting from that family, imposing native regularity through degree 80 leaves 24. In the crossed frame the ranks are 22 and 23, with a contradiction in the constant term at order 76.
+\item For $I_{279}$ the same extension leaves 97 directions after the native constraints through 64. The crossed equations have ranks 36 and 37, with a contradiction in the degree-52 constant term. The alternative that relaxes weight seven alone fails in the native quadratic logarithm at degree 70 when extended from degree 48 to 80.
+\end{itemize}
+These rejections concern the specified combinations of prefactors, letter positions, graph data and prime. A change in any of these inputs requires a fresh test.
+
+\input{lightcone_tests}
+
+\subsection{Obtaining a leading boundary on a non-constructible graph}
+For a rotated graph with exponent $g_{12}$ on edge $(1,2)$, the leading-power calculation uses $m_G=\mu_f-g_{12}$ as the exponent argument of \texttt{asymptoticexpansion} in \texttt{HyperlogProcedures 0.8}. One expands in the regulator and retains its finite term. This supplies $N_0$ even when direct construction of the full function is unavailable. The explicit $\zeta_7$ coefficients are particularly useful because they test period terms that disappear from a bare symbol. A boundary at one cusp constrains a combination of rational prefactors. It generally cannot identify a unique prefactor without further input from the other frames.
+

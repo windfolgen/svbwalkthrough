@@ -1,0 +1,83 @@
+\section{From cut prefactors to boundary conditions}\label{sec:descent}
+A residue is a local property of the integrand. A rational factor in a completed function can multiply several different weights. We therefore ask two separate questions. Does the cut list span the rational functions at the highest weight? Does it place each function at every weight where the integrated answer uses it?
+
+\subsection{How to compare two prefactor bases}
+At fixed total weight and explicit period, write $a_{j,w}$ for the coefficient of the word $w$ in sector $j$. The quantity to compare with a cut span is
+\begin{equation}
+  P_w(u,v,d)=\sum_j a_{j,w}P_j(u,v,d).
+\end{equation}
+For example, two sectors with opposite word coefficients require only their difference. Counting the printed prefactors separately would impose a stronger condition. We first row-reduce the coefficient vectors over $\mathbb Q$. We then substitute $u=z\bar z$, $v=(1-z)(1-\bar z)$, $d=z-\bar z$, clear a common denominator, and compare the ranks of polynomial coefficient matrices before and after adjoining the independent $P_w$. This includes the relation for $d^2$ exactly.
+
+All 41 direct rational archives pass the weight-eight comparison. The raw cuts miss lower weights in nine cases. For $I_{283}$ the only extra direction is $1/d$, repeated at weights seven, six and five. For $I_{354}$ the missing even directions at weights seven and six span the full triplet $G$. Their presence at weight eight alone would hide the discrepancy in an ungraded comparison.
+
+\subsection{An empirical proposal for lower weights}
+Call two integration vertices a shared pair if a numerator joins them and both have denominator lines to at least four common vertices. Define a derivative seed by membership of $1/d$ in either of the first two positive weight-drop spans. The following prescription supplies a small additional trial space.
+\begin{itemize}
+\item With a derivative seed, or with a shared pair and $1/d$ in the weight-eight span, try $1/d$ at weights seven and six and allow it for explicit periods at weight five.
+\item With both a derivative seed and a shared pair, try $G$ at weights seven and six if all three directions belong to the weight-eight span.
+\end{itemize}
+These are hypotheses for an OPE fit. They leave the recorded residues unchanged. The four common denominator lines suggest examining two box constraints with the same four reference points. They do not by themselves establish the order of a pole of the full integral. In particular $I_{352}$ uses none of the suggested lower-weight Gram terms. Appendix~\ref{app:checks} quantifies the excess directions.
+
+\subsection{What a double pole constrains}
+The weight-eight cut of $I_{226}$ contains $v/[d(u-v)^2]$. Let $q=u-v$ and consider the singular terms $vF/(dq^2)+B/q$ at fixed $v$, with $F$ and $B$ regular there. If this is the only double pole after combining equivalent prefactors, regularity requires
+\begin{equation}
+ d^2=1-4v-2q+q^2,\qquad
+ F(0,v)=0,\qquad B(0,v)=-\frac{v}{d_0}\partial_q F(0,v),\quad d_0=d|_{q=0}.
+\end{equation}
+The last identity is the first normal derivative condition. It couples different weights because differentiation removes the last letter of an iterated integral. The derivative of $1/d$ drops out since it multiplies $F(0,v)$.
+
+There is a convenient way to evaluate this derivative away from $d_0=0$. Since the tangential derivative of $F(0,v)$ vanishes, one may replace $\partial_q$ by $\mathcal V=\partial_q-2v\partial_v$ in the $(q,v)$ chart. On $q=0$, $\mathcal Vd=-d_0$, $\mathcal Vz=\bar z$ and $\mathcal V\bar z=z$. Two examples illustrate the simplification,
+\begin{equation}
+ \frac{v}{d_0}\mathcal V\log(z/\bar z)=-1,\qquad
+ \frac{v}{d_0}\mathcal V\log(1-u)=\frac{v}{d_0}\left(-2+\frac{1}{1-v}\right).
+\end{equation}
+Thus simple poles of either parity deserve a test. Write $F_q$ for the coefficient of $\mathrm d\log q$ in the differential of $F$. For a last entry $q$, the term $F_q\,\mathcal V\log q=F_q/q$ requires its own limit. Even when $F_q(0,v)=0$, its first derivative can contribute. One cannot infer a vanishing last-entry function just by omitting a prefactor from the trial.
+
+\subsection{A boundary condition that needs no graph moments}
+At fixed degree $n$ and logarithm power $\ell$, evaluate a candidate on several slopes $c_i$. Put $T_{is}=H_{n,s}(c_i)$ and let $Y$ collect the values for the affine origin and the free directions. The OPE in \eqref{eq:ope} forces the ray polynomial to have degree at most $n$ and coefficients symmetric under reversal. Thus if $L_T$ spans the left nullspace of $T$, impose
+\begin{equation}
+ L_T Y\binom{1}{t}=0.
+\end{equation}
+This eliminates the unknown harmonic coefficients. It applies to the entire affine family before the graph has supplied the value of any spin at this degree. For example, at degree two the allowed polynomial is $a(1+c+c^2)+bc$. Three slopes already impose one condition, equality of the constant and quadratic coefficients of the interpolant. A pole $1/u$ can move a higher-degree term down by two radial orders, so this condition is informative even for a function assembled from individually regular iterated integrals.
+
+Testing the origin alone would incorrectly reject families in which a linear combination cancels the offending powers. We solve the extra equations on $t$ and compare their rank with the augmented rank. A strict increase rejects that space over the chosen field. Passing finitely many slopes and orders is only a necessary test. Examples and the precise restrictions used for $I_{226}, I_{279}$ and $I_{353}$ are given in Appendix~\ref{app:checks}.
+
+
+\subsection{Which period constraint needs to change?}
+
+When a fit fails, it is useful to vary a period constraint while keeping the bare prefactors fixed. Distinguish total weight $W$ from word length. Because $\zeta_3$ carries weight three, a sector of total weight $W \in \{8,7,6\}$ in the explicit $\zeta_3$ grade multiplies $\zeta_3$ by a single-valued function of word length $W-3 \in \{5,4,3\}$.
+
+Over $\mathbb{F}_p$ at $p=1{,}000{,}003$, we test $I_{226}$ and $I_{279}$ in \texttt{2g}, deferring trial details to the appendix. Using the available graph moments and radial polynomiality in all three frames at degrees up to 48 and logarithm powers zero through four, we vary only the second native slot of the explicit $\zeta_3$ grade separately at $W=8,7,6$, keeping the first slot ordinary (Table~\ref{tab:slot2-obstruction}).
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{Remaining bare dimensions at degree 48. A dash denotes inconsistency. Unmentioned weights keep only the ordinary letters in the second slot.}
+  \label{tab:slot2-obstruction}
+  \begin{tabular}{lrr}
+    \toprule
+    Second-slot allowance on $\zeta_3$ & $I_{226}$ (\texttt{2g}) & $I_{279}$ (\texttt{2g}) \\
+    \midrule
+    Full alphabet at $W=8,7,6$ & $170$ & $162$ \\
+    Ordinary only at $W=8,7,6$ & --- & --- \\
+    $W=8$ adds $d^2/u$ only & $120$ & $91$ \\
+    $W=8$ adds all extra except $d^2/u$ & --- & --- \\
+    $W=7$ adds all extra & --- & $48$ \\
+    $W=7,6$ add all extra letters & --- & $62$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+
+In both trials the diagonal $d^2/u$ alone in the second slot at total weight eight gives the same bare space as allowing all four extra letters there. Admitting the other three together while excluding the diagonal fails. The result is particularly selective for $I_{226}$, since even relaxing weights seven and six together cannot give a consistent fit. For $I_{279}$ relaxing weight seven alone gives a distinct alternative.
+
+The targeted change is useful as a test before expanding the bare ansatz. It is a finite-field result at a specified boundary depth. For example, the diagonal-only $I_{279}$ trial encounters a further obstruction in the crossed frame when one increases the order. Appendix~\ref{app:checks} gives the deeper tests.
+
+\subsection{A first-entry test before the period lift}
+For $I_{353}$ a cheaper diagnostic is available. Contract the first five entries of a bare weight-eight symbol with the $\zeta_5$ part of the connection to a different cusp. In the remaining length-three word, test the coefficient of every first letter outside the ordinary alphabet. This is a linear test on the bare solution before any free $\zeta_5$ coefficients are fitted. It assumes the specified connection and ordinary first entries for the transported period functions.
+
+More explicitly, let $C_f(a_1,\ldots,a_5)$ denote this connection functional for frame $f$ and let $s_{a_1\ldots a_8}$ be one sector's bare word coefficients. The restricted bootstrap requires
+\[
+  \sum_{a_1,\ldots,a_5} C_f(a_1,\ldots,a_5)\,
+  s_{a_1\ldots a_5\,b\,i\,j}=0,\qquad b=4,5,6,7,
+\]
+for each suffix $i,j$. Apply these rows to the affine family, including its origin. If the augmented rank rises, changing a later $\zeta_3$ slot cannot fix the discrepancy. The first checks should then concern the connection, the first-entry assumption and the bare prefactors.

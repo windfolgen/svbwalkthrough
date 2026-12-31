@@ -1,0 +1,75 @@
+\subsection{Graph calculation and tests at the second transverse power}\label{app:second}
+\textbf{Reusing angular integrals.}
+For the quartic the four internal radii are ordered between the two moving external radii. A cut between consecutive radii sees several edges. A denominator contributes a harmonic of rank $r$ at radial power $r$. A numerator can have radial power $\nu$ greater than its angular rank $r$. For a single numerator the pairs $(r,\nu)$ are $(0,0),(1,1),(0,2)$ with coefficients $1,-1,1$.
+
+At cut $i$ let $2b_i$ be the radial exponent from measures and monomial factors of the normalized graph, before these harmonic expansions. Define the available excess by
+\[
+ t_i=k-b_i-\tfrac12\sum_{e\ {\rm crossing}\ i}(\nu_e-r_e).
+\]
+The rank sum must be $s+2t_i$ to give radial degree $s+2k$. Negative $t_i$ cannot couple to spin $s$. Using a highest magnetic component on the external legs, the deficits of the two magnetic indices from their respective maxima each sum to $t_i$. These deficits are bounded by two for the present calculation even at very high spin.
+
+A future vertex needs only four integers $(r_{\rm in},a_{\rm in},b_{\rm in},j)$. The first three sum incoming ranks and the two deficits. The fourth records a monomial power in the angular integral. At the next vertex the change $\delta=t_{\rm after}-t_{\rm before}$ fixes the outgoing totals to
+$(r_{\rm in}+2\delta,a_{\rm in}+\delta,b_{\rm in}+\delta)$.
+To see why $j$ suffices, use unnormalized symmetric powers of the $\mathrm{SU}(2)$ matrix on the unit three-sphere. For an edge of rank $r$ and deficits $a,b$ the binomial expansion gives the polynomial
+\[
+ P_{r,a,b}(x)=\sum_j {r-b\choose j}{b\choose a-j}x^j .
+\]
+Use this polynomial with sign $(-1)^{a+b}$ at the outgoing end and interchange $a,b$ at the incoming end. After magnetic balance, a product term of total degree $j$ integrates to
+\[
+ (-1)^j\int_0^1 t^j(1-t)^{H-j}\,\mathrm dt
+       =\frac{(-1)^j}{(H+1){H\choose j}},
+\]
+where $H$ is half the total incident rank, including any external projection. Here $t$ is the squared modulus of an off-diagonal entry, uniform under normalized Haar measure. Assignments giving the same four integers at every remaining vertex therefore have identical remaining integrals. Sum their coefficients once and reuse the remaining integral. The two external projections and the ordered radial logarithms supply the factor $(s+1)^2/4!$.
+
+For $I_{353}$ the first 31 native $k=2$ moments agree with the separate angular calculation. At degree 30 and spin 26 both give $495242$ modulo $1{,}000{,}003$. In labeling \texttt{2143} the angular calculation took about 34 seconds, the earlier specialized projection 2.5 seconds and the grouped calculation 0.59 seconds in individual runs. These timings depend on the graph and labeling.
+
+\textbf{A direct rank test.}
+Use 117 native spins for $k=1$ and 93 for $k=2$, beginning at spin zero. At each power allow the empty word and the seven words of lengths one through three ending in 1. Give each an independent polynomial of degree at most six after multiplication by $y^4(1-y)^2$ at $k=1$, and degree at most nine after multiplication by $y^6(1-y)^3$ at $k=2$. These bounds contain the products of the prefactor coefficients with $1,\rho_{a,1},\rho_{a,2}$ and $\rho_{a,1}\rho_{b,1}$ at their allowed powers, including the spin subtraction. The check uses $\mathcal B\cup D_6\cup T$ at weight seven and $\mathcal B\cup S\cup T$ at six. Negative Laurent terms removed when taking the nonnegative spin series can be absorbed in the empty word.
+
+For the eight length-four words use \eqref{eq:jointjets} and eliminate the order-zero equation first. With one new direction this gives six parameters per word. There are $8(7+10)+8\cdot6=184$ columns and $(117+4)+(93+6)=220$ equations, including the zeros from clearing denominators. We obtain identical ranks at $p=1{,}000{,}003$ and $1{,}000{,}033$.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Directions added to $C_{353}$ & Columns & Rank & With graph values\\
+\midrule
+$R$ & 184 & 184 & 185\\
+$R_{\rm s}$ & 184 & 184 & 184\\
+$R, R_{\rm s}$ & 192 & 192 & 192\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the inconsistent system $Xc=g$ a row $v$ satisfies $vX=0$ and $vg=1$ in each field. For both consistent systems the solutions are unique in the displayed finite spaces. This test uses the graph data directly.
+
+\textbf{Rational reconstruction.}
+For $F_2$ alone use $Y^4(1-Y)^2$ and degree at most six. Training on spins $0$ through 72 gives rank 77 on 112 columns including the clearing zeros. A short lattice vector gives the candidate below. Its coefficients reproduce spins 73 through 92 at both primes and spins 0 through 51 modulo $1{,}000{,}037$. After \eqref{eq:secondshift}, the two rational functions $F_1,F_2$ reproduce every coefficient in both full-column-rank solutions above, including the shorter words. These finite checks do not prove an identity at arbitrary spin.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+$w$ & Coefficient of $H_w(Y)$ in $48Y^4(1-Y)^2 F_2(Y)$\\
+\midrule
+$\varnothing$ & $2 Y^{3} \left(Y - 1\right)$\\
+$1$ & $2 Y \left(Y - 1\right) \left(Y^{2} - 3 Y + 3\right)$\\
+$01$ & $Y \left(Y - 1\right)^{2} \left(4 Y^{2} - Y + 12\right)$\\
+$11$ & $Y \left(Y - 1\right) \left(4 Y^{3} - 15 Y^{2} + 24 Y - 11\right)$\\
+$001$ & $- 2 Y \left(Y - 1\right) \left(4 Y^{4} - 11 Y^{3} + 7 Y^{2} + 9 Y - 8\right)$\\
+$011$ & $- 4 Y \left(Y - 1\right)^{3} \left(4 Y^{2} - 5 Y - 3\right)$\\
+$101$ & $- \left(Y - 1\right)^{2} \left(8 Y^{4} - 18 Y^{3} + 8 Y^{2} + 9 Y + 12\right)$\\
+$111$ & $- \left(Y - 1\right) \left(16 Y^{5} - 64 Y^{4} + 68 Y^{3} - 21 Y^{2} + 11 Y - 12\right)$\\
+$0001$ & $2 Y^{2} \left(2 Y^{4} - 7 Y^{3} + 9 Y^{2} - 5 Y + 2\right)$\\
+$0011$ & $- 4 Y^{2} \left(Y - 1\right)^{2}$\\
+$0101$ & $4 Y \left(Y - 1\right)^{2} \left(Y^{2} - 2 Y + 2\right)$\\
+$0111$ & $- 2 Y \left(6 Y^{5} - 21 Y^{4} + 33 Y^{3} - 31 Y^{2} + 18 Y - 4\right)$\\
+$1001$ & $2 \left(Y - 1\right)^{2} \left(2 Y^{4} - 5 Y^{3} + 3 Y^{2} - 14 Y + 16\right)$\\
+$1011$ & $- 4 \left(Y - 1\right)^{2} \left(2 Y^{3} - Y^{2} + 8 Y - 8\right)$\\
+$1101$ & $- 4 \left(Y - 1\right)^{2} \left(Y^{2} + 4 Y - 8\right)$\\
+$1111$ & $- 2 \left(Y - 1\right)^{3} \left(6 Y^{3} + Y^{2} + 6 Y + 16\right)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Tests of complete trial spaces.}
+The 491-, 562- and 581-parameter families of Appendix~\ref{app:inverse-slots} can be distinguished by six moments at $k=2$ and low-spin quartics. The six use native degrees 30 through 34 and inverse degree 32. At $p=1{,}000{,}003$ the first family predicts $868301$ for a fixed native combination, against $977378$ from the graph. The second fails on 20 low-spin rows at ranks $13/14$. The third passes all 26 rows, then fails on adding 63 more, at cumulative ranks $76/77$. Even after dropping all period restrictions on this third trial, 140 low-spin rows have ranks $140/140$, while adding the six $k=2$ rows gives $140/141$.
+
+The same distinction matters for the new prefactor. With $R_{\rm s}$, the two equations \eqref{eq:seven353} and three homogeneous equations hold on all 1145, 1249 and 1445 affine columns, including the constant column, of three fits before imposing radial regularity through degree 80. They use 84 native $k=2$ spins. After regularity we test 203 further quartic rows, counting overlaps. With $D_6\cup T$ and $S\cup T$ added at weights seven and six, the \texttt{3g} trial fails in the native frame at $73/74$. Keeping $R$ as well gives an inverse failure at $19/20$. With $P\cup\{1/q^2\}\cup T$ and $T$ at the two weights, the \texttt{4g} trial fails in the inverse frame at $99/100$. Each inconsistency occurs before imposing periods.
+
+\input{second_status}

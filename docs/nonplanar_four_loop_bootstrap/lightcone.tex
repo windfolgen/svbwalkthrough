@@ -1,0 +1,53 @@
+\section{Choosing prefactors from a light-cone coefficient}\label{sec:lightcone}
+The leading light-cone expansion tests whether a cut basis can carry the functions that a graph requires. It can also tell us which weight is missing. We illustrate this with $I_{353}$. The computation uses the coefficient of the fourth power of the logarithm, which we call the quartic coefficient.
+
+\subsection{A rational span test at fixed word length}
+In a local frame put $U=z_{\rm loc}\bar z_{\rm loc}$, $V=(1-z_{\rm loc})(1-\bar z_{\rm loc})$, $Y=1-V$ and $L=\log U$. The leading graph datum at exponent $\mu$ is the coefficient of $U^\mu L^4$ at fixed $Y$. For the leading term we can equivalently set $z_{\rm loc}=y$ and $\bar z_{\rm loc}=U/y$, with $Y=y+O(U)$. When a prefactor starts below $\mu$, we must cancel the earlier powers in the sum before identifying $y$ and $Y$.
+
+Consider a pure function $F_W$ of weight $W$ with differential $\mathrm d F_W=\sum_a F_{W-1,a}\,\mathrm d\log a$. Write its bare expansion as $\sum_{k,\ell}U^k L^\ell F_{W;k,\ell}(y)$, with $k\ge0$, and write $U\partial_U\log a=\sum_{j\ge0}\rho_{a,j}(y)U^j$. The coefficients $\rho_{a,j}$ are rational functions of $y$. Equating coefficients gives
+\begin{equation}
+ k F_{W;k,\ell}+(\ell+1)F_{W;k,\ell+1}
+   =\sum_a\sum_{j=0}^{k}\rho_{a,j}F_{W-1,a;k-j,\ell}.
+ \label{eq:weightjet}
+\end{equation}
+At $k=0$, taking $\ell$ logarithms consumes $\ell$ entries. The remaining leading term at the bare grade has harmonic-polylogarithm (HPL) length $W-\ell$. At $k>0$, solving \eqref{eq:weightjet} in descending $\ell$ expresses the coefficient through lower weights. The length is at most $W-\ell-1$. This is the loss of one letter that makes the test useful.
+
+Use the HPL convention $H_\varnothing=1$, with leftmost integration kernels $\mathrm dy/y$ and $\mathrm dy/(1-y)$ for 0 and 1. At fixed HPL length, compare the rational functions multiplying each independent word. In particular, if every weight-eight prefactor starts at $U^\mu$ or later, none can supply a length-three word in the bare leading quartic. At weight seven a constant prefactor starting one power earlier also cannot supply it. Its positive-power function coefficient has length at most two. A nonconstant earlier prefactor must be expanded itself. Its coefficient at order $\mu$ can still multiply a leading length-three word.
+
+\subsection{An obstruction in the inverse frame}
+For $I_{353}$ take $U=1/u$ and $V=v/u$. Then $\mu=1$, $d=-Y/U+O(1)$ on the chosen sheet. The leading quartic comes from the graph's single leading radial ordering in this channel. Integrating its rational component with the quartic factor $1/4!$ gives the following length-three part,
+\begin{equation}
+ -\frac{H_{001}+2H_{011}}{24}
+ +\frac{1-Y}{24Y}\big(H_{101}+2H_{111}\big).
+ \label{eq:353quartic}
+\end{equation}
+The arguments of all HPLs here are $Y$. The same expression can be checked coefficient by coefficient against the highest-spin graph moments.
+
+Let $q=u-1$. The parity-resolved weight-eight cut span in this example is
+\begin{align}
+ C_{353}=\operatorname{span}_{\mathbb Q}\bigg\{
+ &\frac{1}{d},\ \frac{1}{dq},\ \frac{1+u-v}{d^2},\ \frac{u}{d^2},\
+ \frac{uv}{dq^2},\ \frac{1}{d}-\frac{uv(1+u)}{dq^3}\bigg\}.\label{eq:cut353}
+\end{align}
+Each of these six rational functions starts at least at order $U$. With the weight-seven trial $\mathcal B=\operatorname{span}_{\mathbb Q}\{1,1/d,G\}$, where $G$ is the three-element set of even Gram directions, the available coefficients of $U$ span only $1/Y$ and $1/Y^2$. The constant in the $H_{001}$ coefficient of \eqref{eq:353quartic} is outside this span. Multiplying by $Y^2$ makes the contradiction a comparison of a quadratic polynomial with a linear one. This exclusion is conditional on the indicated upper-weight span and on the pure-function expansion. An earlier weight-eight pole would require the positive-power terms in \eqref{eq:weightjet} to be tested again.
+
+\subsection{Why the numerator of a double pole matters}
+Two useful additions at weight seven are $1/q$ and $v/(dq)$. Their leading coefficients are $1$ and $(Y-1)/Y$, precisely the two shapes required by \eqref{eq:353quartic}. The leading light-cone condition alone cannot fix all subleading poles.
+
+To probe these, examine the triple pole of $R_3=1/d-uv(1+u)/(dq^3)$. Assume that its pure coefficient $F$ is regular at $q=0$ and that it is the sole triple-pole contribution. Away from the branch points, $d_0=d|_{q=0}$ obeys $d_0^2=v(v-4)$. Regularity implies $F(0,v)=0$, so its tangential derivative vanishes. The triple pole therefore contributes $-2v\,\mathcal W F/d_0$ to the double-pole coefficient, where $\mathcal W=(\partial_q)_v+2(\partial_v)_q$. The shift by the tangent is chosen so that
+\begin{align}
+ \left.\frac{v}{d_0}\mathcal W\log\frac{z}{\bar z}\right|_{q=0}
+ &=\frac{v(v-4)}{d_0^2}=1, &
+ \left.\mathcal W\log\frac{1-z}{1-\bar z}\right|_{q=0}&=0 .
+\end{align}
+Thus the differentiated odd term can require an even $1/q^2$ direction. Also $\mathcal W\log(1-v)=-2/(1-v)$ and $\mathcal W\log(u-v)=-1/(1-v)$ on the divisor. Other letters can require other directions, and a final $\mathrm d\log q$ requires its own limiting calculation. The derivative identifies a candidate. The graph tests in Appendix~\ref{app:checks} discriminate between $1/q^2$ and $v/q^2$ in a specified trial. They leave $I_{353}$ open.
+
+
+\subsection{Selecting a measurement that separates two trials}
+Suppose the possible values of several unmeasured spins are $a+Ax$ in one family and $b+By$ in another. Here $a,b$ are fixed vectors, and the columns of $A,B$ describe changes with the free parameters $x,y$. To separate the families, look for a row $w$ such that
+\[
+ wA=wB=0,\qquad w(a-b)=1.
+\]
+This is possible precisely when adjoining $a-b$ increases the rank of $[A,-B]$. The measured combination then has definite, distinct predictions $wa$ and $wb$ even if both families have hundreds of parameters. A graph value can disagree with both. This criterion chooses measurements that test the assumptions of the bootstrap before we invest in determining all its coefficients.
+
+\input{transverse}

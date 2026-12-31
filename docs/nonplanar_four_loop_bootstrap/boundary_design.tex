@@ -1,0 +1,91 @@
+\section{Which boundary data determine a mixed-weight integral?}\label{sec:design}
+
+Write $U=u_{\rm loc}$ in a chosen frame. The practical decision is whether to evaluate another expensive coefficient of $\log^4 U$, change the expansion frame, or lower the power of the logarithm. The calculation below separates the cost of a moment from the information it can provide. We first change frame to simplify the graph. We then compute the rank of the proposed observation on the remaining coefficient space.
+
+\subsection{Chart relabeling, angular rank, and the residue ceiling}
+
+In conformal cross-ratios $u=z\bar{z}$, $v=(1-z)(1-\bar{z})$, and signed square root $d=z-\bar{z}$, each OPE frame (native \texttt{1234}, crossed \texttt{1432}, or inverse \texttt{1324}) uses local variables $z_{\mathrm{loc}},\bar{z}_{\mathrm{loc}}$, cross-ratios $U=z_{\mathrm{loc}}\bar{z}_{\mathrm{loc}}$ and $V=(1-z_{\mathrm{loc}})(1-\bar{z}_{\mathrm{loc}})$, and $L=\log U$. Dividing a conformal integral $I$ by its leading power $U^{\mu}$, with local exponent $\mu$, defines the normalized function $J=U^{-\mu}I$. Bare coefficients exclude explicit zeta values, and modular linear algebra runs over the finite field $\mathbb{F}_p$ with primes $p_1=1{,}000{,}003$ and $p_2=1{,}000{,}033$.
+
+With external point $1$ at $0$ and point $4$ at $\infty$, we estimate the cost by counting denominator edges among the remaining vertices. The Klein four-group $K_4$ of double transpositions (\texttt{1234}, \texttt{2143}, \texttt{3412}, \texttt{4321}) preserves $(U,V)$ and the kinematic factor $x_{13}^2 x_{24}^2$, so a sparser $K_4$ relabeling leaves normalized coefficients unchanged at every degree. Adjoining the external swap $S(z_{\mathrm{loc}})=z_{\mathrm{loc}}/(z_{\mathrm{loc}}-1)$ forms an eight-frame orbit requiring no integral symmetry. With $\delta=1$ when $S$ is applied, $\delta=0$ otherwise, and $e$ the exponent of edge $(2,3)$ after relabeling, stripping $V^e$ yields the measured series
+\begin{equation}
+  V^{-e-\delta\mu}\, J\!\left(S^{\delta}(z_{\mathrm{loc}}),\, S^{\delta}(\bar{z}_{\mathrm{loc}}),\, L - \delta\log V\right).
+\end{equation}
+Putting $a=-e-\delta\mu$, the one-variable Taylor transform acts on both holomorphic and antiholomorphic indices via the lower-triangular matrix
+\begin{equation}
+  T_{ij} = (-1)^{j\delta} [x^{i-j}] (1-x)^{a-j\delta} \qquad (i \ge j),
+\end{equation}
+where $[x^k]$ extracts the $x^k$ coefficient. Shifting $L$ by $-\delta\log V$ mixes logarithms, adding $-4\delta\log V$ times the transformed quartic ($\log^4 U$) series to the cubic ($\log^3 U$) term. At total radial degree $n$, the two-index diagonal carries sign $(-1)^{n\delta}$, so recovering degree $n$ subtracts all lower degrees and divides by $(-1)^{n\delta}$. When lower degrees are missing, a double transposition can still be used directly.
+
+Angular projections evaluate on radial rays $z_{\mathrm{loc}}=r$ and $\bar{z}_{\mathrm{loc}}=cr$ at generic integer slopes $c$, giving $U=cr^2$. At radial degree $n$, the harmonic basis for spins $s \in \{n \bmod 2,\, (n \bmod 2)+2,\, \ldots,\, n\}$ is
+\begin{equation}
+  H_{n,s}(c) = c^{(n-s)/2} \sum_{j=0}^{s} c^j,
+\end{equation}
+verified by at least two surplus slopes. At $n=4$, the spin-$0,2,4$ polynomials are $c^2$, $c(1+c+c^2)$, and $1+c+c^2+c^3+c^4$. After expanding lower-order terms in $1-V$, the spin-zero harmonic coordinate equals $[c^2]P_4-[c]P_4$ for the degree-four ray polynomial $P_4(c)$. This subtraction eliminates both higher spins.
+
+Let $x$ be the bare coefficient vector in the integer-scaled symbol basis over $\mathbb{F}_p$. Imposing crossing symmetries, coupled divisor regularity, cached angular data, and selected boundaries leaves an affine space
+\begin{equation}
+  x = x_0 + K t, \qquad t \in \mathbb{F}_p^m,
+\end{equation}
+with particular solution $x_0$ and $m$-column tangent basis $K$. For a prospective angular block with linear prediction map $M$ and measured vector $b$, we compute the incremental rank of stacking $M K$ before graph evaluation. A greedy selector orders independent spin rows by increasing degree, prioritizing cheaper quartic over cubic logs, while zero-increment blocks still test consistency. Once $b$ is measured, the augmented matrix $X=[M x_0 - b \mid M K]$ separates data deficiency from obstruction. A row combination $w X=(1,0,\ldots,0)$ certifies inconsistency for that ansatz over $\mathbb{F}_p$, without excluding exceptional primes or a larger analytic family.
+
+Even arbitrarily deep cubic and quartic moments can miss directions in $K$. At each cusp $f$, let $\rho_f(a)$ be the $r$-order of symbol letter $a$, equivalently the constant term of $r\partial_r\log a$. For each independent weight and prefactor sector, we contract the first three entries of its differential system with $\rho_f$ keeping all suffixes, map the inverse channel to native via inversion characters, eliminate dependent suffix rows after each letter, and stack the maps on $K$ across all three channels. Because positive $r$-powers never raise the logarithm power in radial integration, only initial constant-power residues generate logarithms, so the third residue power isolates the regularized cubic logarithm up to normalization. In the bare system with zero regularized constants, any common kernel vector stays free of $\log^3$ and higher powers after integration and rational-prefactor multiplication. This stacked rank upper-bounds all cubic and quartic angular data for the bare graded system under the chosen cusp convention where modular divisions remain invertible, while sector cancellations may lower the achieved rank. A ceiling below $m$ signals that lower-logarithm data such as $\log^2 U$ or a tighter function-space restriction is required.
+
+\subsection{Period constraints, slot filters, and two worked examples}
+
+Top-weight rational prefactors span the parity-split leading-singularity list, supplemented at total weights seven ($W7$) and six ($W6$) by $1/d$ and the even Gram triplet
+\begin{equation}
+  G = \left\{\frac{u+v-1}{d^2},\, \frac{1+u-v}{d^2},\, \frac{1-u+v}{d^2}\right\}.
+\end{equation}
+At weight five both worked integrals contain a term of the form $\zeta_3 F_2/d$ with $F_2$ a weight-two function. It has no length-five bare symbol. Fitting only that symbol would leave the coefficient of $F_2$ invisible. We introduce this term when solving for the explicit periods.
+
+Letter-slot restrictions apply early without enumerating words. Let $D_{j,a}$ strip final letter $a$ from weight $j$ to weight $j-1$, and let rows of $F_{j-1}$ extract forbidden weight-$(j-1)$ words. Then $F_j$ spans $D_{j,a}$ for forbidden $a$ and $F_{j-1}D_{j,a}$ for allowed $a$, and its kernel restricts $[x_0 \mid K]$ by sector. Indices $0$ through $3$ span the ordinary harmonic-polylogarithm (HPL) letters. Write $Z=z/\bar z$ and $Q=(1-z)/(1-\bar z)$. For the slot tests we take logarithmic differentials in the following basis of the alphabet in \eqref{eq:alphabet}, in order from index $0$ to $7$,
+\begin{equation}
+ \left(u,\ \frac{v^2}{u},\ Z,\ \frac{Q^2}{Z},\ \frac{d^2}{u},\
+ \frac{(1-u)^2}{u},\ \frac{(1-v)(u-v)}{u},\ \frac{1-v}{u-v}\right).
+\end{equation}
+Thus index $4$ adds the diagonal modulo ordinary letters. The last three indices together add the divisors $1-u$, $1-v$ and $u-v$. At weight eight ($W8$), the space \texttt{2g} admits indices $5$ through $7$ in slots $7$ and $8$, \texttt{3g} starts at slot $6$, and both permit the Gram diagonal in slot $8$. Requiring ordinary letters in the first two period slots (\texttt{box} equal to two) is an explicit hypothesis. For example, \texttt{33477} permits only ordinary letters in slots one and two, admits the diagonal in slot three, and permits the full alphabet in slots four and five. Table~\ref{tab:slot-bounds} summarizes empirical per-slot maxima across $49$ full word records in the catalog, with digit $k$ permitting indices $0$ through $k$.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Empirical upper letter indices per slot across $49$ full word records by grade and total weights $W6$, $W7$, and $W8$.}
+  \label{tab:slot-bounds}
+  \begin{tabular}{llll}
+    \toprule
+    Grade & $W6$ & $W7$ & $W8$ \\
+    \midrule
+    Bare & \texttt{133333} & \texttt{1333447} & \texttt{13334477} \\
+    $\zeta_3$ & \texttt{333} & \texttt{3347} & \texttt{33477} \\
+    $\zeta_5$ & \texttt{3} & \texttt{33} & \texttt{334} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Both worked cases satisfy a sharper working restriction keeping bare lower weights inside HPL letters and restricting $\zeta_3$ to \texttt{33477} at $W8$ and ordinary letters below. The restriction is empirical. In particular, bare weight seven in $I_{177},I_{239},I_{252},I_{264},I_{266}$ and $R_{250}$ requires more than the four ordinary letters.
+
+\paragraph{Worked outcome for $I_{354}$.}
+For $I_{354}$ we impose $I(1/u,v/u)=u I(u,v)$. Besides the weight-eight prefactors we use $1/d$ and $G$ at both weights seven and six. In \texttt{3g}, native data through degree 29 and crossed data through degree 28 fix the bare coefficients separately at both primes. A second route uses \texttt{2g} and data through degree 23. The respective dimensions after the bare fit, the ordinary-letter restriction at lower weights, the $\zeta_7$ equations and the two-slot $\zeta_5$ equations are
+\[
+ 97\longrightarrow21\longrightarrow16\longrightarrow0 .
+\]
+The two routes give the same bare words. In the period lift, the restricted $\zeta_3$ space yields a unique solution immediately. With only a first-slot constraint, 221 directions remain before coupling $\zeta_3^2$.
+
+\paragraph{Worked outcome for $I_{283}$.}
+The symmetry here is $I(u/v,1/v)=v I(u,v)$. Start in \texttt{2g}, include $G$ at both lower weights and impose ordinary letters there in the bare part. After first-slot period tests, 80 directions survive over $\mathbb F_{p_1}$. The residue bound is 79. Projection through degree 36 attains it. The remaining direction first contributes to the spin-zero quadratic logarithm of degree four in all three frames.
+
+In a second trial keep only $1/d$ at weights six and seven. The native data reach degree 26. The crossed cubic and quartic logarithms reach degrees 23 and 27, respectively. The dimensions after the bare fit, the ordinary-letter restriction, and the $\zeta_7$, $\zeta_5$, $\zeta_3$ tests are
+\[
+ 108\longrightarrow85\longrightarrow81\longrightarrow51\longrightarrow0.
+\]
+The last test restricts the first two slots of the period functions. At $p_2$ we set the coordinates that vanished at $p_1$ to zero. This permits a reconstruction through degree 12. Without this support information, 322 directions would remain after early period tests. The second solve is conditional on the first.
+
+In the period lift, with the weight-five coefficient free, the two-slot $\zeta_3$ test leaves 32 directions and the $\zeta_3^2$ test leaves one. Either impose the observed lower-weight relation to $I_{171}$ or use the sharper slot filter in Table~\ref{tab:slot-bounds} with only ordinary letters below weight eight in the $\zeta_3$ grade. The latter route leaves nine directions at $\zeta_3$ and none after $\zeta_3^2$. Both routes give identical coefficients.
+
+The degree-four spin-zero quadratic logarithm never enters the fit. In both frames below, $\mu=0$. With $P_4$ now denoting the rational part of the $r^4 L^2$ coefficient, the candidate predicts
+\begin{equation}
+ ([c^2]-[c])P_4(c)=
+ \begin{cases}
+  75/32 & \text{in frame }\texttt{1432},\\
+  3245/2592 & \text{in frame }\texttt{1234}.
+ \end{cases}
+\end{equation}
+A direct graph evaluation of either projection tests a component that all the higher logarithms together miss in the wider trial.

@@ -1,0 +1,35 @@
+\subsection{The first transverse power tests weight eight}\label{sec:transverse}
+For $I_{353}$ the leading quartic vanishes in both the native frame $(U,V)=(u,v)$ and the crossed frame $(U,V)=(v,u)$. The first useful quartic in these two frames is therefore the coefficient of $U L^4$. We can compute many terms of this function without forming a full angular expansion at each degree.
+
+Let $h_{n,s}^{(\ell)}$ be the coefficient at degree $n$, spin $s$ and log power $\ell$ in $J=U^{-\mu}I$. With $z_{\rm loc}=y$ and $\bar z_{\rm loc}=U/y$, the spin polynomial is $\sum_{j=0}^s y^{s-j}(U/y)^j$. Multiplying it by $1-U/y^2$ leaves $y^s-U^{s+1}y^{-s-2}$. The second term has only negative powers of $y$. Thus for $s,k\ge0$,
+\begin{equation}
+ h_{s+2k,s}^{(\ell)}
+  =[U^k y^s L^\ell]\,(1-U/y^2)\,J .
+ \label{eq:spinextract}
+\end{equation}
+The first transverse power $k=1$ is just the spin two below the maximum. When the leading quartic vanishes and $\mu=0$, its generating series $\sum_s h_{s+2,s}^{(4)}Y^s$ gives the full $U L^4$ coefficient. Replacing $y$ by $Y$ here is legitimate because the term of order $U^0 L^4$ is zero.
+
+There are two independent calculations of \eqref{eq:spinextract}. On the graph side the quartic fixes all five successive radial cuts between the external radii. For each radial ordering, the sum of edge spins crossing a cut must be at least the external spin $s$ to couple to it. At degree $s+2$, after subtracting the minimal radial powers, the surplus is either zero or two. The first case couples to the maximal representation. The second requires the first lower representation as well. Summing these two possibilities with the angular projectors gives a short calculation for each spin. On the function side we expand the rational prefactors and use \eqref{eq:weightjet} before applying \eqref{eq:spinextract}. This avoids inferring a nearly maximal spin by subtracting large angular polynomials.
+
+The most informative word is $H_{0001}(Y)$. Reconstruction from graph moments gives the following candidate coefficients of this word in the first transverse quartic,
+\begin{equation}
+ C_{\rm native}(Y)=\frac{1}{24(1-Y)},\qquad
+ C_{\rm crossed}(Y)=\frac{1}{24Y(1-Y)} .
+ \label{eq:transversepole}
+\end{equation}
+Here $C$ denotes a rational coefficient in the HPL expansion, so an individual pole need not be a pole of the complete integral. Appendix~\ref{app:transverse} gives the tests of this reconstruction.
+
+Why does this probe the upper weight? Write a weight-eight prefactor as $P_0(y)+U P_1(y)+O(U^2)$. Its length-four contribution at $U L^4$ comes entirely from $P_1$ times the leading pure coefficient. By \eqref{eq:weightjet} the positive-power pure coefficient has length at most three. In the six-dimensional span \eqref{eq:cut353}, every $P_1$ has poles only at $y=0$. Hence none can supply the pole at $Y=1$ in \eqref{eq:transversepole}. This argument uses the pure-function class of Section~\ref{sec:lightcone}. The direct finite-field test in the appendix does not require the reconstructed coefficients as inputs.
+
+One additional direction suffices for this particular test. On the chosen sheets,
+\begin{equation}
+ R=\frac{uv}{d(u-v)^2}
+   =\begin{cases}
+      U/[y(1-y)]+O(U^2) & \text{native},\\
+     -U/[y(1-y)]+O(U^2) & \text{crossed}.
+    \end{cases}
+ \label{eq:transverserepair}
+\end{equation}
+Indeed $1/[y(1-y)]-1/y=1/(1-y)$, and $1/d+1/[d(u-1)]$ supplies $-U/y+O(U^2)$ in the native frame. Both combinations start at order $U$, preserving the leading zero. This first-order comparison leaves the pole order at $u=v$ undetermined. Appendix~\ref{app:inverse-slots} describes the corresponding inverse-frame tests of the period assumptions.
+
+\input{second_layer}
