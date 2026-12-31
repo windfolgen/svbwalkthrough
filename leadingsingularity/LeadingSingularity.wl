@@ -3780,8 +3780,9 @@ LeadingSingularities6D[integrand_, OptionsPattern[]] := Module[
         If[OptionValue["RunPattern6"] && inBudget[],
             Module[{adj = info["IntDenAdj"], d4Pure, seen6d = <||>,
                     tP6dEnd = AbsoluteTime[] + If[exhaustive, Min[3.0, timeBudget * 0.15], Min[1.5, timeBudget * 0.12]]},
-                d4Pure = Select[loops, Length[extMap[#]] + Length[adj[#]] == 4 &&
-                    FreeQ[info["IntNumEdges"], #] && FreeQ[info["ExtNumEdges"], #] &];
+                d4Pure = If[KeyExistsQ[info, "PolyNum"], {},
+                    Select[loops, Length[extMap[#]] + Length[adj[#]] == 4 &&
+                        FreeQ[info["IntNumEdges"], #] && Lookup[info["ExtNumMap"], #, {}] === {} &]];
                 If[Length[d4Pure] >= 2,
                     Do[
                         If[AbsoluteTime[] > tP6dEnd || ! inBudget[], Break[]];

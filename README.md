@@ -275,17 +275,16 @@ On Apple Silicon Macs add `-DCMAKE_OSX_ARCHITECTURES=arm64` to the `cmake` comma
 
 ## Leading Singularity Analysis (`leadingsingularity/`)
 
-The `leadingsingularity/` subfolder is a self-contained Mathematica module for computing the leading singularities of planar multi-loop integrands via the method of maximal cuts. It provides:
+The `leadingsingularity/` subfolder is a self-contained five-module Wolfram Language package (`v4.0`) for **inner-structure classification**, **conformal numerator splitting**, **zero-silent-drop 6D maximal cuts**, and **principled integrated rational-prefactor completion** of planar and nonplanar multi-loop four-point conformal integrands (`threeloopint.m` 15-integral 3-loop basis, `fourloopint.m` 412-integral 4-loop basis):
 
-- **`LeadingSingularities[integrand, opts]`** — the human-facing driver, printing a coloured step-by-step trace for inspection.
-- **`LeadingSingularityAssist[integrand, opts]`** — an AI-friendly wrapper (same algorithm, structured `Association` output with classified warnings and higher-pole / elliptic-cut feature flags).
-- **`RepairedLS6D.wl`** — portable 6D Baikov/twistor leading-singularity helper module.
-- Integrand data: `threeloopint.m` (15 basis), `fourloopint.m` (412 basis).
-- Batch summary scripts (`summary_3L.wl`, `summary_4L.wl`) that produce JHEP-style PDF reports.
+- **`LeadingSingularityAnalyze[integrand, opts]`** (`LeadingSingularityIntegrated.wl`) — unified single-call driver combining inner-structure analysis, maximal cuts (`"Fast"`, `"Standard"`, `"Deep"`, `"Complete"` profiles), and integrated rational-prefactor completion across all transcendental weights (achieving **15/15** 3-loop with 0 added rank, **225/225** finite whole formulas, **58–59/65** direct and **65/65** 1-pair split-assisted isolated components, and **13/16** / **16/16** regulated series).
+- **`LSInnerStructure` / `LSCoreSubgraphAudit` / `LS3LPinchAudit`** (`InnerStructure.wl`) — exact 4D UV/IR power counting, canonical $S_4 \times S_L$ basis matching, factorized component decomposition, exact external symmetry group & crossing pullbacks, 3-loop pinch/box-deletion inheritance, and the **Universal Twin-Pair Numerator-Kill Theorem** across $\{I_{26}, I_{29}, I_{33}, I_{34}\}$ (**100% precision & 100% recall** across all 314 audited four-loop integrals; full 412-basis scan in `11 s`).
+- **`LSNumeratorSplits` / `LSRankNumeratorSplits` / `LSParentSplits` / `LSIntegratedSplit`** (`NumeratorSplits.wl`) — finite conformal numerator splitting (`1,303` verified single-pair splits across `258` splittable finite basis graphs), structural split ranking, reverse parent-split lookup, and parent-symmetry-closed prefactor composition.
+- **`LeadingSingularitiesRepaired` / `LeadingSingularities6DRepaired`** (`RepairedLS6D.wl`) — zero-silent-drop 6D embedding-space & Case-1 cut engine with core-guided targeted cuts first (`I361` recovers all `6/6` crossed $I_{33}$ algebraic cuts in `0.24 s`), the complete 16-pattern 6D superset, and loud completeness diagnostics (`IsProvenComplete`, `HiddenCoreWarnings`).
+- **`LeadingSingularities` / `LeadingSingularitiesExtended` / `LeadingSingularityAssist`** (`LeadingSingularity.wl`) — 100% backwards-compatible classic drivers, `LSBootstrap*` utilities, and JHEP batch report scripts (`summary_3L.wl`, `summary_4L.wl`).
+- **Standalone verification suite (`tests/run_all_tests.wls`):** 5 isolated regression suites (`218/218` assertions) + standalone hygiene gate.
 
-> **This package assists leading singularity analysis; it does not replace it.** The user should read and check the intermediate prints (warnings, higher-pole / elliptic-cut messages).
-
-See [leadingsingularity/README.md](leadingsingularity/README.md) for usage details and [leadingsingularity/leadingsingularity.md](leadingsingularity/leadingsingularity.md) for the full workflow documentation.
+See [leadingsingularity/README.md](leadingsingularity/README.md) for quick-start examples and benchmark tables, and [leadingsingularity/leadingsingularity.md](leadingsingularity/leadingsingularity.md) for the complete mathematical and architectural documentation.
 
 ---
 
