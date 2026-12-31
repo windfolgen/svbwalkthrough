@@ -5,6 +5,9 @@ Module[{directory=DirectoryName[$InputFileName], ext=FileExtension[$InputFileNam
         filename, read, basisFunction, rows},
   filename[i_] := "fourloopI"<>ToString[i]<>"."<>ext;
   read[i_] := Get[FileNameJoin[{directory,filename[i]}]];
+  basisFunction[173] = Function @@ {read[173] /. {z -> 1 - Slot[1], zz -> 1 - Slot[2]}};
+  basisFunction[176] = Function @@ {(read[176] /. {z -> 1/Slot[1], zz -> 1/Slot[2]}) / (Slot[1]*Slot[2])};
+  basisFunction[181] = Function @@ {read[181] /. {z -> 1 - Slot[1], zz -> 1 - Slot[2]}};
   basisFunction[212] = With[{native=read[212]}, Function[{q,qb},native[1-q,1-qb]]];
   basisFunction[i : (168|260)] := basisFunction[i] = read[i];
   basisFunction[i_Integer] := basisFunction[i] =

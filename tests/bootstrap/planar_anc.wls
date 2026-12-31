@@ -26,7 +26,7 @@ Do[
   assert["multipliers", (#["Multiplier"]& /@ rows) ===
     {1,1,1,1,1,1,1/u,v,1,1/v,1,1,u,u/v,v^2/u,1,1,1,v,1,1,v/u,v/u,
      1,1,1,1,1,u/v,1,u,u/v}];
-  assert["conditional row", Select[rows,#["Status"]==="Candidate"&][[All,"Row"]] === {14}];
+  assert["bootstrap rows", Select[rows,#["Status"]==="Bootstrap"&][[All,"Row"]] === {2,4,6,7,10,11,12,13,14,25,27,30,31}];
   Do[
     n = row["Basis"];
     actual = Check[row["BasisFunction"][qa,qb],$Failed];
@@ -49,6 +49,9 @@ Do[
       (read["J112",ext] /. {z->qa,zz->qb})]===0];
   i212 = read["I212",ext];
   assert["I212 chart",rows[[12,"BasisFunction"]][qa,qb]===i212[1-qa,1-qb]];
+  assert["I173 chart",rows[[2,"BasisFunction"]][qa,qb]===(read["I173",ext]/.{z->1-qa,zz->1-qb})];
+  assert["I176 chart",rows[[6,"BasisFunction"]][qa,qb]===((read["I176",ext]/.{z->1/qa,zz->1/qb})/(qa*qb))];
+  assert["I181 chart",rows[[4,"BasisFunction"]][qa,qb]===(read["I181",ext]/.{z->1-qa,zz->1-qb})];
   signed = read["R260",ext][qa,qb];
   assert["I260", Expand[canonical[uu*rows[[14,"BasisFunction"]][qa,qb]-signed
       -i168[qa/(qa-1),qb/(qb-1)]-vv*i168[1-qa,1-qb]]]===0];
