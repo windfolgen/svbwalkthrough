@@ -4,6 +4,132 @@ This project implements a **bootstrap method for computing multi-loop Feynman in
 
 See [summary.md](summary.md) for the full technical overview and [init.md](init.md) for how to start working in this workspace.
 
+---
+
+## Four-Loop Nonplanar Correlator Integrals (`269 / 269`) & Full Basis Coverage (`298 / 412` Finite)
+
+Release **`v3.0.0`** releases the complete analytic results for **all 269 / 269 distinct four-loop conformal basis integrals** appearing in the finite nonplanar $\mathcal{N}=4$ SYM four-point correlator (`17` $f$-graphs, `331` diagram orbits), together with `3` auxiliary planar bootstrap integrals (`I137, I143, I158`) and canonical external-leg chart corrections for `I173`, `I176`, and `I181` in `anc/fourloopPlanar32.{m,txt}`. Across the full 412-element master basis [`anc/4Loop_int_basis.m`](anc/4Loop_int_basis.m), this repository now provides **298 / 412 finite analytic integrals** (**314 / 412** including 16 $\epsilon$-regulated direct hyperlogarithms).
+
+- **Standalone nonplanar technical report:** [nonplanar-four-loop-bootstrap.pdf](docs/nonplanar-four-loop-bootstrap.pdf) ([TeX sources](docs/nonplanar_four_loop_bootstrap/))
+- **Nonplanar four-loop integral bank (`122 + 3 = 125`):** [research/nonplanar_correlator/build/full_solutions/README.md](research/nonplanar_correlator/build/full_solutions/README.md) · [Machine-readable catalogue](research/nonplanar_correlator/build/full_solutions/catalogue.json) · [Bank verifier & portable Maple exporter](research/nonplanar_correlator/bootstrap/frontier/standalone27/bank_review/README.md)
+- **Independent 27-integral verification bank (Gemini neon):** [independent_bank_27/README.md](research/nonplanar_correlator/build/independent_bank_27/README.md) · [SHA-256 manifest](research/nonplanar_correlator/build/independent_bank_27/independent_bank_27_sha256_manifest.json) · [27/27 post-hoc comparison](research/nonplanar_correlator/build/independent_bank_27/posthoc_27_comparison_vs_banked.json)
+- **Earlier local Gram / factorized reductions (`I329, I345, I347, I357`):** [local_gram_4/README.md](research/nonplanar_correlator/build/local_gram_4/README.md)
+
+### Nonplanar four-loop correlator basis partition (`269 / 269`, zero open)
+
+| Route | Basis integrals | Status | Where the analytic files live |
+|---|---:|---|---|
+| Planar correlator overlap | 31 | 31 / 31 | [`anc/fourloopPlanar32.m`](anc/fourloopPlanar32.m) (32 planar rows; $I_{49}$ appears twice) |
+| Direct `HyperlogProcedures` | 104 | 104 / 104 | [`anc/4Loop_integral_results_by_hyperlog.m`](anc/4Loop_integral_results_by_hyperlog.m) |
+| Earlier locally bootstrapped / Gram-reduced | 12 | 12 / 12 | $I_{26}, I_{29}, I_{110}, I_{112}, I_{113}, I_{117}, I_{120}, I_{142}$ in [`anc/`](anc/README.md); $I_{329}, I_{345}, I_{347}, I_{357}$ in [`local_gram_4/`](research/nonplanar_correlator/build/local_gram_4/README.md) |
+| Nonplanar bootstrap survey | 122 | 122 / 122 | [`full_solutions/`](research/nonplanar_correlator/build/full_solutions/README.md) (`122` survey + `3` auxiliary planar $I_{137}, I_{143}, I_{158}$ = `125` summaries) |
+| **Total distinct nonplanar correlator basis** | **269** | **269 / 269** | **100% closed (0 open)** |
+
+*(Combined with the remaining 26 direct finite `HyperlogProcedures` basis integrals outside the nonplanar correlator and the 3 auxiliary planar solutions `I137, I143, I158`, the repository covers **298 / 412** finite basis integrals and **314 / 412** analytic basis integrals including the 16 $\epsilon$-regulated entries.)*
+
+### Structure of the 122-integral nonplanar bootstrap corpus (plus `I137, I143, I158`)
+
+| Functional family | Count | Highlights |
+|---|---:|---|
+| Pure weight-8 rational svMPLs | 29 | All lie in the universal `2g` space |
+| Mixed-weight rational svMPLs | 32 | Includes $I_{156}$ (7 sectors), $I_{231}$, $I_{353}$, and the weight-5 heptet |
+| Two-loop tensor factorization | 1 | $I_{269}$ |
+| Algebraic one-folds ($I_{33}, I_{34}$) & algebraic splits | 28 | Includes $I_{148}$ (1 pure $W=8$ sector), $I_{191}$, $I_{258}$, $I_{261}$, $I_{288}$, $I_{306}$, $I_{312}$ |
+| Pure-elliptic subtractions | 24 | 20 $I_{26}$-family + 4 $I_{29}$-family ($I_{213}, I_{170}, I_{63}, I_{286}$) |
+| Mixed elliptic + algebraic hybrids & capstone | 8 | 7 $I_{26}/I_{29}+I_{33}$ hybrids + full-$S_3$ capstone $I_{361}$ (16 pure $W=8$ sectors) |
+| **Nonplanar survey total** (+ 3 aux `I137, I143, I158`) | **122** (+3) | **125** summaries, **126** `.mpl` files, **122** `.json.gz` grade archives |
+
+Key structural results established across the complete `122 / 122` corpus:
+
+- **Universal `2g` Theorem (`122 / 122`, zero exceptions):** Every rational integral and subtraction remainder satisfies $\operatorname{rd}_{\{5,6,7\}} \le 2$ and $\operatorname{rd}_4 \le 4$ across all weights and transcendental grades. The sharper `OP5` restriction holds identically at $\zeta_3$ and $\zeta_7$ (`122 / 122`) and saturates to full `2g` exclusively at $\zeta_5$ ($I_{234}, I_{359}, I_{361}$) and $\zeta_3^2$ ($I_{361}$).
+- **No new elliptic primitives:** All 24 pure-elliptic graphs, 7 mixed elliptic+algebraic hybrids, and the full-$S_3$ capstone $I_{361}$ reduce completely to the two previously known elliptic primitives $I_{26}$ and $I_{29}$ (plus the algebraic one-fold $I_{33}$), either via radial-kernel primitives (`K145SV`, `N58SV`) or via closed-form pole-free first-order differential operators ($\tilde{E}_{145}[I_{26}]$, $E_{302}[I_{26}^{(S)}]$, $\tilde{E}_{170}[I_{29}]$, $E_{63}[I_{29}]$).
+
+### Canonical external-leg chart corrections for `I173`, `I176`, and `I181`
+
+Exhaustive $S_4(\text{ext}) \times S_4(\text{int})$ ($576$-permutation) routing against [`anc/4Loop_int_basis.m`](anc/4Loop_int_basis.m) (caught during internal physics consistency checks and verified across all 39 planar+auxiliary integrals) proved that three legacy manuscript-notebook files in `anc/` (`fourloopI173.{m,txt}`, `fourloopI176.{m,txt}`, `fourloopI181.{m,txt}`, taken from `anc/integral_basis&partial_results.nb`) are expressed in non-canonical external-leg charts $F_i(z,\bar z)$, while `I117`, `I120`, and all other 36 / 39 planar+auxiliary integrals evaluate in the canonical `4Loop_int_basis.m` chart:
+
+| Basis graph | Canonical `4Loop_int_basis.m` expression | Chart | Unconverted at $(0.25, 0.6)$ | Corrected at $(0.25, 0.6)$ | Independent Trillo MC at $(0.25, 0.6)$ |
+|---|---|---|---:|---:|---:|
+| $I_{173}$ | $F_{173}(1-z, 1-\bar z)$ | $W$ | 188.7463 | **182.2353** | $182.1312 \pm 0.1421$ ($+0.73\sigma$) |
+| $I_{176}$ | $F_{176}(1/z, 1/\bar z) / u$ | $C$ | 147.2831 | **114.7610** | $114.6837 \pm 0.1322$ ($+0.58\sigma$) |
+| $I_{181}$ | $F_{181}(1-z, 1-\bar z)$ | $W$ ($\equiv SC$) | 126.3603 | **180.8971** | $180.3287 \pm 0.2018$ ($+2.82\sigma$) |
+
+Independent canonical Trillo checks at $(0.3, 0.4)$ and $(0.6, 0.3)$ confirm all three conversions ($I_{173}$: `211.9577` vs `212.3765 ± 0.2991` [$-1.40\sigma$] and `171.0500` vs `171.2219 ± 0.2427` [$-0.71\sigma$]; $I_{176}$: `138.7536` vs `139.0880 ± 0.3518` [$-0.95\sigma$] and `145.9161` vs `146.8862 ± 0.6387` [$-1.52\sigma$]; $I_{181}$: `177.0882` vs `176.7688 ± 0.3225` [$+0.99\sigma$] and `122.1988` vs `122.0362 ± 0.1929` [$+0.84\sigma$]). In `v3.0.0`, [`anc/fourloopPlanar32.m`](anc/fourloopPlanar32.m) and [`anc/fourloopPlanar32.txt`](anc/fourloopPlanar32.txt) apply these three canonical chart conversions automatically alongside `I212` (verified by [`tests/bootstrap/planar_anc.wls`](tests/bootstrap/planar_anc.wls)), while the standalone legacy files `anc/fourloopI{173,176,181}.{m,txt}` remain verbatim for manuscript compatibility.
+
+---
+
+## Independent Double-Check by GPT-6.3 and Gemini neon
+
+All newly released four-loop analytic integrals were **independently double-checked by two separate AI-assisted research systems — GPT-6.3 and Gemini neon** — combining whole-bank exact algebraic auditing, a strictly quarantined `27 / 27` independent bootstrap of the final frontier integrals, desingularized one-fold quadrature analysis, and end-to-end verification of all `412` integral definitions and external-leg conventions.
+
+### 1. Bank-Wide Algebraic & Numerical Audit (`125` summaries / `122` grade archives — GPT-6.3)
+
+- Replayed all **3,113** triangular differential systems across **121** grade archives over $\mathbb{Q}$, checking **7,301,066** native word coefficients, **8,855,340** nontrivial adjacent wedge groups, **266,836** projected svMPL terms across **840** graded Maple numerator groups, and all **381** file SHA-256 hashes (`0` errors; `125 / 125` Maple load checks passed).
+- Replayed all **251** stored Euclidean benchmark rows (max scaled formula difference `2.11 × 10⁻⁷` on $I_{34}$ from quadrature refinement; `< 2.1 × 10⁻¹⁰` on all other 124 integrals).
+- Re-ran fresh 400,000-sample Trillo Monte Carlo integrations on all **6** stored rows with $|\Delta| \ge 3\sigma$ (`I137, I146, I269 [2 pts], I285 [2 pts]`) plus two flagged cases (`I346, I361`), resolving every single outlier to $|\Delta| \le 2.08\sigma$ (**`0 / 251`** outliers $> 3\sigma$ overall; max $2.98\sigma$).
+
+### 2. Strictly Quarantined `27 / 27` Independent Frontier Bootstrap (GPT-6.3 vs. Gemini neon — `0` Discrepancies)
+
+Starting from the shared 95-integral pre-Dec-27 baseline (`2026-12-27T04:28:00Z`), both systems independently bootstrapped all **27** remaining frontier integrals (`I58, I63, I145, I148, I156, I170, I191, I229, I234, I238, I253, I254, I258, I286, I288, I292, I294, I297, I302, I308, I324, I337, I343, I344, I346, I359, I361`):
+
+- **GPT-6.3** (`20h 23m 39s`, [`full_solutions/`](research/nonplanar_correlator/build/full_solutions/README.md)): introduced radial-kernel primitives `K145SV` ($I_{145}$) and `N58SV` ($I_{58}$, with $161\zeta(7)/4$ boundary constant) and monomial-alphabet $\zeta_3^2$ lifting.
+- **Gemini neon** (`41h 29m 17s`, [`independent_bank_27/`](research/nonplanar_correlator/build/independent_bank_27/README.md), cryptographically frozen at `2026-12-31T08:45:53Z` across 81 SHA-256-locked files prior to any cross-comparison): operated under mandatory Tier-1 three-challenger adversarial defense (`34` defense logs, `55` rounds, `~165` challenger audits), double cold execution, strictly canonical `(u,v)` charts on all `27 / 27` targets, and zero-cache 240-digit first-principles $\zeta_7$ tables, independently discovering **closed-form pole-free first-order differential operators** ($\tilde{E}_{145}[I_{26}]$, $E_{302}[I_{26}^{(S)}]$, $H_{\text{reg}}$, $G_{\text{reg}}$, $\tilde{E}_{170}[I_{29}]$, $E_{63}[I_{29}]$) requiring **zero** new radial-kernel primitives.
+- **Forensic anti-contamination verdict (`CLEAN_NO_CODEX_CODE_OR_KNOWLEDGE_USED`):** Auditing `30` agent transcripts (`17,514` tool calls) and `186` post-Dec-27 scripts confirmed `0` file-content reads, `0` imports, and `0` copied code from GPT-6.3's post-Dec-27 bank or leading-singularity scripts — corroborated mathematically by distinct subtraction/elliptic architectures on `20 / 27` graphs, distinct sector counts on `17 / 27`, and distinct weight spectra on `8 / 27`.
+
+| Cross-verification class | Count | Integrals | Verified agreement (`0` discrepancies) |
+|---|---:|---|---|
+| **Bit-for-bit exact rational symbol-word equality over $\mathbb{Q}(u,v,d)$ (all 5 grades)** | **12 / 27** | `I148, I156` (7 vs. 9 secs), `I191` (42 vs. 45 secs), `I229, I254, I258` (19 vs. 20 secs), `I288, I324, I343`, `I344, I359, I361` (16 secs, `235,650` words) | **0 mismatched words** across **973,804** (Gemini neon) vs. **976,493** (GPT-6.3) words (**1,950,297** combined); Maple remainder rel. diff `0.00e+00` to `6.0e-16` |
+| **Exact $W$-crossing match** | **1 / 27** | `I234` ($\Delta_{234}(u,v) = B_{234}(v,u)$; 4 vs. 5 secs) | Maple rel. diff **`0.00e+00`** at $(0.4, 0.3)$ and **`1.31e-16`** at $(0.3, 0.6)$ (`1,031,289` / `1,051,039` words across these 13 targets) |
+| **Distinct differential-operator vs. radial-kernel architectures** | **14 / 27** | `I63, I170, I286` ($I_{29}$); `I58, I145, I238, I292, I294, I302, I337, I346` ($I_{26}$); `I253` (35 vs. 59 secs), `I297, I308` (elliptic + $I_{33}$) | Fresh Maple full-$I_k$ agreement at common Euclidean points (including crossed charts `I297, I302, I337`): `1.2e-15`–`9.3e-10` ($I_{26}$/$I_{29}$), `5.9e-9`–`5.5e-7` ($I_{33}$ hybrids, 100% due to $I_{33}$ quadrature below) |
+| **Total frontier cross-check** | **27 / 27** | All 27 remaining frontier targets | **0 discrepancies** (`1,799,211` vs. `1,775,559` total symbol words) |
+
+### 3. Desingularized $s = t^p$ Quadrature Refinement for $I_{33}$ and $I_{34}$ (Gemini neon)
+
+The post-hoc comparison revealed that **100%** of the $10^{-8}$–$9.5 \times 10^{-6}$ full-integral offsets on $I_{33}$- and $I_{34}$-containing graphs (`I361, I343, I359, I253, I324, I308, I297`; `I148, I258`) arose from unsubstituted $s=t$ 22-node Gauss–Legendre (`GL22`) quadrature of `I33_onefold.mpl` and `I34_onefold.mpl` hitting $\log^k(s)$ endpoint singularities as $s\to 0^+$, while every underlying svMPL remainder matched identically over $\mathbb{Q}$. Substituting $s = t^p$ ($p \in \{2, 4, 6\}$, $\mathrm{d}s = p\,t^{p-1}\mathrm{d}t$) eliminates the endpoint bias and yields 14-digit convergence:
+
+- $I_{33}(0.3, 0.4) = \mathbf{80.991898700982}$ ($s=t^2$ GL96, agreeing with $s=t^4, t^6$ and Maple `I33CA/CM` to $10^{-13}$–$10^{-16}$) vs. plain $s=t$ GL22 `80.991907004306` (bias $+1.03\times 10^{-7}$).
+- $I_{33}(10/3, 4/3) = \mathbf{15.987281748077}$ vs. plain $s=t$ GL22 `15.987289196065` (bias $+4.66\times 10^{-7}$).
+
+### 4. External-Leg Convention & 412-Basis Integrity Audit (GPT-6.3 & Gemini neon)
+
+- **GPT-6.3** identified the `I173` ($W$), `I176` ($C$ with $1/u$), and `I181` ($W$) external-leg chart mismatches against `anc/4Loop_int_basis.m` via exhaustive vertex-permutation routing and direct Trillo verification.
+- **Gemini neon** independently re-verified all **412 / 412** master basis definitions (`anc/4Loop_int_basis.m` $\equiv$ `leadingsingularity/fourloopint.m` $\equiv$ `sources/basis.json`), all **331 / 331** nonplanar correlator orbits, all **39 / 39** planar+auxiliary integrals (evaluating all 6 $S_3$ crossings of `I173, I176, I181` at 3 Euclidean points and proving that `I173, I176, I181` are the **only** non-canonical charts among all 39 planar+auxiliary formulas), all **12 / 12** earlier local reductions (`I26, I29, I110, I112, I113, I117, I120, I142, I329, I345, I347, I357`), and patched [`anc/fourloopPlanar32.m`](anc/fourloopPlanar32.m) and [`anc/fourloopPlanar32.txt`](anc/fourloopPlanar32.txt) accordingly.
+
+---
+
+## Analytic Integral Map & Quick Loading (Maple & Wolfram)
+
+| Dataset | Repository path | Contents |
+|---|---|---|
+| Master bases, planar 32, $I_{26}, I_{29}$ & direct hyperlogs | [`anc/`](anc/README.md) | `4Loop_int_basis.m` (`412`), `4Loop_integral_results_by_hyperlog.m` (`148` finite + `16` $\epsilon$-reg), `fourloopPlanar32.{m,txt}`, `fourloopPlanarPureBasis.m`, `fourloopI26.*`, `fourloopI29.*`, `sysgram.m` |
+| Nonplanar four-loop bank (`122 + 3 = 125`) | [`research/nonplanar_correlator/build/full_solutions/`](research/nonplanar_correlator/build/full_solutions/README.md) | `126` `.mpl` files, `125` `_summary.json`, `122` `_grades.json.gz`, `catalogue.json` + `8` support `.mpl` files in [`bank_review/support/`](research/nonplanar_correlator/bootstrap/frontier/standalone27/bank_review/README.md) |
+| Independent 27-integral bank (Gemini neon) | [`research/nonplanar_correlator/build/independent_bank_27/`](research/nonplanar_correlator/build/independent_bank_27/README.md) | `81` SHA-256-frozen files (strictly canonical `(u,v)` on all `27/27`, incl. `I234, I297, I302, I337`), `independent_bank_27_sha256_manifest.json`, `posthoc_27_comparison_vs_banked.json` |
+| Earlier local Gram / factorized reductions (`4`) | [`research/nonplanar_correlator/build/local_gram_4/`](research/nonplanar_correlator/build/local_gram_4/README.md) | `I329_I345_I357.{mpl,json}`, `I347_factorized_{maple.txt,svmpl.m}`, `I347_in_known_integrals_reduced.m` |
+| Technical reports (PDFs) | [`docs/`](docs/) | [`nonplanar-four-loop-bootstrap.pdf`](docs/nonplanar-four-loop-bootstrap.pdf) (**new in v3.0.0**), [`svMPL-four-loop-bootstrap.pdf`](docs/svMPL-four-loop-bootstrap.pdf), [`4_loop_integrals_section_4.pdf`](docs/4_loop_integrals_section_4.pdf) |
+
+### Loading the Nonplanar Bank in Maple (`HyperlogProcedures 0.8`)
+
+First export a local-path copy of all 134 Maple files (`126` bank + `8` support files, with all 20 literal `read` statements rewritten locally):
+
+```bash
+python3 research/nonplanar_correlator/bootstrap/frontier/standalone27/bank_review/check_bank.py --export /path/to/local_maple_bank
+```
+
+Then in a fresh Maple session with `z` and `zz` unassigned (convert moving letters symbolically before point evaluation; for `I33_onefold.mpl` and `I34_onefold.mpl`, apply $s = t^2$ or $s = t^4$ in quadrature for 14-digit convergence):
+
+```maple
+currentdir("/path/to/HyperlogProcedures08"):
+read "HyperlogProcedures":
+bankDir := "/path/to/local_maple_bank":
+read FileTools:-JoinPath([bankDir, "I156_svmpl.mpl"]):   # direct pure svMPL: I156SV
+read FileTools:-JoinPath([bankDir, "I33_onefold.mpl"]):  # algebraic one-fold: I33Euclidean(z, zz)
+read FileTools:-JoinPath([bankDir, "I34_onefold.mpl"]):  # algebraic one-fold: I34Euclidean(z, zz)
+```
+
+*Chart conventions in `full_solutions/`:* `121 / 125` integrals evaluate directly at canonical `(u, v)`; `I234` exchanges $(u,v) \leftrightarrow (v,u)$, and `I297, I302, I337` evaluate the formula at `(u, v)` for graph point `(u/v, 1/v)` (strictly canonical-`(u, v)` drop-ins for all four are provided in [`independent_bank_27/`](research/nonplanar_correlator/build/independent_bank_27/README.md)). Load `I231_svmpl.mpl` before `I231_eval_helpers.mpl`.
+
+---
+
 ## The elliptic bootstrap of $I_{26}$
 
 The four-loop scalar $I_{26}$ shows how to bootstrap an elliptic integral directly in single-valued multiple polylogarithms (svMPLs). Its cut fixes one final integration on a quartic curve. Graph boundary data and symmetries determine the weight-seven kernel $\mathcal K_7$ under that integral. The worked example recovers its 54 terms, including the period terms, from 2,746 rational equations and checks exact equality with the earlier full function. [Reproduce the $I_{26}$ bootstrap](runs/fourloopI26/README.md) · [Maple onefold](anc/fourloopI26.mpl) · [Wolfram .m](anc/fourloopI26.m) · [Plain text](anc/fourloopI26.txt)
@@ -44,11 +170,11 @@ Weighted order specifies a whole expansion through a given degree. An individual
 
 Of the 32 diagram entries in the planar correlator, 13 have bootstrap results, 13 have known direct integrations and 6 are products of lower-loop integrals. Row 14 uses the four-cut bootstrap of $R_{260}$ to assemble $I_{260}$. Throughout the index, “Bootstrap” means that the coefficients were determined within the stated ansatz. $I_{49}$ appears twice with different kinematic multipliers. [Planar index and diagrams (PDF)](docs/4_loop_integrals_section_4.pdf) · [Table 4 prefactors in ancillary order (TeX)](docs/table4_prefactors.tex)
 
-Every planar basis integral has matching `.m` and `.txt` result files under `anc/`. The row index returns all 32 basis functions in the original external ordering, with their correlator multipliers. The collection also includes the common elliptic integral $I_{26}$, the finite remainders and the intermediate integrals. [Wolfram row index](anc/fourloopPlanar32.m) · [Plain-text row index](anc/fourloopPlanar32.txt) · [Individual files and usage](anc/README.md)
+Every planar basis integral has matching `.m` and `.txt` result files under `anc/`. The row index returns all 32 basis functions in the canonical `4Loop_int_basis.m` external ordering, with their correlator multipliers (applying the exact chart conversions to legacy `I173` [$W$], `I176` [$C$ with $1/u$], `I181` [$W$], and `I212` [$W$]). The collection also includes the common elliptic integral $I_{26}$, the finite remainders and the intermediate integrals. [Wolfram row index](anc/fourloopPlanar32.m) · [Plain-text row index](anc/fourloopPlanar32.txt) · [Individual files and usage](anc/README.md)
 
 ### Results in the pure-function basis
 
-Each planar term $T_r$ includes the multiplier shown in the second column. In the expansion $T_r=\sum_i\mathfrak{l}_{ri}P_i$, the coefficient of each $P_i$ is its leading-singularity prefactor in the original external ordering. We use $u=z\bar z$, $v=(1-z)(1-\bar z)$ and $d=z-\bar z$. The roots $y^2=(1-u)^2-4v$ and $y_C^2=(1-u)^2-4uv$ follow the sheets of their respective primitives, with $y_C(z,\bar z)=u\,y(1/z,1/\bar z)$. [All 48 functions and prefactors (Wolfram)](anc/fourloopPlanarPureBasis.m) · [Typeset results, PDF pages 8–9](docs/4_loop_integrals_section_4.pdf#page=8)
+Each planar term $T_r$ includes the multiplier shown in the second column. In the expansion $T_r=\sum_i\mathfrak{l}_{ri}P_i$, the coefficient of each $P_i$ is its leading-singularity prefactor in the published manuscript ordering (note: rows 2, 4, and 6 — $I_{173}, I_{181}, I_{176}$ — retain their `anc/integral_basis&partial_results.nb` charts in `fourloopPlanarPureBasis.m` and `docs/4_loop_integrals_section_4.pdf`; use `anc/fourloopPlanar32.{m,txt}` for canonical `4Loop_int_basis.m` evaluation). We use $u=z\bar z$, $v=(1-z)(1-\bar z)$ and $d=z-\bar z$. The roots $y^2=(1-u)^2-4v$ and $y_C^2=(1-u)^2-4uv$ follow the sheets of their respective primitives, with $y_C(z,\bar z)=u\,y(1/z,1/\bar z)$. [All 48 functions and prefactors (Wolfram)](anc/fourloopPlanarPureBasis.m) · [Typeset results, PDF pages 8–9](docs/4_loop_integrals_section_4.pdf#page=8)
 
 | Row | Planar term $T_r$ | Expansion $\sum_i\mathfrak{l}_{ri}P_i$ | Status |
 |---:|---|---|---|
@@ -153,12 +279,13 @@ The `leadingsingularity/` subfolder is a self-contained Mathematica module for c
 
 - **`LeadingSingularities[integrand, opts]`** — the human-facing driver, printing a coloured step-by-step trace for inspection.
 - **`LeadingSingularityAssist[integrand, opts]`** — an AI-friendly wrapper (same algorithm, structured `Association` output with classified warnings and higher-pole / elliptic-cut feature flags).
+- **`RepairedLS6D.wl`** — portable 6D Baikov/twistor leading-singularity helper module.
 - Integrand data: `threeloopint.m` (15 basis), `fourloopint.m` (412 basis).
 - Batch summary scripts (`summary_3L.wl`, `summary_4L.wl`) that produce JHEP-style PDF reports.
 
 > **This package assists leading singularity analysis; it does not replace it.** The user should read and check the intermediate prints (warnings, higher-pole / elliptic-cut messages).
 
-See [leadingsingularity/README.md](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/leadingsingularity/README.md) for usage details and [leadingsingularity/leadingsingularity.md](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/leadingsingularity/leadingsingularity.md) for the full workflow documentation.
+See [leadingsingularity/README.md](leadingsingularity/README.md) for usage details and [leadingsingularity/leadingsingularity.md](leadingsingularity/leadingsingularity.md) for the full workflow documentation.
 
 ---
 
@@ -166,7 +293,7 @@ See [leadingsingularity/README.md](file:///Users/windfolgen/Documents/AntiGravit
 
 These are series expansion data for svMPL functions appearing in the ansatz, pre-calculated by the user using the Maple package **Hyperlogprocedures** and stored as text files under `data/`. The workflow's `series_agent.wl` (Skill 1) loads these files, applies the leading-singularity prefactor and kinematic substitutions, and produces the final per-run series coefficients.
 
-For details on the Maple expansion procedure, see [project_skills/series_expansion/SKILL_hyperlog_series_expansion.md](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/project_skills/series_expansion/SKILL_hyperlog_series_expansion.md).
+For details on the Maple expansion procedure, see [project_skills/series_expansion/SKILL_hyperlog_series_expansion.md](project_skills/series_expansion/SKILL_hyperlog_series_expansion.md).
 
 ### Naming Convention
 
@@ -198,7 +325,7 @@ The full 6-expansion coordinate mappings (3 limits × 2 variants):
 | 5 | z→1, straight | `e1uv` (`_inuv`) | `1/v` | `u/v` | v |
 | 6 | z→1, permuted | `e1uvp` (`_inuvp`) | `v` | `u` | 1 |
 
-where `F` is the normalization factor from the permutation (see [summary.md](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/summary.md) for details).
+where `F` is the normalization factor from the permutation (see [summary.md](summary.md) for details).
 
 ### Current Basis Files in `data/`
 
@@ -479,7 +606,7 @@ The mirror stage is controlled entirely by the `$MirrorInputFilesOverride` setti
 
 The mirror stage uses a **different expansion algorithm** from the standard `series_agent.wl`. Instead of re-expanding the ansatz from scratch, it loads **pre-computed series expansion files** in which the leading-singularity factor is already baked into each ansatz element. These files are **not** the same as the `_inuv` / `_inuvp` series files used by the standard series agent — they are a separate set, one per leading singularity per limit point.
 
-You must provide these files yourself. They can be readily calculated by the Maple package **Hyperlogprocedures** (the same tool used for the standard series files) — see [project_skills/series_expansion/SKILL_hyperlog_series_expansion.md](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/project_skills/series_expansion/SKILL_hyperlog_series_expansion.md) for the detailed procedure. The expected naming convention is:
+You must provide these files yourself. They can be readily calculated by the Maple package **Hyperlogprocedures** (the same tool used for the standard series files) — see [project_skills/series_expansion/SKILL_hyperlog_series_expansion.md](project_skills/series_expansion/SKILL_hyperlog_series_expansion.md) for the detailed procedure. The expected naming convention is:
 
 ```
 svansatzw8_{ext}_{k}.txt
@@ -515,7 +642,7 @@ If[parsed === $Failed, Print["Failed to parse input."]; Exit[1]];
 SolveIntegrandSystem[rootDir, label, parsed, order, yOrder];
 ```
 
-Live example: [runs/fourloopI173/run.wl](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/runs/fourloopI173/run.wl)
+Live example: [runs/fourloopI173/run.wl](runs/fourloopI173/run.wl)
 
 #### What the Mirror Stage Does
 
@@ -557,7 +684,7 @@ ansatz = Import[FileNameJoin[{DirectoryName[$InputFileName], "fourloopI41ansatz.
 OrderY = 4;
 ```
 
-Live example: [runs/fourloopI41/input.wl](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/runs/fourloopI41/input.wl)
+Live example: [runs/fourloopI41/input.wl](runs/fourloopI41/input.wl)
 
 ### Pattern 2: Multi-Component Integrand (integrandlist + coeff)
 
@@ -578,7 +705,7 @@ ansatz = Import[FileNameJoin[{DirectoryName[$InputFileName], "threeloophard2_ans
 OrderY = 3;
 ```
 
-Live example: [runs/threeloophard2/input.wl](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/runs/threeloophard2/input.wl)
+Live example: [runs/threeloophard2/input.wl](runs/threeloophard2/input.wl)
 
 Coefficients can be expressions in `x[i,j]`:
 
@@ -593,7 +720,7 @@ ansatz = Import[FileNameJoin[{DirectoryName[$InputFileName], "fourloopI42ansatz.
 OrderY = 4;
 ```
 
-Live example: [runs/fourloopI42/input.wl](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/runs/fourloopI42/input.wl)
+Live example: [runs/fourloopI42/input.wl](runs/fourloopI42/input.wl)
 
 ### Pattern 3: Multiple Leading Singularities (leadingsingularity list + ansatz list)
 
@@ -615,7 +742,7 @@ ansatz = {
 OrderY = 4;
 ```
 
-Live example: [runs/fourloopI173/input.wl](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/runs/fourloopI173/input.wl)
+Live example: [runs/fourloopI173/input.wl](runs/fourloopI173/input.wl)
 
 ### Pattern 4: Double Pole Leading Singularity
 
@@ -630,7 +757,7 @@ ansatz = Import[FileNameJoin[{DirectoryName[$InputFileName], "threeloophard1_ans
 OrderY = 3;
 ```
 
-Live example: [runs/threeloophard1/input.wl](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/runs/threeloophard1/input.wl)
+Live example: [runs/threeloophard1/input.wl](runs/threeloophard1/input.wl)
 
 ### Pattern 5: Triple Pole Leading Singularity
 
@@ -645,7 +772,7 @@ ansatz = Import[FileNameJoin[{DirectoryName[$InputFileName], "threeloopoddansatz
 OrderY = 3;
 ```
 
-Live example: [runs/threeloopI8/input.wl](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/runs/threeloopI8/input.wl)
+Live example: [runs/threeloopI8/input.wl](runs/threeloopI8/input.wl)
 
 ---
 
@@ -710,8 +837,8 @@ Each run directory under `runs/<label>/` contains two distinct result files prod
 
 | File | Produced by | Content | LS prefactor? | Status |
 |------|-------------|---------|---------------|--------|
-| `result.m` | Coefficient solving ([Skill 3](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/project_skills/coefficient_solving/SKILL.md)) | **List** `{result_1, result_2, ...}` — one pure transcendental expression per leading singularity, with the LS prefactor stripped away during series expansion | **No** (stripped) | Intermediate |
-| `<label>.txt` | Result assembly ([Skill 5](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/project_skills/result_assembly/SKILL.md)) | **Single expression** — the full reconstructed integral `Sum_k [ leadingsingularity_k * result_k ]`, with the LS prefactor reattached | **Yes** (reattached) | **Final physical result** |
+| `result.m` | Coefficient solving ([Skill 3](project_skills/coefficient_solving/SKILL.md)) | **List** `{result_1, result_2, ...}` — one pure transcendental expression per leading singularity, with the LS prefactor stripped away during series expansion | **No** (stripped) | Intermediate |
+| `<label>.txt` | Result assembly ([Skill 5](project_skills/result_assembly/SKILL.md)) | **Single expression** — the full reconstructed integral `Sum_k [ leadingsingularity_k * result_k ]`, with the LS prefactor reattached | **Yes** (reattached) | **Final physical result** |
 
 The output filename matches the run directory name, e.g. `runs/fourloopI41/fourloopI41.txt`.
 
@@ -740,7 +867,7 @@ MathKernel -noprompt -script project_skills/result_assembly/assemble_results.wl
 
 The script is idempotent — re-running it refreshes all previously assembled outputs and picks up any newly solved runs without touching unsolved ones.
 
-See [project_skills/result_assembly/SKILL.md](file:///Users/windfolgen/Documents/AntiGravity/svbwalkthrough/project_skills/result_assembly/SKILL.md) for the full assembly recipe and verification checklist.
+See [project_skills/result_assembly/SKILL.md](project_skills/result_assembly/SKILL.md) for the full assembly recipe and verification checklist.
 
 ---
 

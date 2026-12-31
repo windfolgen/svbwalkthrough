@@ -33,9 +33,12 @@ Each integral `k` has `I{k}_summary.json`, `I{k}_grades.json.gz`, and one Maple 
 python3 -c '
 import hashlib, json, pathlib
 m = json.loads(pathlib.Path("independent_bank_27_sha256_manifest.json").read_text())
-for fn, info in m["files"].items():
-    got = hashlib.sha256(pathlib.Path(fn).read_bytes()).hexdigest()
-    assert got == info["sha256"], (fn, got, info["sha256"])
-print(f"Verified {len(m[\"files\"])}/{len(m[\"files\"])} SHA-256 hashes cleanly.")
+count = 0
+for entry in m["integrals"].values():
+    for fn, info in entry["files"].items():
+        got = hashlib.sha256(pathlib.Path(fn).read_bytes()).hexdigest()
+        assert got == info["sha256"], (fn, got, info["sha256"])
+        count += 1
+print(f"Verified {count}/{count} SHA-256 hashes cleanly.")
 '
 ```

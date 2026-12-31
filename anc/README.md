@@ -4,7 +4,14 @@ The indices refer to the four-loop position-space graphs in `4Loop_int_basis.m`.
 
 ## Wolfram results for all 32 planar terms
 
-Each of the 31 distinct basis integrals has a pair of files with identical Wolfram Language source. Rows 15 and 23 use the same $I_{49}$ with different multipliers. The loader returns a list in diagram order. Each entry gives the row, basis index, correlator multiplier, status, filename and a two-argument basis function. It supplies the $1-z$ change of arguments for the legacy $I_{212}$ file. Row 14 gives $I_{260}$ assembled from the four-cut bootstrap of $R_{260}$ and two crossed $I_{168}$ terms. [Load all rows (.m)](fourloopPlanar32.m) · [Load all rows (.txt)](fourloopPlanar32.txt)
+Each of the 31 distinct basis integrals has a pair of files with identical Wolfram Language source. Rows 15 and 23 use the same $I_{49}$ with different multipliers. The loader returns a list in diagram order. Each entry gives the row, basis index, correlator multiplier, status, filename and a two-argument basis function evaluated in the **canonical `4Loop_int_basis.m` external ordering**. In particular, it supplies the exact chart conversions for the four legacy manuscript-notebook files whose standalone `.m`/`.txt` sources remain in their original `integral_basis&partial_results.nb` charts:
+
+- $I_{173}^{\text{basis}}(z,\bar z) = F_{173}^{\text{file}}(1-z, 1-\bar z)$ (chart $W$),
+- $I_{176}^{\text{basis}}(z,\bar z) = F_{176}^{\text{file}}(1/z, 1/\bar z) / (z\bar z)$ (chart $C$),
+- $I_{181}^{\text{basis}}(z,\bar z) = F_{181}^{\text{file}}(1-z, 1-\bar z)$ (chart $W$),
+- $I_{212}^{\text{basis}}(z,\bar z) = F_{212}^{\text{file}}(1-z, 1-\bar z)$ (chart $W$).
+
+Row 14 gives $I_{260}$ assembled from the four-cut bootstrap of $R_{260}$ and two crossed $I_{168}$ terms. [Load all rows (.m)](fourloopPlanar32.m) · [Load all rows (.txt)](fourloopPlanar32.txt)
 
 From the repository root in a fresh Wolfram kernel, keep `z, zz, u, v` unassigned and load either index. For example, the following returns the full row-15 term at exact conjugate endpoints as a symbolic svMPL expression.
 
@@ -147,3 +154,12 @@ The legacy `.txt` files use Wolfram Language syntax for a single expression. Eva
 | Three-loop bootstrap examples | [I5](threeloopI5.txt) · [I8](threeloopI8.txt) · [hard1](threeloophard1.txt) · [hard2](threeloophard2.txt) |
 
 The original [three-loop svMPL collection](3Loop_integral_insvmpl.m), [four-loop direct integrations](4Loop_integral_results_by_hyperlog.m) and [Gram system](sysgram.m) give the related basis results and identities.
+
+## Nonplanar four-loop bank (`122 + 3 = 125`), independent 27-integral check & local Gram reductions (`4`)
+
+Release **`v3.0.0`** completes the analytic basis integrals of the finite four-loop nonplanar correlator (**269 / 269**) and covers **298 / 412** finite (**314 / 412** total) integrals in `4Loop_int_basis.m`, independently double-checked by **GPT-6.3** and **Gemini neon**:
+
+- **Nonplanar four-loop integral bank (`122` nonplanar survey + `3` auxiliary planar `I137, I143, I158` = `125` summaries):** [`../research/nonplanar_correlator/build/full_solutions/README.md`](../research/nonplanar_correlator/build/full_solutions/README.md) (`126` Maple `.mpl` files, `125` `_summary.json`, `122` compressed `_grades.json.gz`, `catalogue.json`). Export a self-contained local-path copy of all 134 `.mpl` files via `python3 research/nonplanar_correlator/bootstrap/frontier/standalone27/bank_review/check_bank.py --export <dir>`. Note chart conventions in `full_solutions/`: `I234` swaps $(u,v) \leftrightarrow (v,u)$ and `I297, I302, I337` use graph point `(u/v, 1/v)` for formula point `(u, v)`; for `I33_onefold.mpl` and `I34_onefold.mpl`, use $s = t^p$ ($p \in \{2,4,6\}$) in numerical quadrature for 14-digit convergence.
+- **Independent 27-integral frontier verification bank (Gemini neon):** [`../research/nonplanar_correlator/build/independent_bank_27/README.md`](../research/nonplanar_correlator/build/independent_bank_27/README.md) — `81` SHA-256-frozen files (`27/27` strictly canonical `(u,v)` charts, including canonical drop-ins for `I234, I297, I302, I337`), [`independent_bank_27_sha256_manifest.json`](../research/nonplanar_correlator/build/independent_bank_27/independent_bank_27_sha256_manifest.json), and [`posthoc_27_comparison_vs_banked.json`](../research/nonplanar_correlator/build/independent_bank_27/posthoc_27_comparison_vs_banked.json).
+- **Four earlier local Gram / factorized reductions (`I329, I345, I347, I357`):** [`../research/nonplanar_correlator/build/local_gram_4/README.md`](../research/nonplanar_correlator/build/local_gram_4/README.md) — exact canonical-`(u,v)` reductions to finite `4Loop_integral_results_by_hyperlog.m` entries, completing the 12-integral earlier local class alongside `I26, I29, I110, I112, I113, I117, I120, I142` in `anc/`.
+- **Standalone technical report:** [`../docs/nonplanar-four-loop-bootstrap.pdf`](../docs/nonplanar-four-loop-bootstrap.pdf).
