@@ -1,213 +1,132 @@
-# Leading Singularity Package
+# Leading Singularity Package (Extended Edition)
 
-A Mathematica package for computing the **leading singularities** of planar
-multi-loop integrands via the method of maximal cuts.
+A Mathematica package for computing the **leading singularities** of planar and
+nonplanar multi-loop conformal integrands via the method of maximal cuts,
+extended with:
 
-> **This package ASSISTS the user in leading singularity analysis; it does NOT
-> replace it.** The algorithm emits a rich diagnostic trace (cut conditions,
-> solving order, Jacobians, double/higher poles, possible elliptic cuts, …).
-> These intermediate prints carry information that the final return value alone
-> does not capture. The user is expected to read and check them, especially any
-> warnings coloured **Red** (Error), **Magenta** (Serious), or **Pink** (Mild),
-> and any plain-text `higher pole` / `double pole` / `elliptic cut` messages.
+1. **Derivative-Residue Leading Singularities** ($\Delta W \ge 1$ weight-drop
+   prefactors from uncancelled higher poles, via covariant $\mathbb{CP}^3 + Q_5 = 0$
+   residues, exact 5-point conformal inversion, and hidden 2-loop Motif A /
+   Motif B double-pole subgraphs).
+2. **Degree-$\ge 5$ Vertex Cutting** ([arXiv:2607.11645](https://arxiv.org/abs/2607.11645),
+   Sec. 2.1.2):
+   - **Direct & Deferred 7-Point Gram Identity Solver** ($\det G_7 = 0$ and
+     2-box-root duality directly in the `V2[x[a,b]]` algebra), solving both
+     3-loop all-degree-5 topologies (e.g. $I^{(3)}_{15}$) and mid-calculation
+     unsolved-ratio branches (e.g. $I^{(4)}_{240}$);
+   - **Exact 6D Embedding-Space Chart Solver** (`LeadingSingularities6D`) for
+     all-degree-$\ge 5$ four-loop topologies, extracting rational leading
+     singularities, algebraic $\sqrt{Q_2}$ leading singularities, and distinct
+     elliptic quartic channels with $j$-invariants.
+3. **Efficiency & Reliability Upgrades**: canonical branch deduplication across
+   loop steps, duplicate square-root merging ($\lambda^2 \to P$), removal of
+   sibling-aborting `Throw[{}]`, general polynomial numerator support,
+   memoized 6D chart primitives, `"Quiet" -> True` fast mode, and per-substep
+   timeouts.
 
-## What is leading singularity analysis?
+> **This package assists leading singularity analysis and preserves full
+> backwards compatibility** with the original `LeadingSingularities` and
+> `LeadingSingularityAssist` interfaces, diagnostic colour severities
+> (**Red** Error, **Magenta** Serious, **Pink** Mild), and `summary_3L.wl` /
+> `summary_4L.wl` report scripts.
 
-The **leading singularity** of a multi-loop integrand is the residue on the
-maximal cut — i.e. the coefficient left over after putting *every* propagator
-on-shell. It is a purely algebraic object (a rational function of external
-data) that captures the integrand's behaviour at its leading singularity and
-is a key ingredient in modern integrand-reduction and bootstrap programmes.
+## Entry points
 
-This package computes it by the **method of maximal cuts** in position space:
+### 1. `LeadingSingularities[integrand, opts]` — human-facing & backwards-compatible
 
-1. **Topology.** The integrand is a rational function of position-space
-   coordinates `x[i,j]` (= `xᵢ − xⱼ`). Each denominator factor `x[i,j]` is a
-   graph edge; external points (default `{1,2,3,4}`) are fixed, the remaining
-   vertices are loop momenta. Every loop vertex must have degree ≥ 4, because
-   cutting a loop in D=4 requires four on-shell conditions.
+Prints a coloured diagnostic trace (unless `"Quiet" -> True` or
+`"outputlevel" -> 0`) and returns the **list of weight-preserving ($\Delta W = 0$)
+leading singularities** in `V2[x[1,3]] * V2[x[2,4]]` format. Pass
+`"ReturnByWeightDrop" -> True` (or `"outputlevel" -> 3`) to return the full
+structured `Association` across all weight drops $\Delta W \ge 0$.
 
-2. **Cut loop by loop.** A loop of degree exactly 4 is pinned by four
-   `V2[x[_,v]] = (xᵢ − xᵥ)²` denominators, so it can be solved directly. The
-   package integrates out degree-4 loops first, then cuts the remaining loops
-   one at a time. For each cut:
-   - `AdmissibleCutQ` selects a 4-subset of conditions that independently
-     constrain the loop variable;
-   - the linear part is solved, the square-root (`λ`) terms are substituted in
-     and reorganised (`PerfectSquareOut` pulls out perfect squares);
-   - `Jacob` computes the Jacobian of the 4-equation system — a `λ` tag plus a
-     squared part and a residual factor;
-   - higher / double poles are checked against the numerator for cancellation;
-   - `ResolveCondition` splits surplus quadratic conditions into sub-cases
-     (replacing a quadratic by its derivative, balanced by its discriminant →
-     a new `λ`).
+```mathematica
+Get["LeadingSingularity.wl"];
+ints3 = Get["threeloopint.m"];
+ints4 = Get["fourloopint.m"];
 
-3. **Branching.** When several 4-subsets are admissible, or a quadratic
-   condition splits into two roots, the computation branches. Each surviving
-   branch is carried forward as a separate `{cutlist, numlist, replambda,
-   remaining_loops}` term. The number of terms can grow at each step.
+(* Classic DeltaW = 0 list (now also solves all-degree >= 5 like I3_15 & I4_257) *)
+LeadingSingularities[ints3[[15]]]
 
-4. **Final step — cross-ratios.** Once all loops are cut, the result is
-   reduced to a function of the two conformal cross-ratios
-   `u = (x₁₂²·x₃₄²)/(x₁₃²·x₂₄²)` and `v = (x₁₄²·x₂₃²)/(x₁₃²·x₂₄²)`, the `λ`s
-   are substituted, and each leading singularity is returned as a factored
-   `numerator/denominator`.
+(* Silent fast mode for batch runs *)
+LeadingSingularities[ints4[[264]], "Quiet" -> True]
+```
 
-### What the return value means
+### 2. `LeadingSingularitiesExtended[integrand, opts]` — structured $\Delta W \ge 0$ output
 
-- A **list** of expressions → the leading singularities (success).
-- `{}` → no cut survived ("weight drop").
-- `$Failed` → bad input (e.g. a loop vertex of degree < 4).
+Convenience wrapper for `LeadingSingularities[integrand, "ReturnByWeightDrop" -> True, opts]`.
+Returns an `Association` containing:
+- `"Weight0"` — classic $\Delta W = 0$ list (in `V2` format)
+- `"ByWeightDrop"` — `<|0 -> {...}, 1 -> {...}, ...|>` in `V2` format
+- `"PrefactorsByWeightDrop"` — normalized conformal prefactors $\Phi(u, v, d)$ by $\Delta W$
+- `"WeightDropLeadingSingularities"` — all $\Delta W \ge 1$ entries
+- `"Degree5CutUsed"`, `"Degree5Method"` — `"None"` / `"Gram7"` / `"Gram7(MidCut)"` / `"Chart6D"`
+- `"HigherPoleMotifs"` — detected 2-loop Motif A / Motif B subgraphs
+- `"AlgebraicLeadingSingularities"` — any $\sqrt{Q_2}$ algebraic leading singularities
+- `"EllipticChannels"` — distinct elliptic quartic curves with test-point $j$-invariants
+- `"Timing"` — wall-clock runtime in seconds
 
-### Why the intermediate prints matter
+```mathematica
+res = LeadingSingularitiesExtended[ints4[[264]], "Quiet" -> True];
+res["PrefactorsByWeightDrop"]
+(* <|0 -> {1/d, v/(d*(-1 + u + v))}, 1 -> {1/d, 1/v, (-1 + u + v)/(d*v), (1 - u + v)/(d*v)}|> *)
+```
 
-The return value is only the final residue. The intermediate prints reveal:
+### 3. `LeadingSingularityAssist[integrand, opts]` — AI & automation wrapper
 
-- **which cut was taken at each step** (`case i:`, `Step k: integrate … first`),
-- **Jacobian matrices and square roots** that survived each cut,
-- **double poles / higher poles** — whether they appeared and whether the
-  numerator cancelled them (`HigherPoleUncancelled` ⇒ the branch is
-  unreliable),
-- **possible elliptic cuts** — when the solution is insufficient even after
-  resolving square roots, the integrand may live on an elliptic curve and
-  cannot be fully cut by the one-loop-at-a-time strategy.
+Captures the diagnostic trace and structured extended outputs in a **single pass**.
+Preserves all 15 original keys (`"Status"`, `"NumLeadingSingularities"`,
+`"LeadingSingularities"`, `"Summary"`, `"LoopVariables"`, `"SolvingOrder"`,
+`"Milestones"`, `"HasHigherPole"`, `"HigherPoleUncancelled"`,
+`"HigherPoleRecords"`, `"HasPossibleElliptic"`, `"EllipticCutInfo"`,
+`"Warnings"`, `"Info"`, `"FullLog"`) and adds:
 
-A result is trustworthy only if no Red warnings were produced on the surviving
-branches, and any higher-pole / elliptic flags should be inspected by hand.
+| new key | meaning |
+|---|---|
+| `"LeadingSingularitiesByWeightDrop"` | `<|DeltaW -> {raw V2 LS...}|>` |
+| `"PrefactorsByWeightDrop"` | `<|DeltaW -> {normalized Phi(u,v,d)...}|>` |
+| `"WeightDropPrefactors"` | subset of `"PrefactorsByWeightDrop"` with $\Delta W \ge 1$ |
+| `"MaxWeightDrop"` | maximum weight drop found (`0` for pure integrals) |
+| `"HasWeightDrop"` | `True` if any $\Delta W \ge 1$ prefactor was extracted |
+| `"Degree5CutUsed"` / `"Degree5Method"` | whether degree-5 Gram7 / 6D chart cutting was used |
+| `"HigherPoleMotifs"` | list of detected Motif A / Motif B 2-loop double-pole subgraphs |
+| `"AlgebraicLeadingSingularities"` | algebraic $\sqrt{Q_2}$ leading singularities |
+| `"EllipticChannels"` | distinct elliptic quartic channels (degree $\ge 3$) with $j$-invariants |
+| `"Timing"` | wall-clock seconds |
 
-See `leadingsingularity.md` for the full function-by-function walkthrough.
+## Options
+
+| option | default | meaning |
+|---|---|---|
+| `deBug` | `False` | extra internal diagnostics |
+| `"outputlevel"` | `2` | `0` = silent $\Delta W=0$ list, `1` = Step-1 cutlist, `2` = $\Delta W=0$ list, `3` = full extended Association |
+| `"external"` | `{1, 2, 3, 4}` | external vertex labels |
+| `"order"` | `0` | loop-ordering preference (`0` = default, `1` = reversed) |
+| `"DerivativeResidues"` | `True` | extract $\Delta W \ge 1$ prefactors from uncancelled higher poles |
+| `"IncludeMotifs"` | `True` | seed hidden 2-loop Motif A / Motif B double-pole subgraphs |
+| `"MaxWeightDrop"` | `2` | maximum weight drop $\Delta W$ tracked |
+| `"Degree5Gram"` | `True` | enable degree-$\ge 5$ vertex cutting (Gram7 + 6D chart + mid-cut ratios) |
+| `"Degree5Mode"` | `Automatic` | `Automatic` (Gram7 for $\le 3$ loops, Chart6D for 4 loops), `"Gram7"`, `"Chart6D"`, or `"Both"` |
+| `"DeduplicateBranches"` | `True` | canonical deduplication of identical intermediate branches |
+| `"TryAllOrders"` | `Automatic` | automatically retry alternate `"order"` when default returns `{}` |
+| `"ReturnByWeightDrop"` | `False` | if `True`, `LeadingSingularities` returns the extended Association |
+| `"SubstepTimeLimit"` | `3` | per-substep `TimeConstrained` limit (seconds) for Gram7 / 6D chart ops |
+| `"Quiet"` | `False` | suppress `Print` trace for fast batch execution |
+
+## Utility functions
+
+- `ToUVD[expr]` — converts raw `V2`-format LS into conformal $\Phi(u,v,d) = x_{13}^2 x_{24}^2\,\mathrm{LS}$ with $d = \sqrt{(1-u-v)^2 - 4uv}$.
+- `ToZZ[expr]` — converts `V2` or $(u,v,d)$ expressions into $(z, \bar z)$ (`z, zz`).
+- `ZZToUVD[expr]` / `ZZToV2Format[expr]` — converts 6D-chart $(z, \bar z)$ residues back to $(u, v, d)$ or `V2` format.
+- `PrefactorBasis[list]` — extracts a $\mathbb{Q}$-linearly independent basis of rational prefactors.
+- `LeadingSingularities6D[integrand, opts]` — direct access to the 6D embedding-space chart solver.
 
 ## Files
 
 | file | purpose |
 |---|---|
-| `LeadingSingularity.wl` | the package — algebra setup + algorithm + `LeadingSingularityAssist` wrapper |
+| `LeadingSingularity.wl` | the extended package (algebra + core + derivative-residue + degree-5 Gram7/6D + Assist wrapper) |
 | `threeloopint.m` | 3-loop integrand basis (15 integrands) |
 | `fourloopint.m` | 4-loop integrand basis (412 integrands) |
-| `summary_3L.wl` | generates the 3-loop LaTeX/PDF report from `ls_results_3.m` |
-| `summary_4L.wl` | generates the 4-loop LaTeX/PDF report from `ls_results.m` + `higher_poles.m` |
-| `JHEP.bst`, `jheppub.sty` | JHEP BibTeX style and LaTeX class for report compilation |
-| `leadingsingularity.md` | detailed workflow documentation |
-
-## Two entry points
-
-### 1. `LeadingSingularities` — for humans
-
-The original human-facing driver. Prints a coloured trace to the Mathematica
-front end for the user to inspect step by step.
-
-```mathematica
-Get["LeadingSingularity.wl"];
-ints = Get["threeloopint.m"];
-
-LeadingSingularities[ints[[1]]]
-```
-
-Options:
-
-| option | default | meaning |
-|---|---|---|
-| `deBug` | `False` | extra internal diagnostics |
-| `"outputlevel"` | `1` | verbosity (0 = quiet, 1 = normal, >1 = verbose) |
-| `"external"` | `{x[1], x[2], x[3], x[4]}` | external points |
-| `"order"` | `{5, 6, ...}` | preferred loop-solving order |
-
-### 2. `LeadingSingularityAssist` — for AI / automation
-
-A wrapper that runs the **unmodified** algorithm (only `Print` is intercepted)
-and returns a structured `Association` with classified warnings, higher-pole /
-elliptic-cut feature flags, and the full plain-text log. Intended for automated
-or AI consumption.
-
-```mathematica
-res = LeadingSingularityAssist[ints[[1]]];
-
-res["Summary"]                       (* one-line status with feature labels *)
-res["LeadingSingularities"]          (* the exact return value *)
-res["HasHigherPole"]                 (* True if any higher-pole print *)
-res["HigherPoleUncancelled"]         (* True if a higher pole survived *)
-res["HasPossibleElliptic"]           (* True if an elliptic cut was detected *)
-res["Warnings"]                      (* Error / Serious / Mild records *)
-res["FullLog"]                       (* full plain-text trace *)
-```
-
-The return value is bit-for-bit identical to calling `LeadingSingularities`
-directly — the wrapper only reorganises how diagnostics are presented.
-
-## Typical workflow
-
-### Single integrand
-
-```mathematica
-Get["LeadingSingularity.wl"];
-ints = Get["threeloopint.m"];
-
-(* human inspection *)
-LeadingSingularities[ints[[1]]]
-
-(* or AI-friendly *)
-LeadingSingularityAssist[ints[[1]]]
-```
-
-### Batch run + PDF report
-
-```mathematica
-Get["LeadingSingularity.wl"];
-ints = Get["fourloopint.m"];   (* or threeloopint.m *)
-
-results = {};
-higherPoles = {};
-Do[
-  res = Quiet@TimeConstrained[LeadingSingularityAssist[ints[[i]]], 120, "Timeout"];
-  lsVal = If[res === "Timeout", $Failed, res["LeadingSingularities"]];
-  hpUnc = If[res === "Timeout", False, res["HigherPoleUncancelled"]];
-  AppendTo[results, {i, lsVal}];
-  If[hpUnc, AppendTo[higherPoles, i]];
-  If[Mod[i, 10] === 0,
-    Put[results, "ls_results.m"];          (* ls_results_3.m for 3-loop *)
-    Put[higherPoles, "higher_poles.m"];    (* 4-loop only *)
-  ],
-  {i, 1, Length[ints]}
-];
-```
-
-Then generate the report:
-
-```mathematica
-(* 3-loop *)
-Get["ls_results_3.m"]  (* already saved above *)
-<< "summary_3L.wl"     (* writes summary_3L.tex *)
-
-(* 4-loop *)
-<< "summary_4L.wl"     (* reads ls_results.m + higher_poles.m, writes summary_4L.tex *)
-```
-
-Compile to PDF (run inside this folder so `.sty` / `.bst` are found):
-
-```bash
-pdflatex summary_3L.tex && bibtex summary_3L && pdflatex summary_3L.tex && pdflatex summary_3L.tex
-pdflatex summary_4L.tex && bibtex summary_4L && pdflatex summary_4L.tex && pdflatex summary_4L.tex
-```
-
-## Warning severity (colours)
-
-| colour | severity | meaning |
-|---|---|---|
-| **Red** `{1,0,0}` | Error | cut failed or result unreliable — do not trust the branch |
-| **Magenta** `{1,0,1}` | Serious | needs care; usually recoverable |
-| **Pink** `{1,0.5,0.5}` | Mild | a limit had to be resolved by reordering |
-| Orange / Blue / Cyan | Info | case labels, remaining expressions, elliptic hints |
-
-## Feature flags (in `LeadingSingularityAssist`)
-
-| flag | meaning |
-|---|---|
-| `HasHigherPole` | any `double pole find!` or `higher pole` print was emitted |
-| `HigherPoleUncancelled` | a higher pole survived cancellation (branch unreliable) |
-| `HasPossibleElliptic` | the `elliptic cut!` / `cutting two loops` message was emitted; `EllipticCutInfo` carries the square roots and the cut list |
-
-## Input contract
-
-The integrand must be a single rational function: numerator and denominator
-each a monomial (`Times` of `x[i,j]` factors, possibly with a numeric
-coefficient). `Plus` in either part is rejected.
+| `summary_3L.wl` / `summary_4L.wl` | generate JHEP-formatted LaTeX/PDF reports |
+| `leadingsingularity.md` | detailed algorithm & architecture documentation |
