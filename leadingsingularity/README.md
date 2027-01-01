@@ -140,3 +140,22 @@ Runs the standalone hygiene gate across all 13 `.wl`/`.wls` files plus all 5 iso
 | `tests/` | Standalone hygiene gate & 5 regression suites (`run_all_tests.wls`) |
 | `summary_3L.wl` / `summary_4L.wl` | JHEP LaTeX/PDF report generators |
 | `leadingsingularity.md` | Full mathematical & architectural documentation |
+
+---
+
+## Citation
+
+All citations of this package and its results should refer to:
+
+> Xuhang Jiang, *"Notes on the bootstrap of four-point conformal integrals"*, [arXiv:2607.11645](https://arxiv.org/abs/2607.11645) `[hep-th]`.
+
+```bibtex
+@article{Jiang:2026conformal,
+    author        = "Jiang, Xuhang",
+    title         = "{Notes on the bootstrap of four-point conformal integrals}",
+    eprint        = "2607.11645",
+    archivePrefix = "arXiv",
+    primaryClass  = "hep-th",
+    year          = "2026"
+}
+```

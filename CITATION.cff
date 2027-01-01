@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "All citations of any code, packages, datasets, or analytic integral results in this repository should refer to arXiv:2607.11645."
+title: "SVB Walkthrough — Bootstrap Feynman Integrals"
+authors:
+  - family-names: Jiang
+    given-names: Xuhang
+repository-code: "https://github.com/windfolgen/svbwalkthrough"
+url: "https://arxiv.org/abs/2607.11645"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Jiang
+      given-names: Xuhang
+  title: "Notes on the bootstrap of four-point conformal integrals"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2607.11645"
+      description: "arXiv preprint identifier (hep-th)"
+  url: "https://arxiv.org/abs/2607.11645"

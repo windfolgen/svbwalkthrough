@@ -6,6 +6,27 @@ See [summary.md](summary.md) for the full technical overview and [init.md](init.
 
 ---
 
+## Citation
+
+All citations of any code, packages (`leadingsingularity/`, bootstrap workflow modules), datasets, ancillary files, or analytic integral results in this repository should refer to **[arXiv:2607.11645](https://arxiv.org/abs/2607.11645)**:
+
+> Xuhang Jiang, *"Notes on the bootstrap of four-point conformal integrals"*, [arXiv:2607.11645](https://arxiv.org/abs/2607.11645) `[hep-th]`.
+
+```bibtex
+@article{Jiang:2026conformal,
+    author        = "Jiang, Xuhang",
+    title         = "{Notes on the bootstrap of four-point conformal integrals}",
+    eprint        = "2607.11645",
+    archivePrefix = "arXiv",
+    primaryClass  = "hep-th",
+    year          = "2026"
+}
+```
+
+*(Machine-readable citation metadata is also provided in [`CITATION.cff`](CITATION.cff).)*
+
+---
+
 ## Four-Loop Nonplanar Correlator Integrals (`269 / 269`) & Full Basis Coverage (`298 / 412` Finite)
 
 Release **`v3.0.0`** releases the complete analytic results for **all 269 / 269 distinct four-loop conformal basis integrals** appearing in the finite nonplanar $\mathcal{N}=4$ SYM four-point correlator (`17` $f$-graphs, `331` diagram orbits), together with `3` auxiliary planar bootstrap integrals (`I137, I143, I158`) and canonical external-leg chart corrections for `I173`, `I176`, and `I181` in `anc/fourloopPlanar32.{m,txt}`. Across the full 412-element master basis [`anc/4Loop_int_basis.m`](anc/4Loop_int_basis.m), this repository now provides **298 / 412 finite analytic integrals** (**314 / 412** including 16 $\epsilon$-regulated direct hyperlogarithms).
